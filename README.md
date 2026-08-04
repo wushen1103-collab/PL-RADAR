@@ -11,6 +11,12 @@ This repository contains the reproducibility code for **PL-RADAR** (Protein--Lig
 
 The repository deliberately excludes raw bioactivity records, sealed outcomes, trained weights, cached features, row-level predictions, logs, virtual environments, and third-party repositories. Those assets are large, may be governed by their upstream terms, and are not required to inspect the implementation. Result manifests retain only compact aggregate metadata and summaries.
 
+## Versioned submission artifact and reproducibility boundary
+
+The manuscript-submission source is tagged `v1.0.0-submission`. It contains the executable workflow, frozen configurations, analysis protocols, compact aggregate manifests, and tests used to audit implementation and analysis scope. The code is released under the [MIT License](LICENSE).
+
+The repository is intentionally not an archival release of raw bioactivity data, trained weights, cached features, sealed outcomes, or row-level predictions. ChEMBL and NTAB retain their own data terms, while outcome-free prediction locking requires that the locked artifacts are not redistributed as an editable benchmark. The documented workflow permits procedural regeneration from the external inputs listed below; exact byte-level recreation of the locked prediction files additionally requires the original prediction bundles or retraining under the recorded environment and seeds.
+
 ## Environment
 
 Python 3.11 is required. Install the core dependencies with:
