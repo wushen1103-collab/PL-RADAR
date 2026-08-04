@@ -58,7 +58,10 @@ python scripts/156_run_ntab_sequence_cnn_baseline.py
 python scripts/154_prepare_chemprop_descriptors.py
 python scripts/157_evaluate_ntab_chemprop.py
 python scripts/158_build_ntab_unified_multimodel_reliability.py
+python scripts/162_summarize_common_cohort_contrasts.py
 ```
+
+For the locked ChEMBL37 release-held-out ledger, run `scripts/161_build_chembl37_joint_harm_bootstrap.py` only after the prediction lock and its archived outcome join are available. Both scripts are post-prediction analyses: they train no models and retain no raw activity data in this repository.
 
 The strict target-disjoint stress test is executed by scripts 151, 153, 155, 159, and 160 after the common NTAB resources are available. The full dependency order and analysis contracts are in `data/protocols/`.
 
