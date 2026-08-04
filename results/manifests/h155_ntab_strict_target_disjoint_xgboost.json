@@ -1,0 +1,23 @@
+{
+  "classification": "strict_target_disjoint_fixed_capacity_model",
+  "gates": {
+    "exactly_100_assays": true,
+    "finite_predictions": true,
+    "target_ids_disjoint_from_h153": true
+  },
+  "gpu": 0,
+  "macro_assay_pearson": 0.1426747935331092,
+  "mean_assay_mae": 1.1143802047653109,
+  "model": "H152 fixed ECFP4 plus protein-sequence and endpoint context XGBoost",
+  "outputs": {
+    "assay_metrics": "artifacts/tables/h155_ntab_strict_target_disjoint_xgboost_assay_metrics.csv",
+    "predictions": "artifacts/tables/h155_ntab_strict_target_disjoint_xgboost_predictions.parquet"
+  },
+  "plots_generated": 0,
+  "protocol": "data/protocols/h155_ntab_strict_target_disjoint_xgboost_v1.md",
+  "test_assays": 100,
+  "test_rows": 5110,
+  "test_targets": 69,
+  "train_rows": 247030,
+  "wall_time_seconds": 15.943938767071813
+}

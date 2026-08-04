@@ -1,0 +1,54 @@
+{
+  "classification": "strict_target_disjoint_heldout_evaluation_preparation",
+  "family_relation": {
+    "family-far": 14,
+    "family-near": 86
+  },
+  "gates": {
+    "all_assays_n_at_least_10": true,
+    "all_sequence_identities_below_0p30": true,
+    "all_three_endpoints_present": true,
+    "exactly_100_assays": true,
+    "target_ids_disjoint": true
+  },
+  "identity_threshold": "max global sequence identity < 0.30",
+  "ligand_shift_tier": {
+    "0.00-0.35": 1,
+    "0.35-0.50": 35,
+    "0.50-0.70": 31,
+    "0.70-1.00": 33
+  },
+  "outputs": {
+    "test.csv": {
+      "bytes": 772862,
+      "sha256": "3c92386bc17ed15f0b29831702d298fd3e48b9afea4ab4cb929253cec9f0e4e9"
+    },
+    "test_assay_strata.csv": {
+      "bytes": 24583,
+      "sha256": "62e07f633e81655135db60b912e6c0774adf113c55e15be72019c66032f0523b"
+    },
+    "test_context.npy": {
+      "bytes": 3107008,
+      "sha256": "646a5d2994d861c7cea2421e097c97760046b621d797d7af531c62ea704d8dfe"
+    },
+    "train.csv": {
+      "bytes": 34108126,
+      "sha256": "1fbdda4ff302447122979661445f94fcccfbcec59a31ba029d97f1f1d2d81062"
+    },
+    "train_context.npy": {
+      "bytes": 150194368,
+      "sha256": "cccc12632630ddb526cbbc3334f14f4e5b36edcca80c4e4be44d87029defca64"
+    }
+  },
+  "plots_generated": 0,
+  "protocol": "data/protocols/h153_ntab_strict_target_disjoint_benchmark_v1.md",
+  "selection": "first 100 assays under a fixed SHA256 rank; no outcome used in selection",
+  "source_h151_sha256": "08ef6b71779959b44dbf9a3bcbd14ea768d7d1c252d533d4fed60f29f4c03e9f",
+  "test_assays": 100,
+  "test_identity_max": 0.2985491071428571,
+  "test_identity_median": 0.25,
+  "test_rows": 5110,
+  "test_targets": 69,
+  "train_rows_after_target_holdout": 247030,
+  "train_rows_before_target_holdout": 256000
+}

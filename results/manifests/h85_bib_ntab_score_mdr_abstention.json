@@ -1,0 +1,181 @@
+{
+  "alpha": 0.1,
+  "arms": {
+    "naive_lowest_score_matched": {
+      "all_rows_mae": 0.8617157239927924,
+      "coverage": 0.520405669599218,
+      "realized_mdr": 0.12695900590150203,
+      "selected_endpoints": [
+        "IC50",
+        "Kd",
+        "Ki"
+      ],
+      "selected_mae": 0.7411633306782301,
+      "selected_mae_reduction": 0.13989810091427624,
+      "selected_mean_normalized_risk": 0.24396161171587047,
+      "selected_novelty_tiers": [
+        "sim_0.00_0.35",
+        "sim_0.35_0.50",
+        "sim_0.50_0.70",
+        "sim_0.70_1.00",
+        "sim_1.00"
+      ],
+      "selected_rows": 4259,
+      "weighted_realized_mdr": 0.12695900590150203
+    },
+    "score_mdr_unweighted": {
+      "all_rows_mae": 0.8617157239927924,
+      "coverage": 0.5788123167155426,
+      "realized_mdr": 0.1445307510611521,
+      "selected_endpoints": [
+        "IC50",
+        "Kd",
+        "Ki"
+      ],
+      "selected_mae": 0.7576991118120447,
+      "selected_mae_reduction": 0.12070873175991581,
+      "selected_mean_normalized_risk": 0.24970227289095814,
+      "selected_novelty_tiers": [
+        "sim_0.00_0.35",
+        "sim_0.35_0.50",
+        "sim_0.50_0.70",
+        "sim_0.70_1.00",
+        "sim_1.00"
+      ],
+      "selected_rows": 4737,
+      "weighted_realized_mdr": 0.1445307510611521
+    },
+    "score_mdr_weighted_plugin": {
+      "all_rows_mae": 0.8617157239927924,
+      "coverage": 0.520405669599218,
+      "realized_mdr": 0.12695900590150203,
+      "selected_endpoints": [
+        "IC50",
+        "Kd",
+        "Ki"
+      ],
+      "selected_mae": 0.7411633306782301,
+      "selected_mae_reduction": 0.13989810091427624,
+      "selected_mean_normalized_risk": 0.24396161171587047,
+      "selected_novelty_tiers": [
+        "sim_0.00_0.35",
+        "sim_0.35_0.50",
+        "sim_0.50_0.70",
+        "sim_0.70_1.00",
+        "sim_1.00"
+      ],
+      "selected_rows": 4259,
+      "weighted_realized_mdr": 0.140348427007222
+    }
+  },
+  "capacity": {
+    "calibration": {
+      "endpoints": [
+        "IC50",
+        "Kd",
+        "Ki"
+      ],
+      "novelty_tiers": [
+        "sim_0.00_0.35",
+        "sim_0.35_0.50",
+        "sim_0.50_0.70",
+        "sim_0.70_1.00",
+        "sim_1.00"
+      ],
+      "rows": 5446,
+      "targets": 76
+    },
+    "pseudo_test": {
+      "endpoints": [
+        "IC50",
+        "Kd",
+        "Ki"
+      ],
+      "novelty_tiers": [
+        "sim_0.00_0.35",
+        "sim_0.35_0.50",
+        "sim_0.50_0.70",
+        "sim_0.70_1.00",
+        "sim_1.00"
+      ],
+      "rows": 8184,
+      "targets": 106
+    },
+    "risk_fit": {
+      "endpoints": [
+        "IC50",
+        "Kd",
+        "Ki"
+      ],
+      "novelty_tiers": [
+        "sim_0.00_0.35",
+        "sim_0.35_0.50",
+        "sim_0.50_0.70",
+        "sim_0.70_1.00",
+        "sim_1.00"
+      ],
+      "rows": 8672,
+      "targets": 114
+    }
+  },
+  "capacity_pass_before_outcome_access": true,
+  "chembl37_outcome_read_count": 0,
+  "classification": "opened_validation_target_disjoint_score_mdr_smoke",
+  "covariate_weight_summary": {
+    "calibration_max": 4.638503375152806,
+    "calibration_median": 0.8805127050849373,
+    "calibration_min": 0.20967645610420046,
+    "pseudo_test_max": 5.962730159532233,
+    "pseudo_test_median": 1.086708748283828,
+    "pseudo_test_min": 0.14195909728913986
+  },
+  "feature_columns": [
+    "similarity",
+    "log_target_support",
+    "full_seed42",
+    "full_seed43",
+    "full_seed44",
+    "full_seed_mean",
+    "seed_std",
+    "h56",
+    "primary",
+    "full_mean_h56_disagreement",
+    "primary_h56_disagreement",
+    "tier_sim_0.00_0.35",
+    "tier_sim_0.35_0.50",
+    "tier_sim_0.50_0.70",
+    "tier_sim_0.70_1.00",
+    "tier_sim_1.00",
+    "endpoint_IC50",
+    "endpoint_Ki",
+    "endpoint_Kd"
+  ],
+  "gates": {
+    "weighted_coverage_at_least_20pct": true,
+    "weighted_realized_mdr_at_most_alpha": false,
+    "weighted_retains_at_least_two_endpoints": true,
+    "weighted_retains_five_novelty_tiers": true,
+    "weighted_selected_mae_reduction_at_least_20pct": false
+  },
+  "h85_status": "FAIL",
+  "key_findings": [
+    "Weighted SCoRE-MDR deploys 52.0% of target-disjoint pseudo-test rows.",
+    "Realized MDR is 0.1270 at alpha 0.10.",
+    "Selected MAE is 0.7412 versus 0.8617 on all pseudo-test rows.",
+    "Risk-score Spearman with absolute error is 0.2694 (diagnostic)."
+  ],
+  "opened_temporal_test_transport_authorized": false,
+  "opened_test_outcome_read_count": 0,
+  "plots_generated": 0,
+  "protocol": "data/protocols/bib_ntab_score_mdr_abstention_v1.md",
+  "pseudo_test_outcome_read_after_selection_materialization": true,
+  "risk": "min(abs(primary-outcome)/3,1)",
+  "risk_score_pseudo_test_spearman_absolute_error": 0.26943254151877316,
+  "selection_output": "artifacts/tables/h85_ntab_score_mdr_selection.parquet",
+  "selection_sha256_before_pseudo_test_outcome_read": "186db9ff2a7100db6330897a4a26bb284521233cdcf14d57231c5d032b74c857",
+  "suggested_next_experiments": [
+    "If every gate passes, preregister one unchanged temporal NTAB test transport with no score/alpha/weight tuning.",
+    "If any gate fails, retain SCoRE as a methodological control and close individual-risk abstention."
+  ],
+  "wall_time_seconds": 0.7374492371454835
+}

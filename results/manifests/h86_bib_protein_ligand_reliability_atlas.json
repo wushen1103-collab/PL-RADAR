@@ -1,0 +1,43 @@
+{
+  "chembl37_outcome_read_count": 0,
+  "classification": "classification_preserving_biological_reliability_atlas",
+  "contrast_strata_rows": 343,
+  "environment_rows": 5,
+  "family_case_rows": 20,
+  "gates": {
+    "all_seven_contrasts_scored": true,
+    "at_least_five_reportable_target_classes": true,
+    "at_least_five_reportable_target_families": true,
+    "evidence_roles_preserved": true,
+    "exact_22302_ntab_rows_annotated": true,
+    "five_novelty_tiers_present": true,
+    "three_endpoints_present": true,
+    "three_external_environments_present": true
+  },
+  "h86_status": "PASS",
+  "key_findings": [
+    "18 target families and 8 target classes pass the frozen reporting floor.",
+    "Most harmful reportable family for H64 primary versus H56 is Other ion channel: Pearson delta -0.0294, material harm 60.0%.",
+    "Most beneficial reportable family is Electrochemical transporter: Pearson delta +0.3145, material harm 16.7%.",
+    "NTAB, exploratory OpenBind, and one-shot sealed BindingDB all contain an aggregate gain paired with a preregistered novelty, endpoint, rank, or uncertainty failure pocket."
+  ],
+  "method_strata_rows": 490,
+  "ntab_rows": 22302,
+  "outputs": {
+    "contrast_strata": "artifacts/tables/h86_ntab_biological_contrast_strata.csv",
+    "environment_atlas": "artifacts/tables/h86_cross_environment_reliability_atlas.csv",
+    "family_cases": "artifacts/tables/h86_ntab_target_family_cases.csv",
+    "method_strata": "artifacts/tables/h86_ntab_biological_method_strata.csv",
+    "report": "data/reports/bib_protein_ligand_reliability_atlas_v1.md"
+  },
+  "plots_generated": 0,
+  "protocol": "data/protocols/bib_protein_ligand_reliability_atlas_v1.md",
+  "reportable_target_classes": 8,
+  "reportable_target_families": 18,
+  "suggested_next_experiments": [
+    "Add a second public temporal bioactivity benchmark only if it can reuse the frozen atlas schema and preserve dataset provenance.",
+    "Use the family/endpoint reversal table to define manuscript case studies and biological interpretation without outcome-driven model tuning.",
+    "Keep ChEMBL37 sealed unless a future method passes a new preregistered development gate; H86 itself authorizes no access."
+  ],
+  "wall_time_seconds": 15.259906833060086
+}

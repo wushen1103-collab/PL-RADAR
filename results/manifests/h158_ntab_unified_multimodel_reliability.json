@@ -1,0 +1,177 @@
+{
+  "assays": 523,
+  "classification": "common_cohort_multimodel_reliability_comparison",
+  "contrast_summary": [
+    {
+      "assays": 523,
+      "contrast": "fixed H56/full ensemble",
+      "enhancement": "primary",
+      "material_harm_rate": 0.42065009560229444,
+      "mean_delta_pearson": 0.0644395569606007,
+      "mean_mae_fraction": -0.07886226085898072,
+      "negative_transfer_rate": 0.47609942638623326,
+      "parent": "h56"
+    },
+    {
+      "assays": 523,
+      "contrast": "ligand-GNN versus ECFP-XGBoost",
+      "enhancement": "chemprop",
+      "material_harm_rate": 0.6806883365200764,
+      "mean_delta_pearson": 0.013431424220016561,
+      "mean_mae_fraction": 0.14064174635211613,
+      "negative_transfer_rate": 0.7055449330783938,
+      "parent": "ecfp_xgboost"
+    },
+    {
+      "assays": 523,
+      "contrast": "ligand-GNN versus sequence-CNN",
+      "enhancement": "chemprop",
+      "material_harm_rate": 0.6634799235181644,
+      "mean_delta_pearson": 0.033840732755239196,
+      "mean_mae_fraction": 0.1042145824047465,
+      "negative_transfer_rate": 0.6998087954110899,
+      "parent": "sequence_cnn"
+    },
+    {
+      "assays": 523,
+      "contrast": "sequence-CNN versus ECFP-XGBoost",
+      "enhancement": "sequence_cnn",
+      "material_harm_rate": 0.6768642447418738,
+      "mean_delta_pearson": -0.020409308535222635,
+      "mean_mae_fraction": 0.12285784278171111,
+      "negative_transfer_rate": 0.7074569789674953,
+      "parent": "ecfp_xgboost"
+    },
+    {
+      "assays": 523,
+      "contrast": "three-seed stabilization",
+      "enhancement": "full_seed_mean",
+      "material_harm_rate": 0.47418738049713194,
+      "mean_delta_pearson": 0.02995058924774346,
+      "mean_mae_fraction": -0.021817882616144067,
+      "negative_transfer_rate": 0.5678776290630975,
+      "parent": "full_seed42"
+    }
+  ],
+  "decision_summary_top10pct": [
+    {
+      "assays": 275,
+      "contrast": "fixed H56/full ensemble",
+      "harmful_decision_flip_rate": 0.24727272727272728,
+      "mean_selection_regret_delta": -0.12614545454545456,
+      "mean_top10pct_recall_delta": 0.02850179351353341
+    },
+    {
+      "assays": 275,
+      "contrast": "ligand-GNN versus ECFP-XGBoost",
+      "harmful_decision_flip_rate": 0.5236363636363637,
+      "mean_selection_regret_delta": -0.003127272727272706,
+      "mean_top10pct_recall_delta": 0.014330791367176202
+    },
+    {
+      "assays": 275,
+      "contrast": "ligand-GNN versus sequence-CNN",
+      "harmful_decision_flip_rate": 0.5163636363636364,
+      "mean_selection_regret_delta": 0.016145454545454546,
+      "mean_top10pct_recall_delta": 0.016186484206864096
+    },
+    {
+      "assays": 275,
+      "contrast": "sequence-CNN versus ECFP-XGBoost",
+      "harmful_decision_flip_rate": 0.52,
+      "mean_selection_regret_delta": -0.019272727272727254,
+      "mean_top10pct_recall_delta": -0.001855692839687896
+    },
+    {
+      "assays": 275,
+      "contrast": "three-seed stabilization",
+      "harmful_decision_flip_rate": 0.33090909090909093,
+      "mean_selection_regret_delta": -0.03850909090909092,
+      "mean_top10pct_recall_delta": 0.005628372091849509
+    }
+  ],
+  "effect_agreement_pairs": 10,
+  "gates": {
+    "all_methods_row_aligned": true,
+    "exact_h81_rows": true,
+    "no_structure_proxy_mislabeled_as_common_cohort": true,
+    "same_523_assays_every_method": true
+  },
+  "method_summary": [
+    {
+      "assays": 523,
+      "macro_assay_pearson": 0.15625731279020855,
+      "mean_assay_mae": 1.0928928061542873,
+      "method": "chemprop"
+    },
+    {
+      "assays": 523,
+      "macro_assay_pearson": 0.142825888570192,
+      "mean_assay_mae": 1.0036552483314458,
+      "method": "ecfp_xgboost"
+    },
+    {
+      "assays": 523,
+      "macro_assay_pearson": 0.3086504262959619,
+      "mean_assay_mae": 0.8550055721176587,
+      "method": "full_seed42"
+    },
+    {
+      "assays": 523,
+      "macro_assay_pearson": 0.2986669873752773,
+      "mean_assay_mae": 0.8686826601788313,
+      "method": "full_seed43"
+    },
+    {
+      "assays": 523,
+      "macro_assay_pearson": 0.3112430650649155,
+      "mean_assay_mae": 0.8429524176529424,
+      "method": "full_seed44"
+    },
+    {
+      "assays": 523,
+      "macro_assay_pearson": 0.33860101554370536,
+      "mean_assay_mae": 0.827827434342548,
+      "method": "full_seed_mean"
+    },
+    {
+      "assays": 523,
+      "macro_assay_pearson": 0.2843580603252415,
+      "mean_assay_mae": 0.983517604119215,
+      "method": "h56"
+    },
+    {
+      "assays": 523,
+      "macro_assay_pearson": 0.3487976172858422,
+      "mean_assay_mae": 0.8763435054411377,
+      "method": "primary"
+    },
+    {
+      "assays": 523,
+      "macro_assay_pearson": 0.12241658003496936,
+      "mean_assay_mae": 1.0537651150262843,
+      "method": "sequence_cnn"
+    }
+  ],
+  "methods": [
+    "h56",
+    "full_seed42",
+    "full_seed43",
+    "full_seed44",
+    "full_seed_mean",
+    "primary",
+    "ecfp_xgboost",
+    "sequence_cnn",
+    "chemprop"
+  ],
+  "outputs": {
+    "assay_metrics": "artifacts/tables/h158_ntab_unified_multimodel_assay_metrics.csv",
+    "contrasts": "artifacts/tables/h158_ntab_unified_multimodel_contrasts.csv",
+    "decisions": "artifacts/tables/h158_ntab_unified_multimodel_decisions.csv",
+    "effect_agreement": "artifacts/tables/h158_ntab_unified_multimodel_effect_agreement.csv"
+  },
+  "plots_generated": 0,
+  "protocol": "data/protocols/h158_ntab_unified_multimodel_reliability_v1.md",
+  "rows": 22302,
+  "scope_note": "Structure-based scores are not in this matrix because NTAB has no matched experimental complex structures for its 22,302-row cohort; OpenBind and sealed BindingDB remain separate external evidence roles."
+}

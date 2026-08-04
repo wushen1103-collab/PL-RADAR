@@ -1,0 +1,35 @@
+{
+  "classification": "fixed_epoch_common_cohort_sequence_model",
+  "eligible_assays": 523,
+  "gates": {
+    "at_least_500_assays": true,
+    "finite_predictions": true,
+    "fixed_five_epochs": true,
+    "same_h150_cohort": true
+  },
+  "gpu": 2,
+  "macro_assay_pearson": 0.12241658003496936,
+  "mean_assay_mae": 1.0537651150262841,
+  "model": {
+    "batch_size": 1024,
+    "epochs": 5,
+    "family": "DeepDTA-style amino-acid embedding and 1D sequence CNN with ECFP ligand branch",
+    "selection": "fixed final epoch; no validation checkpoint selection"
+  },
+  "outputs": {
+    "assay_metrics": "artifacts/tables/h156_ntab_sequence_cnn_assay_metrics.csv",
+    "predictions": "artifacts/tables/h156_ntab_sequence_cnn_predictions.parquet"
+  },
+  "plots_generated": 0,
+  "protocol": "data/protocols/h156_ntab_sequence_cnn_v1.md",
+  "train_rows": 256000,
+  "training_mse": [
+    0.6134963657855987,
+    0.4931282819509506,
+    0.427794180393219,
+    0.36977388978004455,
+    0.32426553332805635
+  ],
+  "validation_rows": 22302,
+  "wall_time_seconds": 28.75251735805068
+}

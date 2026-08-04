@@ -1,0 +1,9 @@
+# H57 NTAB sealed test prediction and evaluation v1
+
+Frozen on 2026-07-18 before generating any test prediction or reading any test outcome/released prediction file. Use official NTAB activities/targets with verified H49 hashes. Test feature projection may include only public keys, endpoint, split, canonical SMILES, `max_sim_pre_2023`, and target sequences. It must not project pChEMBL or relation.
+
+Replay the six H56 bundles (H52/H53 recipes at seeds 20260718/19/20). For each seed use the 256k expert when `max_sim_pre_2023 < 0.35`, otherwise the 768k expert. Primary prediction is the arithmetic mean of the three routed values. Raw population standard deviation is saved as `exploratory_seed_std` but is not a promoted risk score. Commit prediction rows, bundle/feature/prediction SHA256 values, mappings, and exact coverage before any outcome access.
+
+After that commit, download and hash the three official released NTAB prediction files (`predictions_chemprop.csv`, `predictions_fp_and_moldesc.csv`, `predictions_moldesc.csv`) without reading test outcomes. Freeze their directly matching test predictions as substantive comparators before the one-shot evaluator opens `pchembl_value_filled` for test rows.
+
+Use official composite `(assay_chembl_id, standard_type)` groups with at least ten rows and unweighted mean per-assay Pearson, overall and in each official novelty tier. Also report micro Pearson/MAE, endpoints, assay counts, and 10,000-draw paired-assay bootstrap deltas. H57 passes SOTA-strength gates only if H56 reaches at least `0.25` overall macro Pearson and `0.14` hardest-tier macro Pearson, exceeds the strongest released comparator in both overall and hardest tier, and the overall paired-assay gain versus that comparator has bootstrap 95% lower bound above zero. No plots and no post-outcome model/routing changes.

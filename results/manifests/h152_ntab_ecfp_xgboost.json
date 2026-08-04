@@ -1,0 +1,34 @@
+{
+  "classification": "fixed_capacity_common_cohort_model",
+  "eligible_assays": 523,
+  "gates": {
+    "at_least_500_assays": true,
+    "finite_predictions": true,
+    "same_h150_cohort": true
+  },
+  "gpu": 0,
+  "inputs_sha256": {
+    "artifacts/h150_ntab_unified_multimodel_inputs/train.csv": "738f7f2cac6188b26b01ff4b4cb819f286bee482a648bd9976631543fa1a6af6",
+    "artifacts/h150_ntab_unified_multimodel_inputs/train_context.npy": "d916502f3fd562d7c240397237e83573e8f8f255189c8c7b246fb8932601bcfd",
+    "artifacts/h150_ntab_unified_multimodel_inputs/validation.csv": "2ef1b3fb9c1e4b67ef00797b7fb9e4d9a3ad0bdbb5fbaecd53b57a9236b200d1",
+    "artifacts/h150_ntab_unified_multimodel_inputs/validation_context.npy": "41c43a3d878ac26326933ea33444e53515456f7be92ab706a4f17be2a1d4e1ca"
+  },
+  "macro_assay_pearson": 0.14282588857019202,
+  "mean_assay_mae": 1.0036552483314458,
+  "model": {
+    "family": "ECFP4 plus protein-sequence and endpoint context XGBoost",
+    "learning_rate": 0.05,
+    "max_depth": 8,
+    "selection": "no validation-based hyperparameter selection; fixed before outcome evaluation",
+    "trees": 300
+  },
+  "outputs": {
+    "assay_metrics": "artifacts/tables/h152_ntab_ecfp_xgboost_assay_metrics.csv",
+    "predictions": "artifacts/tables/h152_ntab_ecfp_xgboost_predictions.parquet"
+  },
+  "plots_generated": 0,
+  "protocol": "data/protocols/h152_ntab_ecfp_xgboost_v1.md",
+  "train_rows": 256000,
+  "validation_rows": 22302,
+  "wall_time_seconds": 18.057518070098013
+}

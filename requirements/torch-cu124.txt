@@ -1,0 +1,2 @@
+# PyTorch 2.5.1's Linux PyPI dependency set pins the CUDA 12.4 runtime libraries.
+torch==2.5.1

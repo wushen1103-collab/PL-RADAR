@@ -1,0 +1,39 @@
+{
+  "classification": "pre_submission_required_audit_suite",
+  "h148_status": "PASS",
+  "input_sha256": {
+    "h143": "59ce9eb2deac4f65256e8886d6be423f3cff7d3eaa4a6642e5f86a4793312223",
+    "h144": "ecb7f3a24ccf47bdbf9a0a4a1155aea0cb2be9632affdf04adf763f4be5f2daa",
+    "h145": "7f4df9e92e356772a1853a10b73ca627ab168fc808655a31dcc342ffd25d0a96"
+  },
+  "key_findings": [
+    "Novelty closure now uses an assay-level partition; closed total 525 vs ALL 525; legacy net gap was 41 with 87 duplicate row-scope assay counts.",
+    "Metric audit: ChEMBL37 Pearson positive/negative assays 337/188; NT uses Pearson-or-MAE rule.",
+    "BH-FDR Pearson \u0394<0: q<0.10 6, q<0.05 5.",
+    "ChEMBL37 leave-one-target min \u0394Pearson +0.0446.",
+    "Decision flip ChEMBL37 target-cluster CI [0.2022048869186664, 0.31048387096774194]."
+  ],
+  "outputs": {
+    "contrast_matrix": "artifacts/tables/h148_all_parent_to_enhancement_contrasts_matrix.csv",
+    "decision_sensitivity": "artifacts/tables/h148_decision_size_tolerance_sensitivity.csv",
+    "decision_strata": "artifacts/tables/h148_decision_endpoint_novelty_strata.csv",
+    "decision_uncertainty": "artifacts/tables/h148_decision_target_cluster_uncertainty.csv",
+    "docx": "docs/PL_RADAR_\u6295\u7a3f\u524d4\u9879\u5904\u7406\u5b8c\u6210_20260730.docx",
+    "fdr_assay_table": "artifacts/tables/h148_ntab_bh_fdr_assay_negative_transfer.csv",
+    "fdr_summary": "artifacts/tables/h148_ntab_bh_fdr_summary.csv",
+    "leave_one_summary": "artifacts/tables/h148_leave_one_target_influence_summary.csv",
+    "leave_one_target": "artifacts/tables/h148_leave_one_target_influence.csv",
+    "manifest": "experiments/h148_pre_submission_required_audit_suite.json",
+    "metric_definition": "artifacts/tables/h148_metric_definition_audit.csv",
+    "novelty_closure": "artifacts/tables/h148_chembl37_novelty_closure.csv",
+    "novelty_missing_assays": "artifacts/tables/h148_chembl37_novelty_unknown_or_mixed_assays.csv",
+    "provenance_document_year": "artifacts/tables/h148_chembl37_document_year_counts.csv",
+    "provenance_record_rows": "artifacts/tables/h148_chembl37_provenance_record_rows.csv",
+    "provenance_summary": "artifacts/tables/h148_chembl37_provenance_summary.csv",
+    "quality_attrition": "artifacts/tables/h148_ntab_quality_attrition.csv",
+    "safeguard_transport": "artifacts/tables/h148_safeguard_transport_audit.csv",
+    "tail_summary": "artifacts/tables/h148_ntab_negative_tail_permutation_summary.csv"
+  },
+  "plots_generated": 0,
+  "wall_time_seconds": 170.22029001801275
+}

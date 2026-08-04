@@ -1,0 +1,22 @@
+{
+  "classification": "format_only_chemprop_descriptor_conversion",
+  "gates": {
+    "no_labels_or_predictions_changed": true,
+    "same_152_context_columns": true,
+    "same_rows": true
+  },
+  "outputs": {
+    "train": {
+      "path": "artifacts/h150_ntab_unified_multimodel_inputs/train_context_chemprop.npz",
+      "sha256": "d62a9e7406dc4cad06f901c5bc8fde7d8f05895711c98b58373bf00da23f1201"
+    },
+    "validation": {
+      "path": "artifacts/h150_ntab_unified_multimodel_inputs/validation_context_chemprop.npz",
+      "sha256": "f63325e683bad04832f60a4516f7db60ccc9408e410b92dd26c191f3b4686999"
+    }
+  },
+  "source_sha256": {
+    "train": "d916502f3fd562d7c240397237e83573e8f8f255189c8c7b246fb8932601bcfd",
+    "validation": "41c43a3d878ac26326933ea33444e53515456f7be92ab706a4f17be2a1d4e1ca"
+  }
+}

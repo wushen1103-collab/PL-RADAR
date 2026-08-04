@@ -1,0 +1,46 @@
+{
+  "classification": "frozen_common_cohort_preparation",
+  "context_shape": [
+    152
+  ],
+  "endpoints": [
+    "IC50",
+    "Kd",
+    "Ki"
+  ],
+  "gates": {
+    "all_three_endpoints": true,
+    "exact_h50_s1_train_cap": true,
+    "exact_h50_validation_rows": true,
+    "finite_target_endpoint_context": true,
+    "train_validation_key_disjoint": true
+  },
+  "outputs": {
+    "target_sequences.csv": {
+      "bytes": 1876466,
+      "sha256": "b618f556f5cee17e2c08a538aa53b79cd8a27c8a47df56c347f6fb41b84baba3"
+    },
+    "train.csv": {
+      "bytes": 35344606,
+      "sha256": "738f7f2cac6188b26b01ff4b4cb819f286bee482a648bd9976631543fa1a6af6"
+    },
+    "train_context.npy": {
+      "bytes": 155648128,
+      "sha256": "d916502f3fd562d7c240397237e83573e8f8f255189c8c7b246fb8932601bcfd"
+    },
+    "validation.csv": {
+      "bytes": 3415737,
+      "sha256": "2ef1b3fb9c1e4b67ef00797b7fb9e4d9a3ad0bdbb5fbaecd53b57a9236b200d1"
+    },
+    "validation_context.npy": {
+      "bytes": 13559744,
+      "sha256": "41c43a3d878ac26326933ea33444e53515456f7be92ab706a4f17be2a1d4e1ca"
+    }
+  },
+  "plots_generated": 0,
+  "protocol": "data/protocols/h150_ntab_unified_multimodel_benchmark_v1.md",
+  "train_rows": 256000,
+  "validation_eligible_assays_n10": 523,
+  "validation_rows": 22302,
+  "validation_targets": 296
+}

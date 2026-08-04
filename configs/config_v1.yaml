@@ -1,0 +1,91 @@
+project:
+  name: 27PL-RADAR
+  protocol_version: v1.2
+  protocol_frozen_at: "2026-07-16T21:30:00+08:00"
+  model_addendum_frozen_at: "2026-07-16T22:17:00+08:00"
+  diagnose_then_adapt_addendum_frozen_at: "2026-07-17T02:03:00+08:00"
+  auxiliary_support_pool_addendum_frozen_at: "2026-07-17T09:03:00+08:00"
+  assay_local_ranking_addendum_frozen_at: "2026-07-17T10:12:27+08:00"
+  provenance_balanced_ranking_addendum_frozen_at: "2026-07-17T10:27:38+08:00"
+  copy_resistant_ranking_audit_frozen_at: "2026-07-17T10:39:00+08:00"
+  assay_semantic_knn_smoke_frozen_at: "2026-07-17T11:02:00+08:00"
+  prediction_expert_oracle_smoke_frozen_at: "2026-07-17T11:15:00+08:00"
+  provenance_disjoint_expert_composer_frozen_at: "2026-07-17T11:23:00+08:00"
+  cleaning_protocol_frozen_at: "2026-07-16T22:31:00+08:00"
+  trace_split_addendum_frozen_at: "2026-07-17T00:05:00+08:00"
+
+resources:
+  host: test-NF5468-A7-A0-R0-00
+  cpu_total_logical: 384
+  cpu_reserved_logical: 30
+  cpu_hard_max_workers: 354
+  cpu_default_workers: 320
+  gpu_policy: only_no_compute_process_and_memory_used_le_64_mib
+  gpu_poll_seconds: 60
+
+environment:
+  python: "3.11"
+  torch: "2.5.1"
+  cuda_runtime: "12.4"
+  conda_channel: https://mirrors.sjtug.sjtu.edu.cn/anaconda/cloud/conda-forge
+  pip_index_url: https://mirrors.aliyun.com/pypi/simple
+  pip_extra_index_url: https://mirrors.bfsu.edu.cn/pypi/web/simple
+
+data:
+  bindingdb_snapshot: "202607"
+  bindingdb_snapshot_date: "2026-06-30"
+  chembl_version: "37"
+  pdbbind_version: "2020R1"
+  plinder_release: "2024-06"
+  plinder_iteration: "v2"
+
+cleaning:
+  rdkit_version: "2024.09.6"
+  molecule:
+    min_heavy_atoms: 3
+    max_heavy_atoms: 100
+    multi_principal_fragment_ratio: 0.5
+    preserve_stereochemistry: true
+    arbitrary_tautomer_collapse: false
+    auxiliary_missingness_is_qc_only: true
+  target:
+    min_sequence_length: 30
+    max_sequence_length: 5000
+    main_chain_count: 1
+    allowed_residues: "ACDEFGHIKLMNPQRSTVWYBXZJUO"
+  label:
+    supported_endpoints: [Ki, Kd, IC50]
+    isolated_endpoints: [EC50]
+    source_unit: nM
+    min_pactivity: 0.0
+    max_pactivity: 15.0
+    valid_ph_range: [0.0, 14.0]
+    valid_temperature_c_range: [-20.0, 100.0]
+  workers: 256
+
+seeds:
+  central: [13, 37, 73, 101, 137]
+  expensive_3d: [13, 73, 137]
+
+evaluation:
+  sealed_test_accesses_allowed: 1
+  bootstrap_repeats: 10000
+  primary_endpoints: [Ki, Kd]
+  trace_slices: [S1-Ligand, S2-Protein, S3-Pocket, S4-Assay, S5-Noise]
+  primary_metrics: [worst_group_mae, raw_macro_nll, attribution_intersection_union]
+
+trace_split:
+  version: v1
+  signature: "trace_split_v1_2|seed=13"
+  core_scope: non_chembl_model_eligible
+  temporal_field: publication_year
+  temporal_cutoff: 2024
+  historical_component_ratios:
+    proper_train: 0.70
+    development_validation: 0.10
+    calibration: 0.10
+    intervention_audit: 0.05
+    sealed_test_historical_anchor: 0.05
+  temporal_role: sealed_test_a4_time
+  temporal_primary_subset: broad_exact
+  chembl_role: independent_external_only

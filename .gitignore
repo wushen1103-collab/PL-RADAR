@@ -1,0 +1,40 @@
+# Private, licensed, or large inputs and derived products
+external/
+data/raw/
+data/derived/
+data/manifests/
+artifacts/
+logs/
+checkpoints/
+
+# Model outputs, caches, and binary arrays
+*.parquet
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.sqlite
+*.db
+
+# Local environments and tooling
+.venv/
+.conda/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.runtime/
+
+# Credentials and machine-specific files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.crt
+.DS_Store
+Thumbs.db

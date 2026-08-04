@@ -1,0 +1,72 @@
+{
+  "capacity_by_identity_threshold": {
+    "0.3": {
+      "eligible_assays": 102,
+      "eligible_rows": 5170,
+      "eligible_targets": 71,
+      "family_far_assays": 15,
+      "family_near_assays": 87,
+      "ligand_shift_tiers": {
+        "0.00-0.35": 1,
+        "0.35-0.50": 36,
+        "0.50-0.70": 32,
+        "0.70-1.00": 33
+      },
+      "satisfies_50_to_100_assay_target": false
+    },
+    "0.5": {
+      "eligible_assays": 174,
+      "eligible_rows": 8461,
+      "eligible_targets": 117,
+      "family_far_assays": 19,
+      "family_near_assays": 155,
+      "ligand_shift_tiers": {
+        "0.00-0.35": 4,
+        "0.35-0.50": 47,
+        "0.50-0.70": 65,
+        "0.70-1.00": 58
+      },
+      "satisfies_50_to_100_assay_target": false
+    },
+    "0.9": {
+      "eligible_assays": 380,
+      "eligible_rows": 16695,
+      "eligible_targets": 227,
+      "family_far_assays": 31,
+      "family_near_assays": 349,
+      "ligand_shift_tiers": {
+        "0.00-0.35": 9,
+        "0.35-0.50": 98,
+        "0.50-0.70": 157,
+        "0.70-1.00": 116
+      },
+      "satisfies_50_to_100_assay_target": false
+    }
+  },
+  "classification": "metadata_only_target_disjoint_capacity_audit",
+  "gates": {
+    "all_eligible_targets_have_sequences": true,
+    "exact_h50_s1_train_cap_before_target_holdout": true,
+    "no_outcome_columns_read": true,
+    "nonoverlapping_target_ids": true
+  },
+  "global_alignment": {
+    "gap_extend": -0.1,
+    "gap_open": -1.0,
+    "identity_denominator": "aligned columns including gaps",
+    "match": 1.0,
+    "mismatch": 0.0,
+    "mode": "global",
+    "shortlist_size": 32
+  },
+  "h50_s1_train_rows_before_target_holdout": 256000,
+  "outcome_columns_read": [],
+  "output": "artifacts/tables/h151_ntab_target_disjoint_capacity.csv",
+  "output_sha256": "08ef6b71779959b44dbf9a3bcbd14ea768d7d1c252d533d4fed60f29f4c03e9f",
+  "plots_generated": 0,
+  "protocol": "data/protocols/h151_ntab_target_disjoint_capacity_v1.md",
+  "training_rows_after_holding_all_candidates": 151516,
+  "training_targets_after_holding_all_candidates": 2615,
+  "validation_eligible_assays": 523,
+  "validation_eligible_targets": 296
+}

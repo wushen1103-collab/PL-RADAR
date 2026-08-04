@@ -1,0 +1,96 @@
+{
+  "classification": "post_prediction_validation_analysis",
+  "continuous_novelty": {
+    "coverage": "target-endpoint train records and unique ligands",
+    "diversity": "deterministic sampled within-assay Morgan dissimilarity",
+    "nearest_train_tanimoto": "row-level maximum similarity, summarized per assay",
+    "scaffold": "global train-scaffold novelty fraction"
+  },
+  "decision_curve": [
+    {
+      "assays": 275,
+      "harmful_decision_rate": 0.13818181818181818,
+      "mean_ndcg_delta": 0.04367833998830733,
+      "mean_selection_regret_delta": -0.12614545454545456,
+      "mean_topk_recall_delta": 0.043,
+      "screen_fraction": 0.01
+    },
+    {
+      "assays": 275,
+      "harmful_decision_rate": 0.15636363636363637,
+      "mean_ndcg_delta": 0.04544763102209734,
+      "mean_selection_regret_delta": -0.12614545454545456,
+      "mean_topk_recall_delta": 0.04865358883540702,
+      "screen_fraction": 0.03
+    },
+    {
+      "assays": 275,
+      "harmful_decision_rate": 0.1781818181818182,
+      "mean_ndcg_delta": 0.04420438470798268,
+      "mean_selection_regret_delta": -0.12614545454545456,
+      "mean_topk_recall_delta": 0.052105110622560666,
+      "screen_fraction": 0.05
+    },
+    {
+      "assays": 275,
+      "harmful_decision_rate": 0.24727272727272728,
+      "mean_ndcg_delta": 0.04102496151177828,
+      "mean_selection_regret_delta": -0.12614545454545456,
+      "mean_topk_recall_delta": 0.02850179351353341,
+      "screen_fraction": 0.1
+    },
+    {
+      "assays": 275,
+      "harmful_decision_rate": 0.29454545454545455,
+      "mean_ndcg_delta": 0.03594704960238065,
+      "mean_selection_regret_delta": -0.12614545454545456,
+      "mean_topk_recall_delta": 0.04190266250432902,
+      "screen_fraction": 0.2
+    }
+  ],
+  "eligible_assays": 523,
+  "gates": {
+    "all_screening_budgets_scored": true,
+    "at_least_500_eligible_assays": true,
+    "exact_h81_row_count": true,
+    "no_prediction_training_or_selection": true,
+    "target_disjoint_five_fold": true
+  },
+  "input_ledger": "artifacts/tables/h81_ntab_row_ledger.parquet",
+  "input_ledger_sha256": "6035e0479941f93a073a5ab29c6afa2d3830704e46ad891e2bcf987349801a27",
+  "joint_harm_classes": {
+    "high-confidence harm": 97,
+    "low-evidence harm": 296,
+    "potential harm": 130
+  },
+  "outputs": {
+    "continuous_assay_descriptors": "artifacts/tables/h149_ntab_continuous_assay_descriptors.csv",
+    "decision_contrasts": "artifacts/tables/h149_ntab_decision_curve_contrasts.csv",
+    "decision_methods": "artifacts/tables/h149_ntab_decision_curve_methods.csv",
+    "joint_bootstrap_harm": "artifacts/tables/h149_ntab_joint_bootstrap_harm.csv",
+    "seed_agreement": "artifacts/tables/h149_ntab_seed_harm_agreement.csv",
+    "target_disjoint_mechanism": "artifacts/tables/h149_ntab_target_disjoint_mechanism.csv"
+  },
+  "plots_generated": 0,
+  "protocol": "data/protocols/h149_ntab_expanded_reliability_audit_v1.md",
+  "rows": 22302,
+  "seed_agreement_pairs": 3,
+  "target_disjoint_mechanism": {
+    "assays": 523,
+    "classification": "target_disjoint_assay_level_explanatory_analysis",
+    "harm_rate": 0.42065009560229444,
+    "label_permutations": 200,
+    "oof_average_precision": 0.4895582417486753,
+    "oof_brier": 0.24641525738905165,
+    "oof_delta_pearson_correlation": 0.22125539749640116,
+    "oof_roc_auc": 0.5908340834083409,
+    "permutation_auc_ci95": [
+      0.4269490699069907,
+      0.5600648814881488
+    ],
+    "permutation_p_auc_at_least_observed": 0.009950248756218905,
+    "targets": 296
+  },
+  "targets": 296,
+  "wall_time_seconds": 68.93487781996373
+}

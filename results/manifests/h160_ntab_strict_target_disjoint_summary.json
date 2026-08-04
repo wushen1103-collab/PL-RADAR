@@ -1,0 +1,27 @@
+{
+  "assays": 100,
+  "classification": "strict_target_disjoint_stratified_model_comparison",
+  "gates": {
+    "all_family_and_ligand_strata_present": true,
+    "all_max_identities_below_0p30": true,
+    "same_100_assays": true
+  },
+  "output": "artifacts/tables/h160_ntab_strict_target_disjoint_summary.csv",
+  "overall": {
+    "assays": 100,
+    "dimension": "overall",
+    "max_identity": 0.2985491071428571,
+    "mean_delta_pearson_sequence_minus_xgboost": -0.05646089006481568,
+    "mean_sequence_cnn_mae": 1.158985453358011,
+    "mean_sequence_cnn_pearson": 0.08621390346829352,
+    "mean_xgboost_mae": 1.1143802047653109,
+    "mean_xgboost_pearson": 0.1426747935331092,
+    "sequence_cnn_material_harm_rate": 0.78,
+    "stratum": "ALL",
+    "targets": 69
+  },
+  "plots_generated": 0,
+  "protocol": "data/protocols/h160_ntab_strict_target_disjoint_summary_v1.md",
+  "targets": 69,
+  "test_rows": 5110
+}

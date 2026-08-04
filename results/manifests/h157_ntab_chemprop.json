@@ -1,0 +1,21 @@
+{
+  "classification": "common_cohort_ligand_gnn_evaluation",
+  "eligible_assays": 523,
+  "gates": {
+    "finite_predictions": true,
+    "model_prediction_row_alignment": true,
+    "same_h150_cohort": true
+  },
+  "macro_assay_pearson": 0.15625731279020855,
+  "mean_assay_mae": 1.0928928061542873,
+  "model": "H154 Chemprop D-MPNN plus fixed protein-sequence and endpoint descriptors",
+  "outputs": {
+    "assay_metrics": "artifacts/tables/h157_ntab_chemprop_assay_metrics.csv",
+    "predictions": "artifacts/tables/h157_ntab_chemprop_predictions.parquet"
+  },
+  "plots_generated": 0,
+  "protocol": "data/protocols/h157_ntab_chemprop_evaluation_v1.md",
+  "train_rows": 256000,
+  "validation_rows": 22302,
+  "wall_time_seconds": 17.183356189052574
+}

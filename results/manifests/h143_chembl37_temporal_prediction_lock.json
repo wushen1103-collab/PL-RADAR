@@ -1,0 +1,3134 @@
+{
+  "chembl37_outcome_read_count": 0,
+  "classification": "outcome_free_chembl37_temporal_prediction_lock",
+  "counts": {
+    "assays": 2671,
+    "eligible_assays_n10_label_free": 525,
+    "molecules": 10066,
+    "prelock_outcome_preview_excluded_rows": 3,
+    "rows": 17392,
+    "targets": 732
+  },
+  "gates": {
+    "all_prediction_columns_finite": true,
+    "all_three_endpoints_present": true,
+    "at_least_15000_locked_rows": true,
+    "at_least_200_label_free_assays_n10": true,
+    "metadata_has_no_outcome_fields": true,
+    "no_plots_generated": true,
+    "prelock_preview_rows_excluded": true
+  },
+  "gpu_snapshot_immediately_before_prediction_lock": [
+    {
+      "free": false,
+      "has_compute_process": true,
+      "index": 0,
+      "memory_used_mib": 4947,
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "utilization_percent": 26,
+      "uuid": "GPU-1e3973f1-32db-28bd-a605-0939536f75ab"
+    },
+    {
+      "free": false,
+      "has_compute_process": true,
+      "index": 1,
+      "memory_used_mib": 2514,
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "utilization_percent": 9,
+      "uuid": "GPU-97170751-f00f-9323-c6b6-1cb0f592e3e0"
+    },
+    {
+      "free": false,
+      "has_compute_process": true,
+      "index": 2,
+      "memory_used_mib": 2514,
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "utilization_percent": 14,
+      "uuid": "GPU-6b3d5ba8-117f-6c29-f725-deee373a4e97"
+    },
+    {
+      "free": false,
+      "has_compute_process": true,
+      "index": 3,
+      "memory_used_mib": 14434,
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "utilization_percent": 43,
+      "uuid": "GPU-b1c27546-7a30-db16-9c82-77f72f10bb37"
+    },
+    {
+      "free": false,
+      "has_compute_process": true,
+      "index": 4,
+      "memory_used_mib": 14218,
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "utilization_percent": 89,
+      "uuid": "GPU-e9a42b3f-8cf0-cac8-94af-b1e95f800e9d"
+    },
+    {
+      "free": false,
+      "has_compute_process": true,
+      "index": 5,
+      "memory_used_mib": 2420,
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "utilization_percent": 0,
+      "uuid": "GPU-eb49214d-c7e1-6f42-26cb-613252e2de61"
+    },
+    {
+      "free": false,
+      "has_compute_process": true,
+      "index": 6,
+      "memory_used_mib": 922,
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "utilization_percent": 0,
+      "uuid": "GPU-3149eae9-bddd-c95c-e98a-6ccea7737522"
+    },
+    {
+      "free": true,
+      "has_compute_process": false,
+      "index": 7,
+      "memory_used_mib": 2,
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "utilization_percent": 0,
+      "uuid": "GPU-b1f2088c-fbbf-16b6-8493-4245fe9aece6"
+    }
+  ],
+  "h143_status": "PASS",
+  "h56_diagnostics": {
+    "bundle_sha256": {
+      "s1_seed20260718": "3bca23ae902a6bb61150df4210a3bb6035484551c8675067a3880ab4eb16a0c1",
+      "s1_seed20260719": "13f8a55902dffdfd0aca057ce49fe439ca06712dee3bd0e1d93d040cbc74388a",
+      "s1_seed20260720": "0ce23e59defb81b3d749fd5d0e0a48520b1921f0096ebe6936ce6635d7e9273c",
+      "s2_seed20260718": "76a5953dca8a447d8b6d721282efe2756abfc0c8140b2375b6b891f293a21283",
+      "s2_seed20260719": "8a7c3b453affccbeca924931fd80deadb5b818cd622da3d2fa56e6dcdf1eb7e9",
+      "s2_seed20260720": "b997354dba89cc4be5f2c881942310c492c999ef070684a1b2e150511efb5a1b"
+    },
+    "stage_oov_targets": {
+      "s1_seed20260718": {
+        "CHEMBL1075060": {
+          "cosine": 0.9979073886400305,
+          "mapped_target": "CHEMBL1075097"
+        },
+        "CHEMBL1287627": {
+          "cosine": 0.9962584939518959,
+          "mapped_target": "CHEMBL1287628"
+        },
+        "CHEMBL1293229": {
+          "cosine": 0.9960477464942846,
+          "mapped_target": "CHEMBL6006"
+        },
+        "CHEMBL1293258": {
+          "cosine": 0.9945680433729306,
+          "mapped_target": "CHEMBL5432"
+        },
+        "CHEMBL1741219": {
+          "cosine": 0.9985612061856811,
+          "mapped_target": "CHEMBL4523481"
+        },
+        "CHEMBL1743123": {
+          "cosine": 0.995713008817505,
+          "mapped_target": "CHEMBL1743121"
+        },
+        "CHEMBL1743128": {
+          "cosine": 0.9984937011287053,
+          "mapped_target": "CHEMBL5748"
+        },
+        "CHEMBL1743129": {
+          "cosine": 0.9993259956489873,
+          "mapped_target": "CHEMBL2573"
+        },
+        "CHEMBL1744526": {
+          "cosine": 0.9938766753254141,
+          "mapped_target": "CHEMBL3480"
+        },
+        "CHEMBL1795108": {
+          "cosine": 0.9970683439764545,
+          "mapped_target": "CHEMBL3720"
+        },
+        "CHEMBL1795140": {
+          "cosine": 0.9925960177480578,
+          "mapped_target": "CHEMBL5982"
+        },
+        "CHEMBL1795192": {
+          "cosine": 0.9974885638218582,
+          "mapped_target": "CHEMBL3559692"
+        },
+        "CHEMBL1869": {
+          "cosine": 0.9947230223892515,
+          "mapped_target": "CHEMBL1938208"
+        },
+        "CHEMBL1926497": {
+          "cosine": 0.9957194255794961,
+          "mapped_target": "CHEMBL1250402"
+        },
+        "CHEMBL1939": {
+          "cosine": 0.9943672236107282,
+          "mapped_target": "CHEMBL5192"
+        },
+        "CHEMBL2045": {
+          "cosine": 0.999691349838694,
+          "mapped_target": "CHEMBL2478"
+        },
+        "CHEMBL2052034": {
+          "cosine": 0.9952563660065882,
+          "mapped_target": "CHEMBL4316"
+        },
+        "CHEMBL2098": {
+          "cosine": 0.9918344274618386,
+          "mapped_target": "CHEMBL3590"
+        },
+        "CHEMBL2184": {
+          "cosine": 0.9943864118213447,
+          "mapped_target": "CHEMBL2888"
+        },
+        "CHEMBL2188": {
+          "cosine": 0.9965307613287492,
+          "mapped_target": "CHEMBL2001"
+        },
+        "CHEMBL2311242": {
+          "cosine": 0.9915522779747212,
+          "mapped_target": "CHEMBL3842"
+        },
+        "CHEMBL2331065": {
+          "cosine": 0.9955486650452461,
+          "mapped_target": "CHEMBL3774295"
+        },
+        "CHEMBL2359": {
+          "cosine": 0.99834291601434,
+          "mapped_target": "CHEMBL2801"
+        },
+        "CHEMBL2366516": {
+          "cosine": 0.99180008731074,
+          "mapped_target": "CHEMBL247"
+        },
+        "CHEMBL3108646": {
+          "cosine": 0.9981339656258204,
+          "mapped_target": "CHEMBL3108645"
+        },
+        "CHEMBL3108647": {
+          "cosine": 0.9976090146784605,
+          "mapped_target": "CHEMBL1293299"
+        },
+        "CHEMBL3191": {
+          "cosine": 0.993611036070407,
+          "mapped_target": "CHEMBL2274"
+        },
+        "CHEMBL3286074": {
+          "cosine": 0.9576954297324459,
+          "mapped_target": "CHEMBL5847"
+        },
+        "CHEMBL3334416": {
+          "cosine": 0.9959640295652792,
+          "mapped_target": "CHEMBL4295828"
+        },
+        "CHEMBL3378": {
+          "cosine": 0.9924157293669144,
+          "mapped_target": "CHEMBL5330"
+        },
+        "CHEMBL3414410": {
+          "cosine": 0.9989188675918577,
+          "mapped_target": "CHEMBL2868"
+        },
+        "CHEMBL3450": {
+          "cosine": 0.9985225327601087,
+          "mapped_target": "CHEMBL3012"
+        },
+        "CHEMBL3540": {
+          "cosine": 0.993280005822864,
+          "mapped_target": "CHEMBL3037"
+        },
+        "CHEMBL3580503": {
+          "cosine": 0.9978116443056938,
+          "mapped_target": "CHEMBL4303"
+        },
+        "CHEMBL3588732": {
+          "cosine": 1.0,
+          "mapped_target": "CHEMBL3486"
+        },
+        "CHEMBL3588738": {
+          "cosine": 0.9977099031244535,
+          "mapped_target": "CHEMBL3784906"
+        },
+        "CHEMBL3588739": {
+          "cosine": 0.9975499598962371,
+          "mapped_target": "CHEMBL1293299"
+        },
+        "CHEMBL3611962": {
+          "cosine": 0.9841903524384196,
+          "mapped_target": "CHEMBL6069"
+        },
+        "CHEMBL3621025": {
+          "cosine": 1.0000000000000002,
+          "mapped_target": "CHEMBL4595"
+        },
+        "CHEMBL3621037": {
+          "cosine": 0.9890961463625813,
+          "mapped_target": "CHEMBL5405"
+        },
+        "CHEMBL3638349": {
+          "cosine": 0.9918313033424496,
+          "mapped_target": "CHEMBL2759"
+        },
+        "CHEMBL3710403": {
+          "cosine": 0.9957804797193943,
+          "mapped_target": "CHEMBL3708585"
+        },
+        "CHEMBL3774300": {
+          "cosine": 0.9989100896169312,
+          "mapped_target": "CHEMBL3774298"
+        },
+        "CHEMBL3797019": {
+          "cosine": 0.9978947413143646,
+          "mapped_target": "CHEMBL3804751"
+        },
+        "CHEMBL3859": {
+          "cosine": 0.9971009050872838,
+          "mapped_target": "CHEMBL1978"
+        },
+        "CHEMBL3866": {
+          "cosine": 0.9998870177794063,
+          "mapped_target": "CHEMBL1980"
+        },
+        "CHEMBL3871": {
+          "cosine": 0.9987286414259222,
+          "mapped_target": "CHEMBL2246"
+        },
+        "CHEMBL3890": {
+          "cosine": 0.9953094538227737,
+          "mapped_target": "CHEMBL5378"
+        },
+        "CHEMBL3984": {
+          "cosine": 0.9946108232596989,
+          "mapped_target": "CHEMBL5334"
+        },
+        "CHEMBL4089": {
+          "cosine": 0.9899397363540363,
+          "mapped_target": "CHEMBL1921666"
+        },
+        "CHEMBL4091": {
+          "cosine": 0.9934500524960672,
+          "mapped_target": "CHEMBL5866"
+        },
+        "CHEMBL4105702": {
+          "cosine": 0.9892415414371977,
+          "mapped_target": "CHEMBL3891"
+        },
+        "CHEMBL4105749": {
+          "cosine": 0.9971107613867248,
+          "mapped_target": "CHEMBL2034802"
+        },
+        "CHEMBL4105939": {
+          "cosine": 0.9962556226151376,
+          "mapped_target": "CHEMBL4105844"
+        },
+        "CHEMBL4147": {
+          "cosine": 0.9982748882882487,
+          "mapped_target": "CHEMBL2801"
+        },
+        "CHEMBL4295586": {
+          "cosine": 0.9935728848810654,
+          "mapped_target": "CHEMBL5091"
+        },
+        "CHEMBL4295619": {
+          "cosine": 0.994232516058054,
+          "mapped_target": "CHEMBL3486"
+        },
+        "CHEMBL4295622": {
+          "cosine": 0.9979314005640448,
+          "mapped_target": "CHEMBL3927"
+        },
+        "CHEMBL4295665": {
+          "cosine": 0.9957391856773237,
+          "mapped_target": "CHEMBL4105844"
+        },
+        "CHEMBL4295971": {
+          "cosine": 0.9985364582576279,
+          "mapped_target": "CHEMBL4523481"
+        },
+        "CHEMBL4295998": {
+          "cosine": 0.9974623206187699,
+          "mapped_target": "CHEMBL4516"
+        },
+        "CHEMBL4296001": {
+          "cosine": 0.9939861334581842,
+          "mapped_target": "CHEMBL4630809"
+        },
+        "CHEMBL4307": {
+          "cosine": 0.9902551284960378,
+          "mapped_target": "CHEMBL5957"
+        },
+        "CHEMBL4423": {
+          "cosine": 0.9989814380405179,
+          "mapped_target": "CHEMBL4295552"
+        },
+        "CHEMBL4470": {
+          "cosine": 0.9925289161190393,
+          "mapped_target": "CHEMBL2366415"
+        },
+        "CHEMBL4523203": {
+          "cosine": 0.9954548439563798,
+          "mapped_target": "CHEMBL6032"
+        },
+        "CHEMBL4523210": {
+          "cosine": 0.9879867958389469,
+          "mapped_target": "CHEMBL4630859"
+        },
+        "CHEMBL4523229": {
+          "cosine": 0.9908053974643145,
+          "mapped_target": "CHEMBL3928"
+        },
+        "CHEMBL4523348": {
+          "cosine": 0.9994404479000497,
+          "mapped_target": "CHEMBL4523350"
+        },
+        "CHEMBL4523396": {
+          "cosine": 0.99482192379505,
+          "mapped_target": "CHEMBL2903"
+        },
+        "CHEMBL4523417": {
+          "cosine": 0.9915958541691392,
+          "mapped_target": "CHEMBL5081"
+        },
+        "CHEMBL4523435": {
+          "cosine": 0.9958590914425905,
+          "mapped_target": "CHEMBL4295828"
+        },
+        "CHEMBL4523448": {
+          "cosine": 0.9939859176324372,
+          "mapped_target": "CHEMBL3580522"
+        },
+        "CHEMBL4523457": {
+          "cosine": 0.9921233719941706,
+          "mapped_target": "CHEMBL1926496"
+        },
+        "CHEMBL4523582": {
+          "cosine": 0.9999123934486753,
+          "mapped_target": "CHEMBL5118"
+        },
+        "CHEMBL4524041": {
+          "cosine": 0.9991405440632618,
+          "mapped_target": "CHEMBL2079846"
+        },
+        "CHEMBL4594": {
+          "cosine": 0.993068815150707,
+          "mapped_target": "CHEMBL218"
+        },
+        "CHEMBL4630879": {
+          "cosine": 0.9920399184964863,
+          "mapped_target": "CHEMBL2525"
+        },
+        "CHEMBL4665585": {
+          "cosine": 0.996542848733539,
+          "mapped_target": "CHEMBL4477"
+        },
+        "CHEMBL4802064": {
+          "cosine": 0.9962571100659532,
+          "mapped_target": "CHEMBL5969"
+        },
+        "CHEMBL4879410": {
+          "cosine": 0.9929028682048696,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL4879459": {
+          "cosine": 0.9948289971458976,
+          "mapped_target": "CHEMBL3627583"
+        },
+        "CHEMBL4879514": {
+          "cosine": 0.9759562654938406,
+          "mapped_target": "CHEMBL4564"
+        },
+        "CHEMBL5002": {
+          "cosine": 0.9954569106429323,
+          "mapped_target": "CHEMBL5435"
+        },
+        "CHEMBL5027": {
+          "cosine": 0.9922204801608431,
+          "mapped_target": "CHEMBL1860"
+        },
+        "CHEMBL5158": {
+          "cosine": 0.9998548588049124,
+          "mapped_target": "CHEMBL4017"
+        },
+        "CHEMBL5169164": {
+          "cosine": 0.9902160063016137,
+          "mapped_target": "CHEMBL4175"
+        },
+        "CHEMBL5169188": {
+          "cosine": 0.9861724795734642,
+          "mapped_target": "CHEMBL3393"
+        },
+        "CHEMBL5244": {
+          "cosine": 0.990873329345418,
+          "mapped_target": "CHEMBL4295919"
+        },
+        "CHEMBL5275": {
+          "cosine": 0.9969050230237934,
+          "mapped_target": "CHEMBL5476"
+        },
+        "CHEMBL5291512": {
+          "cosine": 0.9932669490911742,
+          "mapped_target": "CHEMBL4295806"
+        },
+        "CHEMBL5305042": {
+          "cosine": 0.9918158346195314,
+          "mapped_target": "CHEMBL3085"
+        },
+        "CHEMBL5305044": {
+          "cosine": 0.992055769509024,
+          "mapped_target": "CHEMBL4973"
+        },
+        "CHEMBL5401": {
+          "cosine": 0.9957956618318187,
+          "mapped_target": "CHEMBL5330"
+        },
+        "CHEMBL5422": {
+          "cosine": 0.9994171136122614,
+          "mapped_target": "CHEMBL4630809"
+        },
+        "CHEMBL5426": {
+          "cosine": 0.9942444149951318,
+          "mapped_target": "CHEMBL3878"
+        },
+        "CHEMBL5465257": {
+          "cosine": 0.991806015203385,
+          "mapped_target": "CHEMBL5639"
+        },
+        "CHEMBL5465351": {
+          "cosine": 0.995998653270085,
+          "mapped_target": "CHEMBL3058"
+        },
+        "CHEMBL5465355": {
+          "cosine": 0.9913496643884161,
+          "mapped_target": "CHEMBL6082"
+        },
+        "CHEMBL5465386": {
+          "cosine": 0.9999999999999999,
+          "mapped_target": "CHEMBL1667695"
+        },
+        "CHEMBL5465521": {
+          "cosine": 0.9983471895346051,
+          "mapped_target": "CHEMBL2406899"
+        },
+        "CHEMBL5520": {
+          "cosine": 0.9972361701956926,
+          "mapped_target": "CHEMBL2793"
+        },
+        "CHEMBL5610": {
+          "cosine": 0.9905558605488386,
+          "mapped_target": "CHEMBL5338"
+        },
+        "CHEMBL5630": {
+          "cosine": 0.992705853811682,
+          "mapped_target": "CHEMBL5091"
+        },
+        "CHEMBL5642": {
+          "cosine": 0.9963322917254606,
+          "mapped_target": "CHEMBL4439"
+        },
+        "CHEMBL5668": {
+          "cosine": 0.9959403946411077,
+          "mapped_target": "CHEMBL3108641"
+        },
+        "CHEMBL5724588": {
+          "cosine": 0.9961941477795576,
+          "mapped_target": "CHEMBL4556"
+        },
+        "CHEMBL5724909": {
+          "cosine": 0.9778124936690897,
+          "mapped_target": "CHEMBL2065"
+        },
+        "CHEMBL5817": {
+          "cosine": 0.999561058067366,
+          "mapped_target": "CHEMBL5403"
+        },
+        "CHEMBL5838": {
+          "cosine": 0.9974452187546421,
+          "mapped_target": "CHEMBL1824"
+        },
+        "CHEMBL5918": {
+          "cosine": 0.9984906829343544,
+          "mapped_target": "CHEMBL3004"
+        },
+        "CHEMBL5964": {
+          "cosine": 0.9927382515483153,
+          "mapped_target": "CHEMBL4295806"
+        },
+        "CHEMBL6000": {
+          "cosine": 0.9941684537923029,
+          "mapped_target": "CHEMBL5819"
+        },
+        "CHEMBL6025": {
+          "cosine": 0.998928197720646,
+          "mapped_target": "CHEMBL2976"
+        },
+        "CHEMBL6066156": {
+          "cosine": 0.9964400931871203,
+          "mapped_target": "CHEMBL3985"
+        },
+        "CHEMBL6066206": {
+          "cosine": 0.993416805118621,
+          "mapped_target": "CHEMBL4001"
+        },
+        "CHEMBL6066962": {
+          "cosine": 0.9896887586695339,
+          "mapped_target": "CHEMBL1250350"
+        },
+        "CHEMBL6067171": {
+          "cosine": 0.9924769271287918,
+          "mapped_target": "CHEMBL1255126"
+        },
+        "CHEMBL6067223": {
+          "cosine": 0.9977480483552024,
+          "mapped_target": "CHEMBL3568"
+        },
+        "CHEMBL6067324": {
+          "cosine": 0.9838322633971791,
+          "mapped_target": "CHEMBL3885670"
+        },
+        "CHEMBL6089": {
+          "cosine": 0.9843751367196037,
+          "mapped_target": "CHEMBL1681615"
+        },
+        "CHEMBL6195650": {
+          "cosine": 0.9929967537096792,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL6195741": {
+          "cosine": 0.9927319535441997,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL6195760": {
+          "cosine": 0.9985236673550439,
+          "mapped_target": "CHEMBL1981"
+        },
+        "CHEMBL6196063": {
+          "cosine": 0.9992670508834197,
+          "mapped_target": "CHEMBL4523350"
+        },
+        "CHEMBL6196073": {
+          "cosine": 0.9813963369865697,
+          "mapped_target": "CHEMBL5409"
+        },
+        "CHEMBL6196074": {
+          "cosine": 0.9948047680770621,
+          "mapped_target": "CHEMBL4068"
+        },
+        "CHEMBL6196077": {
+          "cosine": 0.9969943088074015,
+          "mapped_target": "CHEMBL1807"
+        },
+        "CHEMBL6196084": {
+          "cosine": 0.9873120020874805,
+          "mapped_target": "CHEMBL4501"
+        },
+        "CHEMBL6196085": {
+          "cosine": 0.9953958819510039,
+          "mapped_target": "CHEMBL5151"
+        },
+        "CHEMBL6196086": {
+          "cosine": 0.9891592853361303,
+          "mapped_target": "CHEMBL4096"
+        },
+        "CHEMBL6196088": {
+          "cosine": 0.9918309885020833,
+          "mapped_target": "CHEMBL5334"
+        },
+        "CHEMBL6196090": {
+          "cosine": 0.9939718643529707,
+          "mapped_target": "CHEMBL4105942"
+        },
+        "CHEMBL6196095": {
+          "cosine": 0.9914040462894477,
+          "mapped_target": "CHEMBL3202"
+        },
+        "CHEMBL6196107": {
+          "cosine": 0.9956269537326743,
+          "mapped_target": "CHEMBL4680040"
+        },
+        "CHEMBL6196108": {
+          "cosine": 0.9936216154501424,
+          "mapped_target": "CHEMBL4295701"
+        },
+        "CHEMBL6196111": {
+          "cosine": 0.9975741498227751,
+          "mapped_target": "CHEMBL5358"
+        },
+        "CHEMBL6196113": {
+          "cosine": 0.9909571952221662,
+          "mapped_target": "CHEMBL4316"
+        },
+        "CHEMBL6196115": {
+          "cosine": 0.9902470872111288,
+          "mapped_target": "CHEMBL4316"
+        },
+        "CHEMBL6196119": {
+          "cosine": 0.9937764750211281,
+          "mapped_target": "CHEMBL1935"
+        },
+        "CHEMBL6196120": {
+          "cosine": 0.9908865726453279,
+          "mapped_target": "CHEMBL2535"
+        },
+        "CHEMBL6196142": {
+          "cosine": 0.9812766525834684,
+          "mapped_target": "CHEMBL1914274"
+        },
+        "CHEMBL6196143": {
+          "cosine": 0.9696113954410723,
+          "mapped_target": "CHEMBL4213"
+        },
+        "CHEMBL6196144": {
+          "cosine": 0.9908444500758772,
+          "mapped_target": "CHEMBL2216744"
+        },
+        "CHEMBL6196146": {
+          "cosine": 0.9886086491593815,
+          "mapped_target": "CHEMBL3627583"
+        },
+        "CHEMBL6196181": {
+          "cosine": 0.998851107629804,
+          "mapped_target": "CHEMBL3797"
+        },
+        "CHEMBL6196188": {
+          "cosine": 0.9909266192752441,
+          "mapped_target": "CHEMBL4522"
+        },
+        "CHEMBL6196189": {
+          "cosine": 0.9912979038266039,
+          "mapped_target": "CHEMBL2366408"
+        }
+      },
+      "s1_seed20260719": {
+        "CHEMBL1075060": {
+          "cosine": 0.9979073886400305,
+          "mapped_target": "CHEMBL1075097"
+        },
+        "CHEMBL1287627": {
+          "cosine": 0.9962584939518959,
+          "mapped_target": "CHEMBL1287628"
+        },
+        "CHEMBL1293229": {
+          "cosine": 0.9960477464942846,
+          "mapped_target": "CHEMBL6006"
+        },
+        "CHEMBL1293258": {
+          "cosine": 0.9945680433729306,
+          "mapped_target": "CHEMBL5432"
+        },
+        "CHEMBL1741219": {
+          "cosine": 0.9985612061856811,
+          "mapped_target": "CHEMBL4523481"
+        },
+        "CHEMBL1743123": {
+          "cosine": 0.995713008817505,
+          "mapped_target": "CHEMBL1743121"
+        },
+        "CHEMBL1743128": {
+          "cosine": 0.9984937011287053,
+          "mapped_target": "CHEMBL5748"
+        },
+        "CHEMBL1743129": {
+          "cosine": 0.9993259956489873,
+          "mapped_target": "CHEMBL2573"
+        },
+        "CHEMBL1744526": {
+          "cosine": 0.9938766753254141,
+          "mapped_target": "CHEMBL3480"
+        },
+        "CHEMBL1795108": {
+          "cosine": 0.9970683439764545,
+          "mapped_target": "CHEMBL3720"
+        },
+        "CHEMBL1795140": {
+          "cosine": 0.9925960177480578,
+          "mapped_target": "CHEMBL5982"
+        },
+        "CHEMBL1795192": {
+          "cosine": 0.9974885638218582,
+          "mapped_target": "CHEMBL3559692"
+        },
+        "CHEMBL1869": {
+          "cosine": 0.9947230223892515,
+          "mapped_target": "CHEMBL1938208"
+        },
+        "CHEMBL1926497": {
+          "cosine": 0.9957194255794961,
+          "mapped_target": "CHEMBL1250402"
+        },
+        "CHEMBL1939": {
+          "cosine": 0.9943672236107282,
+          "mapped_target": "CHEMBL5192"
+        },
+        "CHEMBL2045": {
+          "cosine": 0.999691349838694,
+          "mapped_target": "CHEMBL2478"
+        },
+        "CHEMBL2052034": {
+          "cosine": 0.9952563660065882,
+          "mapped_target": "CHEMBL4316"
+        },
+        "CHEMBL2098": {
+          "cosine": 0.9918344274618386,
+          "mapped_target": "CHEMBL3590"
+        },
+        "CHEMBL2184": {
+          "cosine": 0.9943864118213447,
+          "mapped_target": "CHEMBL2888"
+        },
+        "CHEMBL2188": {
+          "cosine": 0.9965307613287492,
+          "mapped_target": "CHEMBL2001"
+        },
+        "CHEMBL2311242": {
+          "cosine": 0.9915522779747212,
+          "mapped_target": "CHEMBL3842"
+        },
+        "CHEMBL2331065": {
+          "cosine": 0.9955486650452461,
+          "mapped_target": "CHEMBL3774295"
+        },
+        "CHEMBL2359": {
+          "cosine": 0.99834291601434,
+          "mapped_target": "CHEMBL2801"
+        },
+        "CHEMBL2366516": {
+          "cosine": 0.99180008731074,
+          "mapped_target": "CHEMBL247"
+        },
+        "CHEMBL3108646": {
+          "cosine": 0.9981339656258204,
+          "mapped_target": "CHEMBL3108645"
+        },
+        "CHEMBL3108647": {
+          "cosine": 0.9976090146784605,
+          "mapped_target": "CHEMBL1293299"
+        },
+        "CHEMBL3191": {
+          "cosine": 0.993611036070407,
+          "mapped_target": "CHEMBL2274"
+        },
+        "CHEMBL3286074": {
+          "cosine": 0.9576954297324459,
+          "mapped_target": "CHEMBL5847"
+        },
+        "CHEMBL3334416": {
+          "cosine": 0.9959640295652792,
+          "mapped_target": "CHEMBL4295828"
+        },
+        "CHEMBL3378": {
+          "cosine": 0.9924157293669144,
+          "mapped_target": "CHEMBL5330"
+        },
+        "CHEMBL3414410": {
+          "cosine": 0.9989188675918577,
+          "mapped_target": "CHEMBL2868"
+        },
+        "CHEMBL3450": {
+          "cosine": 0.9985225327601087,
+          "mapped_target": "CHEMBL3012"
+        },
+        "CHEMBL3540": {
+          "cosine": 0.993280005822864,
+          "mapped_target": "CHEMBL3037"
+        },
+        "CHEMBL3580503": {
+          "cosine": 0.9978116443056938,
+          "mapped_target": "CHEMBL4303"
+        },
+        "CHEMBL3588732": {
+          "cosine": 1.0,
+          "mapped_target": "CHEMBL3486"
+        },
+        "CHEMBL3588738": {
+          "cosine": 0.9977099031244535,
+          "mapped_target": "CHEMBL3784906"
+        },
+        "CHEMBL3588739": {
+          "cosine": 0.9975499598962371,
+          "mapped_target": "CHEMBL1293299"
+        },
+        "CHEMBL3611962": {
+          "cosine": 0.9841903524384196,
+          "mapped_target": "CHEMBL6069"
+        },
+        "CHEMBL3621025": {
+          "cosine": 1.0000000000000002,
+          "mapped_target": "CHEMBL4595"
+        },
+        "CHEMBL3621037": {
+          "cosine": 0.9890961463625813,
+          "mapped_target": "CHEMBL5405"
+        },
+        "CHEMBL3638349": {
+          "cosine": 0.9918313033424496,
+          "mapped_target": "CHEMBL2759"
+        },
+        "CHEMBL3710403": {
+          "cosine": 0.9957804797193943,
+          "mapped_target": "CHEMBL3708585"
+        },
+        "CHEMBL3774300": {
+          "cosine": 0.9989100896169312,
+          "mapped_target": "CHEMBL3774298"
+        },
+        "CHEMBL3797019": {
+          "cosine": 0.9978947413143646,
+          "mapped_target": "CHEMBL3804751"
+        },
+        "CHEMBL3859": {
+          "cosine": 0.9971009050872838,
+          "mapped_target": "CHEMBL1978"
+        },
+        "CHEMBL3866": {
+          "cosine": 0.9998870177794063,
+          "mapped_target": "CHEMBL1980"
+        },
+        "CHEMBL3871": {
+          "cosine": 0.9987286414259222,
+          "mapped_target": "CHEMBL2246"
+        },
+        "CHEMBL3890": {
+          "cosine": 0.9953094538227737,
+          "mapped_target": "CHEMBL5378"
+        },
+        "CHEMBL3984": {
+          "cosine": 0.9946108232596989,
+          "mapped_target": "CHEMBL5334"
+        },
+        "CHEMBL4089": {
+          "cosine": 0.9899397363540363,
+          "mapped_target": "CHEMBL1921666"
+        },
+        "CHEMBL4091": {
+          "cosine": 0.9934500524960672,
+          "mapped_target": "CHEMBL5866"
+        },
+        "CHEMBL4105702": {
+          "cosine": 0.9892415414371977,
+          "mapped_target": "CHEMBL3891"
+        },
+        "CHEMBL4105749": {
+          "cosine": 0.9971107613867248,
+          "mapped_target": "CHEMBL2034802"
+        },
+        "CHEMBL4105939": {
+          "cosine": 0.9962556226151376,
+          "mapped_target": "CHEMBL4105844"
+        },
+        "CHEMBL4147": {
+          "cosine": 0.9982748882882487,
+          "mapped_target": "CHEMBL2801"
+        },
+        "CHEMBL4295586": {
+          "cosine": 0.9935728848810654,
+          "mapped_target": "CHEMBL5091"
+        },
+        "CHEMBL4295619": {
+          "cosine": 0.994232516058054,
+          "mapped_target": "CHEMBL3486"
+        },
+        "CHEMBL4295622": {
+          "cosine": 0.9979314005640448,
+          "mapped_target": "CHEMBL3927"
+        },
+        "CHEMBL4295665": {
+          "cosine": 0.9957391856773237,
+          "mapped_target": "CHEMBL4105844"
+        },
+        "CHEMBL4295971": {
+          "cosine": 0.9985364582576279,
+          "mapped_target": "CHEMBL4523481"
+        },
+        "CHEMBL4295998": {
+          "cosine": 0.9974623206187699,
+          "mapped_target": "CHEMBL4516"
+        },
+        "CHEMBL4296001": {
+          "cosine": 0.9939861334581842,
+          "mapped_target": "CHEMBL4630809"
+        },
+        "CHEMBL4307": {
+          "cosine": 0.9902551284960378,
+          "mapped_target": "CHEMBL5957"
+        },
+        "CHEMBL4423": {
+          "cosine": 0.9989814380405179,
+          "mapped_target": "CHEMBL4295552"
+        },
+        "CHEMBL4470": {
+          "cosine": 0.9925289161190393,
+          "mapped_target": "CHEMBL2366415"
+        },
+        "CHEMBL4523203": {
+          "cosine": 0.9954548439563798,
+          "mapped_target": "CHEMBL6032"
+        },
+        "CHEMBL4523210": {
+          "cosine": 0.9879867958389469,
+          "mapped_target": "CHEMBL4630859"
+        },
+        "CHEMBL4523229": {
+          "cosine": 0.9908053974643145,
+          "mapped_target": "CHEMBL3928"
+        },
+        "CHEMBL4523348": {
+          "cosine": 0.9994404479000497,
+          "mapped_target": "CHEMBL4523350"
+        },
+        "CHEMBL4523396": {
+          "cosine": 0.99482192379505,
+          "mapped_target": "CHEMBL2903"
+        },
+        "CHEMBL4523417": {
+          "cosine": 0.9915958541691392,
+          "mapped_target": "CHEMBL5081"
+        },
+        "CHEMBL4523435": {
+          "cosine": 0.9958590914425905,
+          "mapped_target": "CHEMBL4295828"
+        },
+        "CHEMBL4523448": {
+          "cosine": 0.9939859176324372,
+          "mapped_target": "CHEMBL3580522"
+        },
+        "CHEMBL4523457": {
+          "cosine": 0.9921233719941706,
+          "mapped_target": "CHEMBL1926496"
+        },
+        "CHEMBL4523582": {
+          "cosine": 0.9999123934486753,
+          "mapped_target": "CHEMBL5118"
+        },
+        "CHEMBL4524041": {
+          "cosine": 0.9991405440632618,
+          "mapped_target": "CHEMBL2079846"
+        },
+        "CHEMBL4594": {
+          "cosine": 0.993068815150707,
+          "mapped_target": "CHEMBL218"
+        },
+        "CHEMBL4630879": {
+          "cosine": 0.9920399184964863,
+          "mapped_target": "CHEMBL2525"
+        },
+        "CHEMBL4665585": {
+          "cosine": 0.996542848733539,
+          "mapped_target": "CHEMBL4477"
+        },
+        "CHEMBL4802064": {
+          "cosine": 0.9962571100659532,
+          "mapped_target": "CHEMBL5969"
+        },
+        "CHEMBL4879410": {
+          "cosine": 0.9929028682048696,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL4879459": {
+          "cosine": 0.9948289971458976,
+          "mapped_target": "CHEMBL3627583"
+        },
+        "CHEMBL4879514": {
+          "cosine": 0.9759562654938406,
+          "mapped_target": "CHEMBL4564"
+        },
+        "CHEMBL5002": {
+          "cosine": 0.9954569106429323,
+          "mapped_target": "CHEMBL5435"
+        },
+        "CHEMBL5027": {
+          "cosine": 0.9922204801608431,
+          "mapped_target": "CHEMBL1860"
+        },
+        "CHEMBL5158": {
+          "cosine": 0.9998548588049124,
+          "mapped_target": "CHEMBL4017"
+        },
+        "CHEMBL5169164": {
+          "cosine": 0.9902160063016137,
+          "mapped_target": "CHEMBL4175"
+        },
+        "CHEMBL5169188": {
+          "cosine": 0.9861724795734642,
+          "mapped_target": "CHEMBL3393"
+        },
+        "CHEMBL5244": {
+          "cosine": 0.990873329345418,
+          "mapped_target": "CHEMBL4295919"
+        },
+        "CHEMBL5275": {
+          "cosine": 0.9969050230237934,
+          "mapped_target": "CHEMBL5476"
+        },
+        "CHEMBL5291512": {
+          "cosine": 0.9932669490911742,
+          "mapped_target": "CHEMBL4295806"
+        },
+        "CHEMBL5305042": {
+          "cosine": 0.9918158346195314,
+          "mapped_target": "CHEMBL3085"
+        },
+        "CHEMBL5305044": {
+          "cosine": 0.992055769509024,
+          "mapped_target": "CHEMBL4973"
+        },
+        "CHEMBL5401": {
+          "cosine": 0.9957956618318187,
+          "mapped_target": "CHEMBL5330"
+        },
+        "CHEMBL5422": {
+          "cosine": 0.9994171136122614,
+          "mapped_target": "CHEMBL4630809"
+        },
+        "CHEMBL5426": {
+          "cosine": 0.9942444149951318,
+          "mapped_target": "CHEMBL3878"
+        },
+        "CHEMBL5465257": {
+          "cosine": 0.991806015203385,
+          "mapped_target": "CHEMBL5639"
+        },
+        "CHEMBL5465351": {
+          "cosine": 0.995998653270085,
+          "mapped_target": "CHEMBL3058"
+        },
+        "CHEMBL5465355": {
+          "cosine": 0.9913496643884161,
+          "mapped_target": "CHEMBL6082"
+        },
+        "CHEMBL5465386": {
+          "cosine": 0.9999999999999999,
+          "mapped_target": "CHEMBL1667695"
+        },
+        "CHEMBL5465521": {
+          "cosine": 0.9983471895346051,
+          "mapped_target": "CHEMBL2406899"
+        },
+        "CHEMBL5520": {
+          "cosine": 0.9972361701956926,
+          "mapped_target": "CHEMBL2793"
+        },
+        "CHEMBL5610": {
+          "cosine": 0.9905558605488386,
+          "mapped_target": "CHEMBL5338"
+        },
+        "CHEMBL5630": {
+          "cosine": 0.992705853811682,
+          "mapped_target": "CHEMBL5091"
+        },
+        "CHEMBL5642": {
+          "cosine": 0.9963322917254606,
+          "mapped_target": "CHEMBL4439"
+        },
+        "CHEMBL5668": {
+          "cosine": 0.9959403946411077,
+          "mapped_target": "CHEMBL3108641"
+        },
+        "CHEMBL5724588": {
+          "cosine": 0.9961941477795576,
+          "mapped_target": "CHEMBL4556"
+        },
+        "CHEMBL5724909": {
+          "cosine": 0.9778124936690897,
+          "mapped_target": "CHEMBL2065"
+        },
+        "CHEMBL5817": {
+          "cosine": 0.999561058067366,
+          "mapped_target": "CHEMBL5403"
+        },
+        "CHEMBL5838": {
+          "cosine": 0.9974452187546421,
+          "mapped_target": "CHEMBL1824"
+        },
+        "CHEMBL5918": {
+          "cosine": 0.9984906829343544,
+          "mapped_target": "CHEMBL3004"
+        },
+        "CHEMBL5964": {
+          "cosine": 0.9927382515483153,
+          "mapped_target": "CHEMBL4295806"
+        },
+        "CHEMBL6000": {
+          "cosine": 0.9941684537923029,
+          "mapped_target": "CHEMBL5819"
+        },
+        "CHEMBL6025": {
+          "cosine": 0.998928197720646,
+          "mapped_target": "CHEMBL2976"
+        },
+        "CHEMBL6066156": {
+          "cosine": 0.9964400931871203,
+          "mapped_target": "CHEMBL3985"
+        },
+        "CHEMBL6066206": {
+          "cosine": 0.993416805118621,
+          "mapped_target": "CHEMBL4001"
+        },
+        "CHEMBL6066962": {
+          "cosine": 0.9896887586695339,
+          "mapped_target": "CHEMBL1250350"
+        },
+        "CHEMBL6067171": {
+          "cosine": 0.9924769271287918,
+          "mapped_target": "CHEMBL1255126"
+        },
+        "CHEMBL6067223": {
+          "cosine": 0.9977480483552024,
+          "mapped_target": "CHEMBL3568"
+        },
+        "CHEMBL6067324": {
+          "cosine": 0.9838322633971791,
+          "mapped_target": "CHEMBL3885670"
+        },
+        "CHEMBL6089": {
+          "cosine": 0.9843751367196037,
+          "mapped_target": "CHEMBL1681615"
+        },
+        "CHEMBL6195650": {
+          "cosine": 0.9929967537096792,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL6195741": {
+          "cosine": 0.9927319535441997,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL6195760": {
+          "cosine": 0.9985236673550439,
+          "mapped_target": "CHEMBL1981"
+        },
+        "CHEMBL6196063": {
+          "cosine": 0.9992670508834197,
+          "mapped_target": "CHEMBL4523350"
+        },
+        "CHEMBL6196073": {
+          "cosine": 0.9813963369865697,
+          "mapped_target": "CHEMBL5409"
+        },
+        "CHEMBL6196074": {
+          "cosine": 0.9948047680770621,
+          "mapped_target": "CHEMBL4068"
+        },
+        "CHEMBL6196077": {
+          "cosine": 0.9969943088074015,
+          "mapped_target": "CHEMBL1807"
+        },
+        "CHEMBL6196084": {
+          "cosine": 0.9873120020874805,
+          "mapped_target": "CHEMBL4501"
+        },
+        "CHEMBL6196085": {
+          "cosine": 0.9953958819510039,
+          "mapped_target": "CHEMBL5151"
+        },
+        "CHEMBL6196086": {
+          "cosine": 0.9891592853361303,
+          "mapped_target": "CHEMBL4096"
+        },
+        "CHEMBL6196088": {
+          "cosine": 0.9918309885020833,
+          "mapped_target": "CHEMBL5334"
+        },
+        "CHEMBL6196090": {
+          "cosine": 0.9939718643529707,
+          "mapped_target": "CHEMBL4105942"
+        },
+        "CHEMBL6196095": {
+          "cosine": 0.9914040462894477,
+          "mapped_target": "CHEMBL3202"
+        },
+        "CHEMBL6196107": {
+          "cosine": 0.9956269537326743,
+          "mapped_target": "CHEMBL4680040"
+        },
+        "CHEMBL6196108": {
+          "cosine": 0.9936216154501424,
+          "mapped_target": "CHEMBL4295701"
+        },
+        "CHEMBL6196111": {
+          "cosine": 0.9975741498227751,
+          "mapped_target": "CHEMBL5358"
+        },
+        "CHEMBL6196113": {
+          "cosine": 0.9909571952221662,
+          "mapped_target": "CHEMBL4316"
+        },
+        "CHEMBL6196115": {
+          "cosine": 0.9902470872111288,
+          "mapped_target": "CHEMBL4316"
+        },
+        "CHEMBL6196119": {
+          "cosine": 0.9937764750211281,
+          "mapped_target": "CHEMBL1935"
+        },
+        "CHEMBL6196120": {
+          "cosine": 0.9908865726453279,
+          "mapped_target": "CHEMBL2535"
+        },
+        "CHEMBL6196142": {
+          "cosine": 0.9812766525834684,
+          "mapped_target": "CHEMBL1914274"
+        },
+        "CHEMBL6196143": {
+          "cosine": 0.9696113954410723,
+          "mapped_target": "CHEMBL4213"
+        },
+        "CHEMBL6196144": {
+          "cosine": 0.9908444500758772,
+          "mapped_target": "CHEMBL2216744"
+        },
+        "CHEMBL6196146": {
+          "cosine": 0.9886086491593815,
+          "mapped_target": "CHEMBL3627583"
+        },
+        "CHEMBL6196181": {
+          "cosine": 0.998851107629804,
+          "mapped_target": "CHEMBL3797"
+        },
+        "CHEMBL6196188": {
+          "cosine": 0.9909266192752441,
+          "mapped_target": "CHEMBL4522"
+        },
+        "CHEMBL6196189": {
+          "cosine": 0.9912979038266039,
+          "mapped_target": "CHEMBL2366408"
+        }
+      },
+      "s1_seed20260720": {
+        "CHEMBL1075060": {
+          "cosine": 0.9979073886400305,
+          "mapped_target": "CHEMBL1075097"
+        },
+        "CHEMBL1287627": {
+          "cosine": 0.9962584939518959,
+          "mapped_target": "CHEMBL1287628"
+        },
+        "CHEMBL1293229": {
+          "cosine": 0.9960477464942846,
+          "mapped_target": "CHEMBL6006"
+        },
+        "CHEMBL1293258": {
+          "cosine": 0.9945680433729306,
+          "mapped_target": "CHEMBL5432"
+        },
+        "CHEMBL1741219": {
+          "cosine": 0.9985612061856811,
+          "mapped_target": "CHEMBL4523481"
+        },
+        "CHEMBL1743123": {
+          "cosine": 0.995713008817505,
+          "mapped_target": "CHEMBL1743121"
+        },
+        "CHEMBL1743128": {
+          "cosine": 0.9984937011287053,
+          "mapped_target": "CHEMBL5748"
+        },
+        "CHEMBL1743129": {
+          "cosine": 0.9993259956489873,
+          "mapped_target": "CHEMBL2573"
+        },
+        "CHEMBL1744526": {
+          "cosine": 0.9938766753254141,
+          "mapped_target": "CHEMBL3480"
+        },
+        "CHEMBL1795108": {
+          "cosine": 0.9970683439764545,
+          "mapped_target": "CHEMBL3720"
+        },
+        "CHEMBL1795140": {
+          "cosine": 0.9925960177480578,
+          "mapped_target": "CHEMBL5982"
+        },
+        "CHEMBL1795192": {
+          "cosine": 0.9974885638218582,
+          "mapped_target": "CHEMBL3559692"
+        },
+        "CHEMBL1869": {
+          "cosine": 0.9947230223892515,
+          "mapped_target": "CHEMBL1938208"
+        },
+        "CHEMBL1926497": {
+          "cosine": 0.9957194255794961,
+          "mapped_target": "CHEMBL1250402"
+        },
+        "CHEMBL1939": {
+          "cosine": 0.9943672236107282,
+          "mapped_target": "CHEMBL5192"
+        },
+        "CHEMBL2045": {
+          "cosine": 0.999691349838694,
+          "mapped_target": "CHEMBL2478"
+        },
+        "CHEMBL2052034": {
+          "cosine": 0.9952563660065882,
+          "mapped_target": "CHEMBL4316"
+        },
+        "CHEMBL2098": {
+          "cosine": 0.9918344274618386,
+          "mapped_target": "CHEMBL3590"
+        },
+        "CHEMBL2184": {
+          "cosine": 0.9943864118213447,
+          "mapped_target": "CHEMBL2888"
+        },
+        "CHEMBL2188": {
+          "cosine": 0.9965307613287492,
+          "mapped_target": "CHEMBL2001"
+        },
+        "CHEMBL2311242": {
+          "cosine": 0.9915522779747212,
+          "mapped_target": "CHEMBL3842"
+        },
+        "CHEMBL2331065": {
+          "cosine": 0.9955486650452461,
+          "mapped_target": "CHEMBL3774295"
+        },
+        "CHEMBL2359": {
+          "cosine": 0.99834291601434,
+          "mapped_target": "CHEMBL2801"
+        },
+        "CHEMBL2366516": {
+          "cosine": 0.99180008731074,
+          "mapped_target": "CHEMBL247"
+        },
+        "CHEMBL3108646": {
+          "cosine": 0.9981339656258204,
+          "mapped_target": "CHEMBL3108645"
+        },
+        "CHEMBL3108647": {
+          "cosine": 0.9976090146784605,
+          "mapped_target": "CHEMBL1293299"
+        },
+        "CHEMBL3191": {
+          "cosine": 0.993611036070407,
+          "mapped_target": "CHEMBL2274"
+        },
+        "CHEMBL3286074": {
+          "cosine": 0.9576954297324459,
+          "mapped_target": "CHEMBL5847"
+        },
+        "CHEMBL3334416": {
+          "cosine": 0.9959640295652792,
+          "mapped_target": "CHEMBL4295828"
+        },
+        "CHEMBL3378": {
+          "cosine": 0.9924157293669144,
+          "mapped_target": "CHEMBL5330"
+        },
+        "CHEMBL3414410": {
+          "cosine": 0.9989188675918577,
+          "mapped_target": "CHEMBL2868"
+        },
+        "CHEMBL3450": {
+          "cosine": 0.9985225327601087,
+          "mapped_target": "CHEMBL3012"
+        },
+        "CHEMBL3540": {
+          "cosine": 0.993280005822864,
+          "mapped_target": "CHEMBL3037"
+        },
+        "CHEMBL3580503": {
+          "cosine": 0.9978116443056938,
+          "mapped_target": "CHEMBL4303"
+        },
+        "CHEMBL3588732": {
+          "cosine": 1.0,
+          "mapped_target": "CHEMBL3486"
+        },
+        "CHEMBL3588738": {
+          "cosine": 0.9977099031244535,
+          "mapped_target": "CHEMBL3784906"
+        },
+        "CHEMBL3588739": {
+          "cosine": 0.9975499598962371,
+          "mapped_target": "CHEMBL1293299"
+        },
+        "CHEMBL3611962": {
+          "cosine": 0.9841903524384196,
+          "mapped_target": "CHEMBL6069"
+        },
+        "CHEMBL3621025": {
+          "cosine": 1.0000000000000002,
+          "mapped_target": "CHEMBL4595"
+        },
+        "CHEMBL3621037": {
+          "cosine": 0.9890961463625813,
+          "mapped_target": "CHEMBL5405"
+        },
+        "CHEMBL3638349": {
+          "cosine": 0.9918313033424496,
+          "mapped_target": "CHEMBL2759"
+        },
+        "CHEMBL3710403": {
+          "cosine": 0.9957804797193943,
+          "mapped_target": "CHEMBL3708585"
+        },
+        "CHEMBL3774300": {
+          "cosine": 0.9989100896169312,
+          "mapped_target": "CHEMBL3774298"
+        },
+        "CHEMBL3797019": {
+          "cosine": 0.9978947413143646,
+          "mapped_target": "CHEMBL3804751"
+        },
+        "CHEMBL3859": {
+          "cosine": 0.9971009050872838,
+          "mapped_target": "CHEMBL1978"
+        },
+        "CHEMBL3866": {
+          "cosine": 0.9998870177794063,
+          "mapped_target": "CHEMBL1980"
+        },
+        "CHEMBL3871": {
+          "cosine": 0.9987286414259222,
+          "mapped_target": "CHEMBL2246"
+        },
+        "CHEMBL3890": {
+          "cosine": 0.9953094538227737,
+          "mapped_target": "CHEMBL5378"
+        },
+        "CHEMBL3984": {
+          "cosine": 0.9946108232596989,
+          "mapped_target": "CHEMBL5334"
+        },
+        "CHEMBL4089": {
+          "cosine": 0.9899397363540363,
+          "mapped_target": "CHEMBL1921666"
+        },
+        "CHEMBL4091": {
+          "cosine": 0.9934500524960672,
+          "mapped_target": "CHEMBL5866"
+        },
+        "CHEMBL4105702": {
+          "cosine": 0.9892415414371977,
+          "mapped_target": "CHEMBL3891"
+        },
+        "CHEMBL4105749": {
+          "cosine": 0.9971107613867248,
+          "mapped_target": "CHEMBL2034802"
+        },
+        "CHEMBL4105939": {
+          "cosine": 0.9962556226151376,
+          "mapped_target": "CHEMBL4105844"
+        },
+        "CHEMBL4147": {
+          "cosine": 0.9982748882882487,
+          "mapped_target": "CHEMBL2801"
+        },
+        "CHEMBL4295586": {
+          "cosine": 0.9935728848810654,
+          "mapped_target": "CHEMBL5091"
+        },
+        "CHEMBL4295619": {
+          "cosine": 0.994232516058054,
+          "mapped_target": "CHEMBL3486"
+        },
+        "CHEMBL4295622": {
+          "cosine": 0.9979314005640448,
+          "mapped_target": "CHEMBL3927"
+        },
+        "CHEMBL4295665": {
+          "cosine": 0.9957391856773237,
+          "mapped_target": "CHEMBL4105844"
+        },
+        "CHEMBL4295971": {
+          "cosine": 0.9985364582576279,
+          "mapped_target": "CHEMBL4523481"
+        },
+        "CHEMBL4295998": {
+          "cosine": 0.9974623206187699,
+          "mapped_target": "CHEMBL4516"
+        },
+        "CHEMBL4296001": {
+          "cosine": 0.9939861334581842,
+          "mapped_target": "CHEMBL4630809"
+        },
+        "CHEMBL4307": {
+          "cosine": 0.9902551284960378,
+          "mapped_target": "CHEMBL5957"
+        },
+        "CHEMBL4423": {
+          "cosine": 0.9989814380405179,
+          "mapped_target": "CHEMBL4295552"
+        },
+        "CHEMBL4470": {
+          "cosine": 0.9925289161190393,
+          "mapped_target": "CHEMBL2366415"
+        },
+        "CHEMBL4523203": {
+          "cosine": 0.9954548439563798,
+          "mapped_target": "CHEMBL6032"
+        },
+        "CHEMBL4523210": {
+          "cosine": 0.9879867958389469,
+          "mapped_target": "CHEMBL4630859"
+        },
+        "CHEMBL4523229": {
+          "cosine": 0.9908053974643145,
+          "mapped_target": "CHEMBL3928"
+        },
+        "CHEMBL4523348": {
+          "cosine": 0.9994404479000497,
+          "mapped_target": "CHEMBL4523350"
+        },
+        "CHEMBL4523396": {
+          "cosine": 0.99482192379505,
+          "mapped_target": "CHEMBL2903"
+        },
+        "CHEMBL4523417": {
+          "cosine": 0.9915958541691392,
+          "mapped_target": "CHEMBL5081"
+        },
+        "CHEMBL4523435": {
+          "cosine": 0.9958590914425905,
+          "mapped_target": "CHEMBL4295828"
+        },
+        "CHEMBL4523448": {
+          "cosine": 0.9939859176324372,
+          "mapped_target": "CHEMBL3580522"
+        },
+        "CHEMBL4523457": {
+          "cosine": 0.9921233719941706,
+          "mapped_target": "CHEMBL1926496"
+        },
+        "CHEMBL4523582": {
+          "cosine": 0.9999123934486753,
+          "mapped_target": "CHEMBL5118"
+        },
+        "CHEMBL4524041": {
+          "cosine": 0.9991405440632618,
+          "mapped_target": "CHEMBL2079846"
+        },
+        "CHEMBL4594": {
+          "cosine": 0.993068815150707,
+          "mapped_target": "CHEMBL218"
+        },
+        "CHEMBL4630879": {
+          "cosine": 0.9920399184964863,
+          "mapped_target": "CHEMBL2525"
+        },
+        "CHEMBL4665585": {
+          "cosine": 0.996542848733539,
+          "mapped_target": "CHEMBL4477"
+        },
+        "CHEMBL4802064": {
+          "cosine": 0.9962571100659532,
+          "mapped_target": "CHEMBL5969"
+        },
+        "CHEMBL4879410": {
+          "cosine": 0.9929028682048696,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL4879459": {
+          "cosine": 0.9948289971458976,
+          "mapped_target": "CHEMBL3627583"
+        },
+        "CHEMBL4879514": {
+          "cosine": 0.9759562654938406,
+          "mapped_target": "CHEMBL4564"
+        },
+        "CHEMBL5002": {
+          "cosine": 0.9954569106429323,
+          "mapped_target": "CHEMBL5435"
+        },
+        "CHEMBL5027": {
+          "cosine": 0.9922204801608431,
+          "mapped_target": "CHEMBL1860"
+        },
+        "CHEMBL5158": {
+          "cosine": 0.9998548588049124,
+          "mapped_target": "CHEMBL4017"
+        },
+        "CHEMBL5169164": {
+          "cosine": 0.9902160063016137,
+          "mapped_target": "CHEMBL4175"
+        },
+        "CHEMBL5169188": {
+          "cosine": 0.9861724795734642,
+          "mapped_target": "CHEMBL3393"
+        },
+        "CHEMBL5244": {
+          "cosine": 0.990873329345418,
+          "mapped_target": "CHEMBL4295919"
+        },
+        "CHEMBL5275": {
+          "cosine": 0.9969050230237934,
+          "mapped_target": "CHEMBL5476"
+        },
+        "CHEMBL5291512": {
+          "cosine": 0.9932669490911742,
+          "mapped_target": "CHEMBL4295806"
+        },
+        "CHEMBL5305042": {
+          "cosine": 0.9918158346195314,
+          "mapped_target": "CHEMBL3085"
+        },
+        "CHEMBL5305044": {
+          "cosine": 0.992055769509024,
+          "mapped_target": "CHEMBL4973"
+        },
+        "CHEMBL5401": {
+          "cosine": 0.9957956618318187,
+          "mapped_target": "CHEMBL5330"
+        },
+        "CHEMBL5422": {
+          "cosine": 0.9994171136122614,
+          "mapped_target": "CHEMBL4630809"
+        },
+        "CHEMBL5426": {
+          "cosine": 0.9942444149951318,
+          "mapped_target": "CHEMBL3878"
+        },
+        "CHEMBL5465257": {
+          "cosine": 0.991806015203385,
+          "mapped_target": "CHEMBL5639"
+        },
+        "CHEMBL5465351": {
+          "cosine": 0.995998653270085,
+          "mapped_target": "CHEMBL3058"
+        },
+        "CHEMBL5465355": {
+          "cosine": 0.9913496643884161,
+          "mapped_target": "CHEMBL6082"
+        },
+        "CHEMBL5465386": {
+          "cosine": 0.9999999999999999,
+          "mapped_target": "CHEMBL1667695"
+        },
+        "CHEMBL5465521": {
+          "cosine": 0.9983471895346051,
+          "mapped_target": "CHEMBL2406899"
+        },
+        "CHEMBL5520": {
+          "cosine": 0.9972361701956926,
+          "mapped_target": "CHEMBL2793"
+        },
+        "CHEMBL5610": {
+          "cosine": 0.9905558605488386,
+          "mapped_target": "CHEMBL5338"
+        },
+        "CHEMBL5630": {
+          "cosine": 0.992705853811682,
+          "mapped_target": "CHEMBL5091"
+        },
+        "CHEMBL5642": {
+          "cosine": 0.9963322917254606,
+          "mapped_target": "CHEMBL4439"
+        },
+        "CHEMBL5668": {
+          "cosine": 0.9959403946411077,
+          "mapped_target": "CHEMBL3108641"
+        },
+        "CHEMBL5724588": {
+          "cosine": 0.9961941477795576,
+          "mapped_target": "CHEMBL4556"
+        },
+        "CHEMBL5724909": {
+          "cosine": 0.9778124936690897,
+          "mapped_target": "CHEMBL2065"
+        },
+        "CHEMBL5817": {
+          "cosine": 0.999561058067366,
+          "mapped_target": "CHEMBL5403"
+        },
+        "CHEMBL5838": {
+          "cosine": 0.9974452187546421,
+          "mapped_target": "CHEMBL1824"
+        },
+        "CHEMBL5918": {
+          "cosine": 0.9984906829343544,
+          "mapped_target": "CHEMBL3004"
+        },
+        "CHEMBL5964": {
+          "cosine": 0.9927382515483153,
+          "mapped_target": "CHEMBL4295806"
+        },
+        "CHEMBL6000": {
+          "cosine": 0.9941684537923029,
+          "mapped_target": "CHEMBL5819"
+        },
+        "CHEMBL6025": {
+          "cosine": 0.998928197720646,
+          "mapped_target": "CHEMBL2976"
+        },
+        "CHEMBL6066156": {
+          "cosine": 0.9964400931871203,
+          "mapped_target": "CHEMBL3985"
+        },
+        "CHEMBL6066206": {
+          "cosine": 0.993416805118621,
+          "mapped_target": "CHEMBL4001"
+        },
+        "CHEMBL6066962": {
+          "cosine": 0.9896887586695339,
+          "mapped_target": "CHEMBL1250350"
+        },
+        "CHEMBL6067171": {
+          "cosine": 0.9924769271287918,
+          "mapped_target": "CHEMBL1255126"
+        },
+        "CHEMBL6067223": {
+          "cosine": 0.9977480483552024,
+          "mapped_target": "CHEMBL3568"
+        },
+        "CHEMBL6067324": {
+          "cosine": 0.9838322633971791,
+          "mapped_target": "CHEMBL3885670"
+        },
+        "CHEMBL6089": {
+          "cosine": 0.9843751367196037,
+          "mapped_target": "CHEMBL1681615"
+        },
+        "CHEMBL6195650": {
+          "cosine": 0.9929967537096792,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL6195741": {
+          "cosine": 0.9927319535441997,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL6195760": {
+          "cosine": 0.9985236673550439,
+          "mapped_target": "CHEMBL1981"
+        },
+        "CHEMBL6196063": {
+          "cosine": 0.9992670508834197,
+          "mapped_target": "CHEMBL4523350"
+        },
+        "CHEMBL6196073": {
+          "cosine": 0.9813963369865697,
+          "mapped_target": "CHEMBL5409"
+        },
+        "CHEMBL6196074": {
+          "cosine": 0.9948047680770621,
+          "mapped_target": "CHEMBL4068"
+        },
+        "CHEMBL6196077": {
+          "cosine": 0.9969943088074015,
+          "mapped_target": "CHEMBL1807"
+        },
+        "CHEMBL6196084": {
+          "cosine": 0.9873120020874805,
+          "mapped_target": "CHEMBL4501"
+        },
+        "CHEMBL6196085": {
+          "cosine": 0.9953958819510039,
+          "mapped_target": "CHEMBL5151"
+        },
+        "CHEMBL6196086": {
+          "cosine": 0.9891592853361303,
+          "mapped_target": "CHEMBL4096"
+        },
+        "CHEMBL6196088": {
+          "cosine": 0.9918309885020833,
+          "mapped_target": "CHEMBL5334"
+        },
+        "CHEMBL6196090": {
+          "cosine": 0.9939718643529707,
+          "mapped_target": "CHEMBL4105942"
+        },
+        "CHEMBL6196095": {
+          "cosine": 0.9914040462894477,
+          "mapped_target": "CHEMBL3202"
+        },
+        "CHEMBL6196107": {
+          "cosine": 0.9956269537326743,
+          "mapped_target": "CHEMBL4680040"
+        },
+        "CHEMBL6196108": {
+          "cosine": 0.9936216154501424,
+          "mapped_target": "CHEMBL4295701"
+        },
+        "CHEMBL6196111": {
+          "cosine": 0.9975741498227751,
+          "mapped_target": "CHEMBL5358"
+        },
+        "CHEMBL6196113": {
+          "cosine": 0.9909571952221662,
+          "mapped_target": "CHEMBL4316"
+        },
+        "CHEMBL6196115": {
+          "cosine": 0.9902470872111288,
+          "mapped_target": "CHEMBL4316"
+        },
+        "CHEMBL6196119": {
+          "cosine": 0.9937764750211281,
+          "mapped_target": "CHEMBL1935"
+        },
+        "CHEMBL6196120": {
+          "cosine": 0.9908865726453279,
+          "mapped_target": "CHEMBL2535"
+        },
+        "CHEMBL6196142": {
+          "cosine": 0.9812766525834684,
+          "mapped_target": "CHEMBL1914274"
+        },
+        "CHEMBL6196143": {
+          "cosine": 0.9696113954410723,
+          "mapped_target": "CHEMBL4213"
+        },
+        "CHEMBL6196144": {
+          "cosine": 0.9908444500758772,
+          "mapped_target": "CHEMBL2216744"
+        },
+        "CHEMBL6196146": {
+          "cosine": 0.9886086491593815,
+          "mapped_target": "CHEMBL3627583"
+        },
+        "CHEMBL6196181": {
+          "cosine": 0.998851107629804,
+          "mapped_target": "CHEMBL3797"
+        },
+        "CHEMBL6196188": {
+          "cosine": 0.9909266192752441,
+          "mapped_target": "CHEMBL4522"
+        },
+        "CHEMBL6196189": {
+          "cosine": 0.9912979038266039,
+          "mapped_target": "CHEMBL2366408"
+        }
+      },
+      "s2_seed20260718": {
+        "CHEMBL1293258": {
+          "cosine": 0.9945680433729306,
+          "mapped_target": "CHEMBL5432"
+        },
+        "CHEMBL1743123": {
+          "cosine": 0.995713008817505,
+          "mapped_target": "CHEMBL1743121"
+        },
+        "CHEMBL1743128": {
+          "cosine": 0.9985419730282731,
+          "mapped_target": "CHEMBL2071"
+        },
+        "CHEMBL1743129": {
+          "cosine": 0.9993259956489873,
+          "mapped_target": "CHEMBL2573"
+        },
+        "CHEMBL1744526": {
+          "cosine": 0.998139122029002,
+          "mapped_target": "CHEMBL2163174"
+        },
+        "CHEMBL1795108": {
+          "cosine": 0.9973299955352732,
+          "mapped_target": "CHEMBL2150844"
+        },
+        "CHEMBL1795140": {
+          "cosine": 0.992639563030222,
+          "mapped_target": "CHEMBL5916"
+        },
+        "CHEMBL1939": {
+          "cosine": 0.9951220499423142,
+          "mapped_target": "CHEMBL2169726"
+        },
+        "CHEMBL2098": {
+          "cosine": 0.9918646687247461,
+          "mapped_target": "CHEMBL2417353"
+        },
+        "CHEMBL2359": {
+          "cosine": 0.9999709451640102,
+          "mapped_target": "CHEMBL4147"
+        },
+        "CHEMBL2366516": {
+          "cosine": 0.99180008731074,
+          "mapped_target": "CHEMBL247"
+        },
+        "CHEMBL3108647": {
+          "cosine": 0.9983281949329893,
+          "mapped_target": "CHEMBL3627585"
+        },
+        "CHEMBL3450": {
+          "cosine": 0.9985225327601087,
+          "mapped_target": "CHEMBL3012"
+        },
+        "CHEMBL3580503": {
+          "cosine": 0.9978116443056938,
+          "mapped_target": "CHEMBL4303"
+        },
+        "CHEMBL3588732": {
+          "cosine": 1.0,
+          "mapped_target": "CHEMBL3486"
+        },
+        "CHEMBL3621037": {
+          "cosine": 0.9890961463625813,
+          "mapped_target": "CHEMBL5405"
+        },
+        "CHEMBL3710403": {
+          "cosine": 0.9967806471041356,
+          "mapped_target": "CHEMBL4105899"
+        },
+        "CHEMBL3797019": {
+          "cosine": 0.9978947413143646,
+          "mapped_target": "CHEMBL3804751"
+        },
+        "CHEMBL4091": {
+          "cosine": 0.9999999999999998,
+          "mapped_target": "CHEMBL3421521"
+        },
+        "CHEMBL4295586": {
+          "cosine": 0.9935728848810654,
+          "mapped_target": "CHEMBL5091"
+        },
+        "CHEMBL4295619": {
+          "cosine": 0.994232516058054,
+          "mapped_target": "CHEMBL3486"
+        },
+        "CHEMBL4295622": {
+          "cosine": 0.9980160966037239,
+          "mapped_target": "CHEMBL2396505"
+        },
+        "CHEMBL4295665": {
+          "cosine": 0.9957391856773237,
+          "mapped_target": "CHEMBL4105844"
+        },
+        "CHEMBL4295998": {
+          "cosine": 0.9975583459931564,
+          "mapped_target": "CHEMBL2157853"
+        },
+        "CHEMBL4307": {
+          "cosine": 0.9902551284960378,
+          "mapped_target": "CHEMBL5957"
+        },
+        "CHEMBL4470": {
+          "cosine": 0.9925289161190393,
+          "mapped_target": "CHEMBL2366415"
+        },
+        "CHEMBL4523203": {
+          "cosine": 0.9954548439563798,
+          "mapped_target": "CHEMBL6032"
+        },
+        "CHEMBL4523210": {
+          "cosine": 0.9880271934347961,
+          "mapped_target": "CHEMBL2052034"
+        },
+        "CHEMBL4523229": {
+          "cosine": 0.9917671728847421,
+          "mapped_target": "CHEMBL4330"
+        },
+        "CHEMBL4523348": {
+          "cosine": 0.9994404479000497,
+          "mapped_target": "CHEMBL4523350"
+        },
+        "CHEMBL4523396": {
+          "cosine": 0.99482192379505,
+          "mapped_target": "CHEMBL2903"
+        },
+        "CHEMBL4523417": {
+          "cosine": 0.9915958541691392,
+          "mapped_target": "CHEMBL5081"
+        },
+        "CHEMBL4523435": {
+          "cosine": 0.9958590914425905,
+          "mapped_target": "CHEMBL4295828"
+        },
+        "CHEMBL4523457": {
+          "cosine": 0.9921233719941706,
+          "mapped_target": "CHEMBL1926496"
+        },
+        "CHEMBL4523582": {
+          "cosine": 0.9999123934486753,
+          "mapped_target": "CHEMBL5118"
+        },
+        "CHEMBL4524041": {
+          "cosine": 0.9991405440632618,
+          "mapped_target": "CHEMBL2079846"
+        },
+        "CHEMBL4630879": {
+          "cosine": 0.9920399184964863,
+          "mapped_target": "CHEMBL2525"
+        },
+        "CHEMBL4665585": {
+          "cosine": 0.996542848733539,
+          "mapped_target": "CHEMBL4477"
+        },
+        "CHEMBL4802064": {
+          "cosine": 0.9962571100659532,
+          "mapped_target": "CHEMBL5969"
+        },
+        "CHEMBL4879410": {
+          "cosine": 0.9929028682048696,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL4879459": {
+          "cosine": 0.9948289971458976,
+          "mapped_target": "CHEMBL3627583"
+        },
+        "CHEMBL4879514": {
+          "cosine": 0.9759562654938406,
+          "mapped_target": "CHEMBL4564"
+        },
+        "CHEMBL5169164": {
+          "cosine": 0.990558475595551,
+          "mapped_target": "CHEMBL4295835"
+        },
+        "CHEMBL5169188": {
+          "cosine": 0.9861724795734642,
+          "mapped_target": "CHEMBL3393"
+        },
+        "CHEMBL5244": {
+          "cosine": 0.9910637440203162,
+          "mapped_target": "CHEMBL5560"
+        },
+        "CHEMBL5291512": {
+          "cosine": 0.9932669490911742,
+          "mapped_target": "CHEMBL4295806"
+        },
+        "CHEMBL5305042": {
+          "cosine": 0.9918158346195314,
+          "mapped_target": "CHEMBL3085"
+        },
+        "CHEMBL5305044": {
+          "cosine": 0.9924679191067576,
+          "mapped_target": "CHEMBL5721"
+        },
+        "CHEMBL5465257": {
+          "cosine": 0.991806015203385,
+          "mapped_target": "CHEMBL5639"
+        },
+        "CHEMBL5465351": {
+          "cosine": 0.995998653270085,
+          "mapped_target": "CHEMBL3058"
+        },
+        "CHEMBL5465355": {
+          "cosine": 0.9913496643884161,
+          "mapped_target": "CHEMBL6082"
+        },
+        "CHEMBL5465386": {
+          "cosine": 0.9999999999999999,
+          "mapped_target": "CHEMBL1667695"
+        },
+        "CHEMBL5465521": {
+          "cosine": 0.9983471895346051,
+          "mapped_target": "CHEMBL2406899"
+        },
+        "CHEMBL5642": {
+          "cosine": 0.9963322917254606,
+          "mapped_target": "CHEMBL4439"
+        },
+        "CHEMBL5724588": {
+          "cosine": 0.9964209687999793,
+          "mapped_target": "CHEMBL3638333"
+        },
+        "CHEMBL5724909": {
+          "cosine": 0.9784823109913807,
+          "mapped_target": "CHEMBL5041"
+        },
+        "CHEMBL5918": {
+          "cosine": 0.9987664485498312,
+          "mapped_target": "CHEMBL1944490"
+        },
+        "CHEMBL5964": {
+          "cosine": 0.9927382515483153,
+          "mapped_target": "CHEMBL4295806"
+        },
+        "CHEMBL6025": {
+          "cosine": 0.998928197720646,
+          "mapped_target": "CHEMBL2976"
+        },
+        "CHEMBL6066156": {
+          "cosine": 0.9964400931871203,
+          "mapped_target": "CHEMBL3985"
+        },
+        "CHEMBL6066206": {
+          "cosine": 0.993416805118621,
+          "mapped_target": "CHEMBL4001"
+        },
+        "CHEMBL6066962": {
+          "cosine": 0.9896887586695339,
+          "mapped_target": "CHEMBL1250350"
+        },
+        "CHEMBL6067171": {
+          "cosine": 0.9924769271287918,
+          "mapped_target": "CHEMBL1255126"
+        },
+        "CHEMBL6067223": {
+          "cosine": 0.9977563671587437,
+          "mapped_target": "CHEMBL3257"
+        },
+        "CHEMBL6067324": {
+          "cosine": 0.9838322633971791,
+          "mapped_target": "CHEMBL3885670"
+        },
+        "CHEMBL6089": {
+          "cosine": 0.9843751367196037,
+          "mapped_target": "CHEMBL1681615"
+        },
+        "CHEMBL6195650": {
+          "cosine": 0.9929967537096792,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL6195741": {
+          "cosine": 0.9927319535441997,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL6195760": {
+          "cosine": 0.998529767695993,
+          "mapped_target": "CHEMBL5486"
+        },
+        "CHEMBL6196063": {
+          "cosine": 0.9992670508834197,
+          "mapped_target": "CHEMBL4523350"
+        },
+        "CHEMBL6196073": {
+          "cosine": 0.9813963369865697,
+          "mapped_target": "CHEMBL5409"
+        },
+        "CHEMBL6196074": {
+          "cosine": 0.9948047680770621,
+          "mapped_target": "CHEMBL4068"
+        },
+        "CHEMBL6196077": {
+          "cosine": 0.9973018801064839,
+          "mapped_target": "CHEMBL2150844"
+        },
+        "CHEMBL6196084": {
+          "cosine": 0.9873120020874805,
+          "mapped_target": "CHEMBL4501"
+        },
+        "CHEMBL6196085": {
+          "cosine": 0.9953958819510039,
+          "mapped_target": "CHEMBL5151"
+        },
+        "CHEMBL6196086": {
+          "cosine": 0.9908930719314845,
+          "mapped_target": "CHEMBL4105837"
+        },
+        "CHEMBL6196088": {
+          "cosine": 0.9925212537425109,
+          "mapped_target": "CHEMBL3638349"
+        },
+        "CHEMBL6196090": {
+          "cosine": 0.9939718643529707,
+          "mapped_target": "CHEMBL4105942"
+        },
+        "CHEMBL6196095": {
+          "cosine": 0.9914040462894477,
+          "mapped_target": "CHEMBL3202"
+        },
+        "CHEMBL6196107": {
+          "cosine": 0.9956269537326743,
+          "mapped_target": "CHEMBL4680040"
+        },
+        "CHEMBL6196108": {
+          "cosine": 0.9936216154501424,
+          "mapped_target": "CHEMBL4295701"
+        },
+        "CHEMBL6196111": {
+          "cosine": 0.9975741498227751,
+          "mapped_target": "CHEMBL5358"
+        },
+        "CHEMBL6196113": {
+          "cosine": 0.9909571952221662,
+          "mapped_target": "CHEMBL4316"
+        },
+        "CHEMBL6196115": {
+          "cosine": 0.9903066547029377,
+          "mapped_target": "CHEMBL1250410"
+        },
+        "CHEMBL6196119": {
+          "cosine": 0.9943404253086275,
+          "mapped_target": "CHEMBL2812"
+        },
+        "CHEMBL6196120": {
+          "cosine": 0.9919097465150777,
+          "mapped_target": "CHEMBL5215"
+        },
+        "CHEMBL6196142": {
+          "cosine": 0.9816676210277279,
+          "mapped_target": "CHEMBL2213"
+        },
+        "CHEMBL6196143": {
+          "cosine": 0.9715050387827877,
+          "mapped_target": "CHEMBL2424505"
+        },
+        "CHEMBL6196144": {
+          "cosine": 0.9908444500758772,
+          "mapped_target": "CHEMBL2216744"
+        },
+        "CHEMBL6196146": {
+          "cosine": 0.9910672243827962,
+          "mapped_target": "CHEMBL1882"
+        },
+        "CHEMBL6196181": {
+          "cosine": 0.998851107629804,
+          "mapped_target": "CHEMBL3797"
+        },
+        "CHEMBL6196188": {
+          "cosine": 0.9912106864117142,
+          "mapped_target": "CHEMBL4523225"
+        },
+        "CHEMBL6196189": {
+          "cosine": 0.991301417866184,
+          "mapped_target": "CHEMBL4725"
+        }
+      },
+      "s2_seed20260719": {
+        "CHEMBL1293258": {
+          "cosine": 0.9945680433729306,
+          "mapped_target": "CHEMBL5432"
+        },
+        "CHEMBL1743123": {
+          "cosine": 0.995713008817505,
+          "mapped_target": "CHEMBL1743121"
+        },
+        "CHEMBL1743128": {
+          "cosine": 0.9985419730282731,
+          "mapped_target": "CHEMBL2071"
+        },
+        "CHEMBL1743129": {
+          "cosine": 0.9993259956489873,
+          "mapped_target": "CHEMBL2573"
+        },
+        "CHEMBL1744526": {
+          "cosine": 0.998139122029002,
+          "mapped_target": "CHEMBL2163174"
+        },
+        "CHEMBL1795108": {
+          "cosine": 0.9973299955352732,
+          "mapped_target": "CHEMBL2150844"
+        },
+        "CHEMBL1795140": {
+          "cosine": 0.992639563030222,
+          "mapped_target": "CHEMBL5916"
+        },
+        "CHEMBL1939": {
+          "cosine": 0.9951220499423142,
+          "mapped_target": "CHEMBL2169726"
+        },
+        "CHEMBL2098": {
+          "cosine": 0.9918646687247461,
+          "mapped_target": "CHEMBL2417353"
+        },
+        "CHEMBL2359": {
+          "cosine": 0.9999709451640102,
+          "mapped_target": "CHEMBL4147"
+        },
+        "CHEMBL2366516": {
+          "cosine": 0.99180008731074,
+          "mapped_target": "CHEMBL247"
+        },
+        "CHEMBL3108647": {
+          "cosine": 0.9983281949329893,
+          "mapped_target": "CHEMBL3627585"
+        },
+        "CHEMBL3450": {
+          "cosine": 0.9985225327601087,
+          "mapped_target": "CHEMBL3012"
+        },
+        "CHEMBL3580503": {
+          "cosine": 0.9978116443056938,
+          "mapped_target": "CHEMBL4303"
+        },
+        "CHEMBL3588732": {
+          "cosine": 1.0,
+          "mapped_target": "CHEMBL3486"
+        },
+        "CHEMBL3621037": {
+          "cosine": 0.9890961463625813,
+          "mapped_target": "CHEMBL5405"
+        },
+        "CHEMBL3710403": {
+          "cosine": 0.9967806471041356,
+          "mapped_target": "CHEMBL4105899"
+        },
+        "CHEMBL3797019": {
+          "cosine": 0.9978947413143646,
+          "mapped_target": "CHEMBL3804751"
+        },
+        "CHEMBL4091": {
+          "cosine": 0.9999999999999998,
+          "mapped_target": "CHEMBL3421521"
+        },
+        "CHEMBL4295586": {
+          "cosine": 0.9935728848810654,
+          "mapped_target": "CHEMBL5091"
+        },
+        "CHEMBL4295619": {
+          "cosine": 0.994232516058054,
+          "mapped_target": "CHEMBL3486"
+        },
+        "CHEMBL4295622": {
+          "cosine": 0.9980160966037239,
+          "mapped_target": "CHEMBL2396505"
+        },
+        "CHEMBL4295665": {
+          "cosine": 0.9957391856773237,
+          "mapped_target": "CHEMBL4105844"
+        },
+        "CHEMBL4295998": {
+          "cosine": 0.9975583459931564,
+          "mapped_target": "CHEMBL2157853"
+        },
+        "CHEMBL4307": {
+          "cosine": 0.9902551284960378,
+          "mapped_target": "CHEMBL5957"
+        },
+        "CHEMBL4470": {
+          "cosine": 0.9925289161190393,
+          "mapped_target": "CHEMBL2366415"
+        },
+        "CHEMBL4523203": {
+          "cosine": 0.9954548439563798,
+          "mapped_target": "CHEMBL6032"
+        },
+        "CHEMBL4523210": {
+          "cosine": 0.9880271934347961,
+          "mapped_target": "CHEMBL2052034"
+        },
+        "CHEMBL4523229": {
+          "cosine": 0.9917671728847421,
+          "mapped_target": "CHEMBL4330"
+        },
+        "CHEMBL4523348": {
+          "cosine": 0.9994404479000497,
+          "mapped_target": "CHEMBL4523350"
+        },
+        "CHEMBL4523396": {
+          "cosine": 0.99482192379505,
+          "mapped_target": "CHEMBL2903"
+        },
+        "CHEMBL4523417": {
+          "cosine": 0.9915958541691392,
+          "mapped_target": "CHEMBL5081"
+        },
+        "CHEMBL4523435": {
+          "cosine": 0.9958590914425905,
+          "mapped_target": "CHEMBL4295828"
+        },
+        "CHEMBL4523457": {
+          "cosine": 0.9921233719941706,
+          "mapped_target": "CHEMBL1926496"
+        },
+        "CHEMBL4523582": {
+          "cosine": 0.9999123934486753,
+          "mapped_target": "CHEMBL5118"
+        },
+        "CHEMBL4524041": {
+          "cosine": 0.9991405440632618,
+          "mapped_target": "CHEMBL2079846"
+        },
+        "CHEMBL4630879": {
+          "cosine": 0.9920399184964863,
+          "mapped_target": "CHEMBL2525"
+        },
+        "CHEMBL4665585": {
+          "cosine": 0.996542848733539,
+          "mapped_target": "CHEMBL4477"
+        },
+        "CHEMBL4802064": {
+          "cosine": 0.9962571100659532,
+          "mapped_target": "CHEMBL5969"
+        },
+        "CHEMBL4879410": {
+          "cosine": 0.9929028682048696,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL4879459": {
+          "cosine": 0.9948289971458976,
+          "mapped_target": "CHEMBL3627583"
+        },
+        "CHEMBL4879514": {
+          "cosine": 0.9759562654938406,
+          "mapped_target": "CHEMBL4564"
+        },
+        "CHEMBL5169164": {
+          "cosine": 0.990558475595551,
+          "mapped_target": "CHEMBL4295835"
+        },
+        "CHEMBL5169188": {
+          "cosine": 0.9861724795734642,
+          "mapped_target": "CHEMBL3393"
+        },
+        "CHEMBL5244": {
+          "cosine": 0.9910637440203162,
+          "mapped_target": "CHEMBL5560"
+        },
+        "CHEMBL5291512": {
+          "cosine": 0.9932669490911742,
+          "mapped_target": "CHEMBL4295806"
+        },
+        "CHEMBL5305042": {
+          "cosine": 0.9918158346195314,
+          "mapped_target": "CHEMBL3085"
+        },
+        "CHEMBL5305044": {
+          "cosine": 0.9924679191067576,
+          "mapped_target": "CHEMBL5721"
+        },
+        "CHEMBL5465257": {
+          "cosine": 0.991806015203385,
+          "mapped_target": "CHEMBL5639"
+        },
+        "CHEMBL5465351": {
+          "cosine": 0.995998653270085,
+          "mapped_target": "CHEMBL3058"
+        },
+        "CHEMBL5465355": {
+          "cosine": 0.9913496643884161,
+          "mapped_target": "CHEMBL6082"
+        },
+        "CHEMBL5465386": {
+          "cosine": 0.9999999999999999,
+          "mapped_target": "CHEMBL1667695"
+        },
+        "CHEMBL5465521": {
+          "cosine": 0.9983471895346051,
+          "mapped_target": "CHEMBL2406899"
+        },
+        "CHEMBL5642": {
+          "cosine": 0.9963322917254606,
+          "mapped_target": "CHEMBL4439"
+        },
+        "CHEMBL5724588": {
+          "cosine": 0.9964209687999793,
+          "mapped_target": "CHEMBL3638333"
+        },
+        "CHEMBL5724909": {
+          "cosine": 0.9784823109913807,
+          "mapped_target": "CHEMBL5041"
+        },
+        "CHEMBL5918": {
+          "cosine": 0.9987664485498312,
+          "mapped_target": "CHEMBL1944490"
+        },
+        "CHEMBL5964": {
+          "cosine": 0.9927382515483153,
+          "mapped_target": "CHEMBL4295806"
+        },
+        "CHEMBL6025": {
+          "cosine": 0.998928197720646,
+          "mapped_target": "CHEMBL2976"
+        },
+        "CHEMBL6066156": {
+          "cosine": 0.9964400931871203,
+          "mapped_target": "CHEMBL3985"
+        },
+        "CHEMBL6066206": {
+          "cosine": 0.993416805118621,
+          "mapped_target": "CHEMBL4001"
+        },
+        "CHEMBL6066962": {
+          "cosine": 0.9896887586695339,
+          "mapped_target": "CHEMBL1250350"
+        },
+        "CHEMBL6067171": {
+          "cosine": 0.9924769271287918,
+          "mapped_target": "CHEMBL1255126"
+        },
+        "CHEMBL6067223": {
+          "cosine": 0.9977563671587437,
+          "mapped_target": "CHEMBL3257"
+        },
+        "CHEMBL6067324": {
+          "cosine": 0.9838322633971791,
+          "mapped_target": "CHEMBL3885670"
+        },
+        "CHEMBL6089": {
+          "cosine": 0.9843751367196037,
+          "mapped_target": "CHEMBL1681615"
+        },
+        "CHEMBL6195650": {
+          "cosine": 0.9929967537096792,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL6195741": {
+          "cosine": 0.9927319535441997,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL6195760": {
+          "cosine": 0.998529767695993,
+          "mapped_target": "CHEMBL5486"
+        },
+        "CHEMBL6196063": {
+          "cosine": 0.9992670508834197,
+          "mapped_target": "CHEMBL4523350"
+        },
+        "CHEMBL6196073": {
+          "cosine": 0.9813963369865697,
+          "mapped_target": "CHEMBL5409"
+        },
+        "CHEMBL6196074": {
+          "cosine": 0.9948047680770621,
+          "mapped_target": "CHEMBL4068"
+        },
+        "CHEMBL6196077": {
+          "cosine": 0.9973018801064839,
+          "mapped_target": "CHEMBL2150844"
+        },
+        "CHEMBL6196084": {
+          "cosine": 0.9873120020874805,
+          "mapped_target": "CHEMBL4501"
+        },
+        "CHEMBL6196085": {
+          "cosine": 0.9953958819510039,
+          "mapped_target": "CHEMBL5151"
+        },
+        "CHEMBL6196086": {
+          "cosine": 0.9908930719314845,
+          "mapped_target": "CHEMBL4105837"
+        },
+        "CHEMBL6196088": {
+          "cosine": 0.9925212537425109,
+          "mapped_target": "CHEMBL3638349"
+        },
+        "CHEMBL6196090": {
+          "cosine": 0.9939718643529707,
+          "mapped_target": "CHEMBL4105942"
+        },
+        "CHEMBL6196095": {
+          "cosine": 0.9914040462894477,
+          "mapped_target": "CHEMBL3202"
+        },
+        "CHEMBL6196107": {
+          "cosine": 0.9956269537326743,
+          "mapped_target": "CHEMBL4680040"
+        },
+        "CHEMBL6196108": {
+          "cosine": 0.9936216154501424,
+          "mapped_target": "CHEMBL4295701"
+        },
+        "CHEMBL6196111": {
+          "cosine": 0.9975741498227751,
+          "mapped_target": "CHEMBL5358"
+        },
+        "CHEMBL6196113": {
+          "cosine": 0.9909571952221662,
+          "mapped_target": "CHEMBL4316"
+        },
+        "CHEMBL6196115": {
+          "cosine": 0.9903066547029377,
+          "mapped_target": "CHEMBL1250410"
+        },
+        "CHEMBL6196119": {
+          "cosine": 0.9943404253086275,
+          "mapped_target": "CHEMBL2812"
+        },
+        "CHEMBL6196120": {
+          "cosine": 0.9919097465150777,
+          "mapped_target": "CHEMBL5215"
+        },
+        "CHEMBL6196142": {
+          "cosine": 0.9816676210277279,
+          "mapped_target": "CHEMBL2213"
+        },
+        "CHEMBL6196143": {
+          "cosine": 0.9715050387827877,
+          "mapped_target": "CHEMBL2424505"
+        },
+        "CHEMBL6196144": {
+          "cosine": 0.9908444500758772,
+          "mapped_target": "CHEMBL2216744"
+        },
+        "CHEMBL6196146": {
+          "cosine": 0.9910672243827962,
+          "mapped_target": "CHEMBL1882"
+        },
+        "CHEMBL6196181": {
+          "cosine": 0.998851107629804,
+          "mapped_target": "CHEMBL3797"
+        },
+        "CHEMBL6196188": {
+          "cosine": 0.9912106864117142,
+          "mapped_target": "CHEMBL4523225"
+        },
+        "CHEMBL6196189": {
+          "cosine": 0.991301417866184,
+          "mapped_target": "CHEMBL4725"
+        }
+      },
+      "s2_seed20260720": {
+        "CHEMBL1293258": {
+          "cosine": 0.9945680433729306,
+          "mapped_target": "CHEMBL5432"
+        },
+        "CHEMBL1743123": {
+          "cosine": 0.995713008817505,
+          "mapped_target": "CHEMBL1743121"
+        },
+        "CHEMBL1743128": {
+          "cosine": 0.9985419730282731,
+          "mapped_target": "CHEMBL2071"
+        },
+        "CHEMBL1743129": {
+          "cosine": 0.9993259956489873,
+          "mapped_target": "CHEMBL2573"
+        },
+        "CHEMBL1744526": {
+          "cosine": 0.998139122029002,
+          "mapped_target": "CHEMBL2163174"
+        },
+        "CHEMBL1795108": {
+          "cosine": 0.9973299955352732,
+          "mapped_target": "CHEMBL2150844"
+        },
+        "CHEMBL1795140": {
+          "cosine": 0.992639563030222,
+          "mapped_target": "CHEMBL5916"
+        },
+        "CHEMBL1939": {
+          "cosine": 0.9951220499423142,
+          "mapped_target": "CHEMBL2169726"
+        },
+        "CHEMBL2098": {
+          "cosine": 0.9918646687247461,
+          "mapped_target": "CHEMBL2417353"
+        },
+        "CHEMBL2359": {
+          "cosine": 0.9999709451640102,
+          "mapped_target": "CHEMBL4147"
+        },
+        "CHEMBL2366516": {
+          "cosine": 0.99180008731074,
+          "mapped_target": "CHEMBL247"
+        },
+        "CHEMBL3108647": {
+          "cosine": 0.9983281949329893,
+          "mapped_target": "CHEMBL3627585"
+        },
+        "CHEMBL3450": {
+          "cosine": 0.9985225327601087,
+          "mapped_target": "CHEMBL3012"
+        },
+        "CHEMBL3580503": {
+          "cosine": 0.9978116443056938,
+          "mapped_target": "CHEMBL4303"
+        },
+        "CHEMBL3588732": {
+          "cosine": 1.0,
+          "mapped_target": "CHEMBL3486"
+        },
+        "CHEMBL3621037": {
+          "cosine": 0.9890961463625813,
+          "mapped_target": "CHEMBL5405"
+        },
+        "CHEMBL3710403": {
+          "cosine": 0.9967806471041356,
+          "mapped_target": "CHEMBL4105899"
+        },
+        "CHEMBL3797019": {
+          "cosine": 0.9978947413143646,
+          "mapped_target": "CHEMBL3804751"
+        },
+        "CHEMBL4091": {
+          "cosine": 0.9999999999999998,
+          "mapped_target": "CHEMBL3421521"
+        },
+        "CHEMBL4295586": {
+          "cosine": 0.9935728848810654,
+          "mapped_target": "CHEMBL5091"
+        },
+        "CHEMBL4295619": {
+          "cosine": 0.994232516058054,
+          "mapped_target": "CHEMBL3486"
+        },
+        "CHEMBL4295622": {
+          "cosine": 0.9980160966037239,
+          "mapped_target": "CHEMBL2396505"
+        },
+        "CHEMBL4295665": {
+          "cosine": 0.9957391856773237,
+          "mapped_target": "CHEMBL4105844"
+        },
+        "CHEMBL4295998": {
+          "cosine": 0.9975583459931564,
+          "mapped_target": "CHEMBL2157853"
+        },
+        "CHEMBL4307": {
+          "cosine": 0.9902551284960378,
+          "mapped_target": "CHEMBL5957"
+        },
+        "CHEMBL4470": {
+          "cosine": 0.9925289161190393,
+          "mapped_target": "CHEMBL2366415"
+        },
+        "CHEMBL4523203": {
+          "cosine": 0.9954548439563798,
+          "mapped_target": "CHEMBL6032"
+        },
+        "CHEMBL4523210": {
+          "cosine": 0.9880271934347961,
+          "mapped_target": "CHEMBL2052034"
+        },
+        "CHEMBL4523229": {
+          "cosine": 0.9917671728847421,
+          "mapped_target": "CHEMBL4330"
+        },
+        "CHEMBL4523348": {
+          "cosine": 0.9994404479000497,
+          "mapped_target": "CHEMBL4523350"
+        },
+        "CHEMBL4523396": {
+          "cosine": 0.99482192379505,
+          "mapped_target": "CHEMBL2903"
+        },
+        "CHEMBL4523417": {
+          "cosine": 0.9915958541691392,
+          "mapped_target": "CHEMBL5081"
+        },
+        "CHEMBL4523435": {
+          "cosine": 0.9958590914425905,
+          "mapped_target": "CHEMBL4295828"
+        },
+        "CHEMBL4523457": {
+          "cosine": 0.9921233719941706,
+          "mapped_target": "CHEMBL1926496"
+        },
+        "CHEMBL4523582": {
+          "cosine": 0.9999123934486753,
+          "mapped_target": "CHEMBL5118"
+        },
+        "CHEMBL4524041": {
+          "cosine": 0.9991405440632618,
+          "mapped_target": "CHEMBL2079846"
+        },
+        "CHEMBL4630879": {
+          "cosine": 0.9920399184964863,
+          "mapped_target": "CHEMBL2525"
+        },
+        "CHEMBL4665585": {
+          "cosine": 0.996542848733539,
+          "mapped_target": "CHEMBL4477"
+        },
+        "CHEMBL4802064": {
+          "cosine": 0.9962571100659532,
+          "mapped_target": "CHEMBL5969"
+        },
+        "CHEMBL4879410": {
+          "cosine": 0.9929028682048696,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL4879459": {
+          "cosine": 0.9948289971458976,
+          "mapped_target": "CHEMBL3627583"
+        },
+        "CHEMBL4879514": {
+          "cosine": 0.9759562654938406,
+          "mapped_target": "CHEMBL4564"
+        },
+        "CHEMBL5169164": {
+          "cosine": 0.990558475595551,
+          "mapped_target": "CHEMBL4295835"
+        },
+        "CHEMBL5169188": {
+          "cosine": 0.9861724795734642,
+          "mapped_target": "CHEMBL3393"
+        },
+        "CHEMBL5244": {
+          "cosine": 0.9910637440203162,
+          "mapped_target": "CHEMBL5560"
+        },
+        "CHEMBL5291512": {
+          "cosine": 0.9932669490911742,
+          "mapped_target": "CHEMBL4295806"
+        },
+        "CHEMBL5305042": {
+          "cosine": 0.9918158346195314,
+          "mapped_target": "CHEMBL3085"
+        },
+        "CHEMBL5305044": {
+          "cosine": 0.9924679191067576,
+          "mapped_target": "CHEMBL5721"
+        },
+        "CHEMBL5465257": {
+          "cosine": 0.991806015203385,
+          "mapped_target": "CHEMBL5639"
+        },
+        "CHEMBL5465351": {
+          "cosine": 0.995998653270085,
+          "mapped_target": "CHEMBL3058"
+        },
+        "CHEMBL5465355": {
+          "cosine": 0.9913496643884161,
+          "mapped_target": "CHEMBL6082"
+        },
+        "CHEMBL5465386": {
+          "cosine": 0.9999999999999999,
+          "mapped_target": "CHEMBL1667695"
+        },
+        "CHEMBL5465521": {
+          "cosine": 0.9983471895346051,
+          "mapped_target": "CHEMBL2406899"
+        },
+        "CHEMBL5642": {
+          "cosine": 0.9963322917254606,
+          "mapped_target": "CHEMBL4439"
+        },
+        "CHEMBL5724588": {
+          "cosine": 0.9964209687999793,
+          "mapped_target": "CHEMBL3638333"
+        },
+        "CHEMBL5724909": {
+          "cosine": 0.9784823109913807,
+          "mapped_target": "CHEMBL5041"
+        },
+        "CHEMBL5918": {
+          "cosine": 0.9987664485498312,
+          "mapped_target": "CHEMBL1944490"
+        },
+        "CHEMBL5964": {
+          "cosine": 0.9927382515483153,
+          "mapped_target": "CHEMBL4295806"
+        },
+        "CHEMBL6025": {
+          "cosine": 0.998928197720646,
+          "mapped_target": "CHEMBL2976"
+        },
+        "CHEMBL6066156": {
+          "cosine": 0.9964400931871203,
+          "mapped_target": "CHEMBL3985"
+        },
+        "CHEMBL6066206": {
+          "cosine": 0.993416805118621,
+          "mapped_target": "CHEMBL4001"
+        },
+        "CHEMBL6066962": {
+          "cosine": 0.9896887586695339,
+          "mapped_target": "CHEMBL1250350"
+        },
+        "CHEMBL6067171": {
+          "cosine": 0.9924769271287918,
+          "mapped_target": "CHEMBL1255126"
+        },
+        "CHEMBL6067223": {
+          "cosine": 0.9977563671587437,
+          "mapped_target": "CHEMBL3257"
+        },
+        "CHEMBL6067324": {
+          "cosine": 0.9838322633971791,
+          "mapped_target": "CHEMBL3885670"
+        },
+        "CHEMBL6089": {
+          "cosine": 0.9843751367196037,
+          "mapped_target": "CHEMBL1681615"
+        },
+        "CHEMBL6195650": {
+          "cosine": 0.9929967537096792,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL6195741": {
+          "cosine": 0.9927319535441997,
+          "mapped_target": "CHEMBL2734"
+        },
+        "CHEMBL6195760": {
+          "cosine": 0.998529767695993,
+          "mapped_target": "CHEMBL5486"
+        },
+        "CHEMBL6196063": {
+          "cosine": 0.9992670508834197,
+          "mapped_target": "CHEMBL4523350"
+        },
+        "CHEMBL6196073": {
+          "cosine": 0.9813963369865697,
+          "mapped_target": "CHEMBL5409"
+        },
+        "CHEMBL6196074": {
+          "cosine": 0.9948047680770621,
+          "mapped_target": "CHEMBL4068"
+        },
+        "CHEMBL6196077": {
+          "cosine": 0.9973018801064839,
+          "mapped_target": "CHEMBL2150844"
+        },
+        "CHEMBL6196084": {
+          "cosine": 0.9873120020874805,
+          "mapped_target": "CHEMBL4501"
+        },
+        "CHEMBL6196085": {
+          "cosine": 0.9953958819510039,
+          "mapped_target": "CHEMBL5151"
+        },
+        "CHEMBL6196086": {
+          "cosine": 0.9908930719314845,
+          "mapped_target": "CHEMBL4105837"
+        },
+        "CHEMBL6196088": {
+          "cosine": 0.9925212537425109,
+          "mapped_target": "CHEMBL3638349"
+        },
+        "CHEMBL6196090": {
+          "cosine": 0.9939718643529707,
+          "mapped_target": "CHEMBL4105942"
+        },
+        "CHEMBL6196095": {
+          "cosine": 0.9914040462894477,
+          "mapped_target": "CHEMBL3202"
+        },
+        "CHEMBL6196107": {
+          "cosine": 0.9956269537326743,
+          "mapped_target": "CHEMBL4680040"
+        },
+        "CHEMBL6196108": {
+          "cosine": 0.9936216154501424,
+          "mapped_target": "CHEMBL4295701"
+        },
+        "CHEMBL6196111": {
+          "cosine": 0.9975741498227751,
+          "mapped_target": "CHEMBL5358"
+        },
+        "CHEMBL6196113": {
+          "cosine": 0.9909571952221662,
+          "mapped_target": "CHEMBL4316"
+        },
+        "CHEMBL6196115": {
+          "cosine": 0.9903066547029377,
+          "mapped_target": "CHEMBL1250410"
+        },
+        "CHEMBL6196119": {
+          "cosine": 0.9943404253086275,
+          "mapped_target": "CHEMBL2812"
+        },
+        "CHEMBL6196120": {
+          "cosine": 0.9919097465150777,
+          "mapped_target": "CHEMBL5215"
+        },
+        "CHEMBL6196142": {
+          "cosine": 0.9816676210277279,
+          "mapped_target": "CHEMBL2213"
+        },
+        "CHEMBL6196143": {
+          "cosine": 0.9715050387827877,
+          "mapped_target": "CHEMBL2424505"
+        },
+        "CHEMBL6196144": {
+          "cosine": 0.9908444500758772,
+          "mapped_target": "CHEMBL2216744"
+        },
+        "CHEMBL6196146": {
+          "cosine": 0.9910672243827962,
+          "mapped_target": "CHEMBL1882"
+        },
+        "CHEMBL6196181": {
+          "cosine": 0.998851107629804,
+          "mapped_target": "CHEMBL3797"
+        },
+        "CHEMBL6196188": {
+          "cosine": 0.9912106864117142,
+          "mapped_target": "CHEMBL4523225"
+        },
+        "CHEMBL6196189": {
+          "cosine": 0.991301417866184,
+          "mapped_target": "CHEMBL4725"
+        }
+      }
+    }
+  },
+  "h64_diagnostics": {
+    "h64_rows_retained": 17392,
+    "h64_uniprot_oov_mappings": {
+      "A0A143ZZK9": "P08183",
+      "A0A1D8PKB4": "Q9Y6M4",
+      "A0R607": "Q15392",
+      "B0B9A0": "P35790",
+      "D3ZUM2": "O94925",
+      "O08593": "Q13946",
+      "O14874": "Q15118",
+      "O14986": "Q8TBX8",
+      "O15439": "P33527",
+      "O55028": "Q15118",
+      "O60566": "O43683",
+      "O74198": "Q15046",
+      "O75417": "Q5S007",
+      "O84875": "P27707",
+      "O95251": "Q92794",
+      "O95817": "P10636",
+      "P00803": "A4HSF7",
+      "P0A725": "P00491",
+      "P10144": "P23946",
+      "P12544": "P00746",
+      "P13922": "Q07422",
+      "P16671": "Q07969",
+      "P20809": "Q16873",
+      "P21439": "P08183",
+      "P21842": "P23946",
+      "P22059": "Q92831",
+      "P30046": "P14174",
+      "P45568": "P9WNS1",
+      "P46091": "Q99788",
+      "P46598": "P08238",
+      "P46721": "P11169",
+      "P55087": "Q9EPX4",
+      "P58252": "P41148",
+      "P61088": "P00374",
+      "P84022": "P15121",
+      "P9WKI7": "Q8T6T2",
+      "Q00972": "Q15118",
+      "Q01973": "Q16620",
+      "Q02L47": "P00166",
+      "Q07890": "Q07889",
+      "Q08210": "Q54A96",
+      "Q09734": "P62942",
+      "Q0VDG4": "Q02769",
+      "Q13094": "Q03111",
+      "Q14296": "P50336",
+      "Q15306": "P34947",
+      "Q3SZA5": "Q99873",
+      "Q63J95": "P62942",
+      "Q695T7": "P28572",
+      "Q6PDS3": "O94925",
+      "Q6TQR6": "P78527",
+      "Q7Z5P4": "P16232",
+      "Q8BZ09": "P12236",
+      "Q8IKG4": "P9WNS1",
+      "Q8IXN7": "P35557",
+      "Q8IYB7": "P0C1U9",
+      "Q8JUX6": "P11497",
+      "Q8N371": "P14061",
+      "Q8NER5": "P36897",
+      "Q8NFA0": "O94966",
+      "Q8R2N1": "O60725",
+      "Q8VCR2": "P50172",
+      "Q92482": "P0A0J7",
+      "Q92519": "P11309",
+      "Q99SZ7": "Q00987",
+      "Q9BXS9": "P96878",
+      "Q9D659": "Q9NZQ7",
+      "Q9HZQ8": "Q04609",
+      "Q9JJJ3": "P0A0J7",
+      "Q9WKE8": "Q72547",
+      "Q9Y4B6": "P21675"
+    },
+    "h64_unique_ligands_requested": 10066,
+    "h64_unique_ligands_retained": 10066
+  },
+  "inputs_sha256": {
+    "external/chembl37_metadata/h143_ligand_novelty.parquet": "07688f8c8e9278df385cc27b2eedbfbd61b1f84baf0b8e781959ed115637fc03",
+    "external/chembl37_metadata/h143_target_annotations.parquet": "a9eadc12ac6d0e5e938d3b5847424b2733427b69f178f17366076e74581ee082",
+    "external/chembl37_metadata/h58_eligible_metadata.parquet": "f26608a486b5c1425e966ebe238e62e60c941f0c436073bf3c9634baed159c68",
+    "external/ntab_baseline_full/fpdesc_seed43/lightning_logs/version_0/checkpoints/best-epoch=4-val_pearson_r=0.2987.ckpt": "ec4e0b3632cc481ddc7787f8235a2e790d190814255824bbb367f32a25a6c352",
+    "external/ntab_baseline_full/fpdesc_seed44/lightning_logs/version_0/checkpoints/best-epoch=4-val_pearson_r=0.3112.ckpt": "073de965e5be4352f0e2c1a4d7d1034d6c2afa37be0a0b34cadd7bc2e4005c6b",
+    "external/ntab_baseline_full/fpdesc_smoke/lightning_logs/version_0/checkpoints/best-epoch=4-val_pearson_r=0.3087.ckpt": "b31c5dd42949c9d8c343f918473c8fcc9c499445c40855112d197b3d06b97a72",
+    "external/ntab_cache/h56_s1_seed20260718.pt": "3bca23ae902a6bb61150df4210a3bb6035484551c8675067a3880ab4eb16a0c1",
+    "external/ntab_cache/h56_s1_seed20260719.pt": "13f8a55902dffdfd0aca057ce49fe439ca06712dee3bd0e1d93d040cbc74388a",
+    "external/ntab_cache/h56_s1_seed20260720.pt": "0ce23e59defb81b3d749fd5d0e0a48520b1921f0096ebe6936ce6635d7e9273c",
+    "external/ntab_cache/h56_s2_seed20260718.pt": "76a5953dca8a447d8b6d721282efe2756abfc0c8140b2375b6b891f293a21283",
+    "external/ntab_cache/h56_s2_seed20260719.pt": "8a7c3b453affccbeca924931fd80deadb5b818cd622da3d2fa56e6dcdf1eb7e9",
+    "external/ntab_cache/h56_s2_seed20260720.pt": "b997354dba89cc4be5f2c881942310c492c999ef070684a1b2e150511efb5a1b"
+  },
+  "ligand_novelty_sha256": "07688f8c8e9278df385cc27b2eedbfbd61b1f84baf0b8e781959ed115637fc03",
+  "methods_locked": [
+    "h56",
+    "h56_seed_std",
+    "full_seed42",
+    "full_seed43",
+    "full_seed44",
+    "full_seed_mean",
+    "fixed_h63_mean",
+    "primary"
+  ],
+  "outcome_read_count": 0,
+  "outputs": {
+    "ligand_novelty": "external/chembl37_metadata/h143_ligand_novelty.parquet",
+    "predictions": "artifacts/predictions/h143_chembl37_temporal_predictions.parquet",
+    "report": "data/reports/chembl37_temporal_prediction_lock_v1.md",
+    "target_annotations": "external/chembl37_metadata/h143_target_annotations.parquet"
+  },
+  "plots_generated": 0,
+  "predictions_sha256": "73c176393b6a401e3dc4d95cdbbdefaac98a75b23cd53c579241f76c31c56624",
+  "prelock_outcome_preview_excluded_activity_ids": [
+    29072045,
+    29072046,
+    29072047
+  ],
+  "protocol": "data/protocols/chembl37_temporal_prediction_lock_v1.md",
+  "smoke_limit": null,
+  "smoke_mode": false,
+  "target_annotations_sha256": "a9eadc12ac6d0e5e938d3b5847424b2733427b69f178f17366076e74581ee082",
+  "wall_time_seconds": 204.32819867198123
+}

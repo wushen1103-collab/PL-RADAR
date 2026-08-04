@@ -1,0 +1,1213 @@
+{
+  "chembl37_outcome_read_count": 0,
+  "chembl37_prediction_lock_authorized": false,
+  "classification": "opened_validation_and_test_target_disjoint_certificate_development",
+  "frozen_certificate": {
+    "chembl37_outcome_read_count": 0,
+    "feature_columns": [
+      "log_assay_size",
+      "similarity_mean",
+      "similarity_min",
+      "similarity_std",
+      "h56_prediction_std",
+      "full_seed_uncertainty_mean",
+      "full_seed_uncertainty_max",
+      "seed_corr_42_43",
+      "seed_corr_42_44",
+      "seed_corr_43_44",
+      "full_mean_h56_disagreement_mean",
+      "full_mean_h56_disagreement_max",
+      "primary_h56_disagreement_mean",
+      "full_mean_prediction_std",
+      "primary_prediction_std",
+      "tier_fraction_sim_0.00_0.35",
+      "tier_fraction_sim_0.35_0.50",
+      "tier_fraction_sim_0.50_0.70",
+      "tier_fraction_sim_0.70_1.00",
+      "tier_fraction_sim_1.00",
+      "endpoint_IC50",
+      "endpoint_Ki",
+      "endpoint_Kd"
+    ],
+    "inner_searches": {
+      "full_seed_mean": [
+        {
+          "conditional_harm_rate": 0.3333333333333333,
+          "coverage": 0.011472275334608031,
+          "qualifies": false,
+          "relative_harm_reduction": 0.34706616729088646,
+          "routed_macro_assay_pearson": 0.2901463743452918,
+          "routed_mean_assay_mae": 0.9690388868470465,
+          "threshold": 0.1
+        },
+        {
+          "conditional_harm_rate": 0.2,
+          "coverage": 0.028680688336520075,
+          "qualifies": false,
+          "relative_harm_reduction": 0.6082397003745319,
+          "routed_macro_assay_pearson": 0.294433488311338,
+          "routed_mean_assay_mae": 0.9581765372924297,
+          "threshold": 0.2
+        },
+        {
+          "conditional_harm_rate": 0.3617021276595745,
+          "coverage": 0.08986615678776291,
+          "qualifies": false,
+          "relative_harm_reduction": 0.2914973304645788,
+          "routed_macro_assay_pearson": 0.31233462058803435,
+          "routed_mean_assay_mae": 0.9442247164503971,
+          "threshold": 0.3
+        },
+        {
+          "conditional_harm_rate": 0.4247787610619469,
+          "coverage": 0.21606118546845124,
+          "qualifies": false,
+          "relative_harm_reduction": 0.16794272645918273,
+          "routed_macro_assay_pearson": 0.3237880912498868,
+          "routed_mean_assay_mae": 0.920576907044161,
+          "threshold": 0.4
+        },
+        {
+          "conditional_harm_rate": 0.4745762711864407,
+          "coverage": 0.45124282982791586,
+          "qualifies": false,
+          "relative_harm_reduction": 0.0703992890243128,
+          "routed_macro_assay_pearson": 0.3289348176197715,
+          "routed_mean_assay_mae": 0.8916253633063408,
+          "threshold": 0.5
+        }
+      ],
+      "primary": [
+        {
+          "conditional_harm_rate": 0.0,
+          "coverage": 0.0076481835564053535,
+          "qualifies": false,
+          "relative_harm_reduction": 1.0,
+          "routed_macro_assay_pearson": 0.2883998305048757,
+          "routed_mean_assay_mae": 0.9774220823286691,
+          "threshold": 0.1
+        },
+        {
+          "conditional_harm_rate": 0.125,
+          "coverage": 0.030592734225621414,
+          "qualifies": false,
+          "relative_harm_reduction": 0.7028409090909091,
+          "routed_macro_assay_pearson": 0.29320907693233716,
+          "routed_mean_assay_mae": 0.9667509735993708,
+          "threshold": 0.2
+        },
+        {
+          "conditional_harm_rate": 0.32,
+          "coverage": 0.09560229445506692,
+          "qualifies": false,
+          "relative_harm_reduction": 0.2392727272727272,
+          "routed_macro_assay_pearson": 0.30026091986988723,
+          "routed_mean_assay_mae": 0.9546862442352917,
+          "threshold": 0.3
+        },
+        {
+          "conditional_harm_rate": 0.3448275862068966,
+          "coverage": 0.22179732313575526,
+          "qualifies": false,
+          "relative_harm_reduction": 0.18025078369905945,
+          "routed_macro_assay_pearson": 0.3135354001926246,
+          "routed_mean_assay_mae": 0.9395834983189548,
+          "threshold": 0.4
+        },
+        {
+          "conditional_harm_rate": 0.36099585062240663,
+          "coverage": 0.4608030592734226,
+          "qualifies": false,
+          "relative_harm_reduction": 0.1418144096567333,
+          "routed_macro_assay_pearson": 0.32934377641320345,
+          "routed_mean_assay_mae": 0.9185850138637193,
+          "threshold": 0.5
+        }
+      ]
+    },
+    "materialized_before_test_outcome_read": true,
+    "models": {
+      "full_seed_mean": {
+        "coefficient": [
+          -0.15742256654913053,
+          -0.2791093571579142,
+          -0.04935024875948373,
+          -0.17207729784023576,
+          -0.19920674155894716,
+          -0.20563948828153897,
+          0.26466264379280297,
+          0.034768050186266095,
+          -0.18199907104745172,
+          -0.017201353356813966,
+          0.07145492450340124,
+          -0.29799380942644504,
+          0.07145514904960712,
+          -0.6369002189298479,
+          0.6699154888547135,
+          -0.04759177428720384,
+          -0.19187272732399752,
+          -0.03487812818944269,
+          0.21106851705582716,
+          0.08358633199574891,
+          -0.009402286031460328,
+          0.0047591519482384995,
+          0.012962219477315143
+        ],
+        "features": [
+          "log_assay_size",
+          "similarity_mean",
+          "similarity_min",
+          "similarity_std",
+          "h56_prediction_std",
+          "full_seed_uncertainty_mean",
+          "full_seed_uncertainty_max",
+          "seed_corr_42_43",
+          "seed_corr_42_44",
+          "seed_corr_43_44",
+          "full_mean_h56_disagreement_mean",
+          "full_mean_h56_disagreement_max",
+          "primary_h56_disagreement_mean",
+          "full_mean_prediction_std",
+          "primary_prediction_std",
+          "tier_fraction_sim_0.00_0.35",
+          "tier_fraction_sim_0.35_0.50",
+          "tier_fraction_sim_0.50_0.70",
+          "tier_fraction_sim_0.70_1.00",
+          "tier_fraction_sim_1.00",
+          "endpoint_IC50",
+          "endpoint_Ki",
+          "endpoint_Kd"
+        ],
+        "intercept": [
+          -0.010138077350132925
+        ],
+        "scaler_mean": [
+          3.2854019069454043,
+          0.6414573947624397,
+          0.5698586514131173,
+          0.04188648571868748,
+          0.36868223487660307,
+          0.23433501913062493,
+          0.4390723441133079,
+          0.6179446357397438,
+          0.6205303348494934,
+          0.6216823511954004,
+          0.47745964343143626,
+          1.0085967006464533,
+          0.23872982319614558,
+          0.35513525006198576,
+          0.3269647535227638,
+          0.023744844795600344,
+          0.24420546088838666,
+          0.4222836091720485,
+          0.1394819571407549,
+          0.17028412800320955,
+          0.8011472275334608,
+          0.17590822179732313,
+          0.022944550669216062
+        ],
+        "scaler_scale": [
+          0.8223824856377909,
+          0.19736300983733757,
+          0.21434945589079152,
+          0.030940299898748413,
+          0.19026502020586186,
+          0.12430100712263042,
+          0.16840344857881864,
+          0.30477406588828326,
+          0.2865443346027698,
+          0.28769502275228925,
+          0.38646122992626575,
+          0.5529523905687744,
+          0.19323061595150443,
+          0.20221622431270905,
+          0.19087548170036842,
+          0.13389844938572643,
+          0.3930588982280586,
+          0.4482187390629249,
+          0.3163828272796561,
+          0.36661883962336883,
+          0.39913700323186013,
+          0.3807420640032132,
+          0.14972674531894375
+        ],
+        "type": "standardized_class_balanced_logistic"
+      },
+      "primary": {
+        "coefficient": [
+          -0.21600781586029408,
+          -0.08852644566816946,
+          0.0507516387930048,
+          -0.18863744170413535,
+          -0.279721681123294,
+          -0.16178603748766535,
+          0.18683670450415027,
+          0.028846909816618815,
+          -0.0329987640983935,
+          0.014336258442656742,
+          -0.031826185970329025,
+          -0.09239680734823498,
+          -0.031825641014797096,
+          -0.5531593215938829,
+          0.5001359403445953,
+          0.07669229598092643,
+          -0.09870591022424355,
+          0.0404569986732145,
+          0.12391871861823295,
+          -0.0785859305561706,
+          0.03603727713164003,
+          -0.07146643536093038,
+          0.08566583932609333
+        ],
+        "features": [
+          "log_assay_size",
+          "similarity_mean",
+          "similarity_min",
+          "similarity_std",
+          "h56_prediction_std",
+          "full_seed_uncertainty_mean",
+          "full_seed_uncertainty_max",
+          "seed_corr_42_43",
+          "seed_corr_42_44",
+          "seed_corr_43_44",
+          "full_mean_h56_disagreement_mean",
+          "full_mean_h56_disagreement_max",
+          "primary_h56_disagreement_mean",
+          "full_mean_prediction_std",
+          "primary_prediction_std",
+          "tier_fraction_sim_0.00_0.35",
+          "tier_fraction_sim_0.35_0.50",
+          "tier_fraction_sim_0.50_0.70",
+          "tier_fraction_sim_0.70_1.00",
+          "tier_fraction_sim_1.00",
+          "endpoint_IC50",
+          "endpoint_Ki",
+          "endpoint_Kd"
+        ],
+        "intercept": [
+          -0.03298150052236609
+        ],
+        "scaler_mean": [
+          3.2854019069454043,
+          0.6414573947624397,
+          0.5698586514131173,
+          0.04188648571868748,
+          0.36868223487660307,
+          0.23433501913062493,
+          0.4390723441133079,
+          0.6179446357397438,
+          0.6205303348494934,
+          0.6216823511954004,
+          0.47745964343143626,
+          1.0085967006464533,
+          0.23872982319614558,
+          0.35513525006198576,
+          0.3269647535227638,
+          0.023744844795600344,
+          0.24420546088838666,
+          0.4222836091720485,
+          0.1394819571407549,
+          0.17028412800320955,
+          0.8011472275334608,
+          0.17590822179732313,
+          0.022944550669216062
+        ],
+        "scaler_scale": [
+          0.8223824856377909,
+          0.19736300983733757,
+          0.21434945589079152,
+          0.030940299898748413,
+          0.19026502020586186,
+          0.12430100712263042,
+          0.16840344857881864,
+          0.30477406588828326,
+          0.2865443346027698,
+          0.28769502275228925,
+          0.38646122992626575,
+          0.5529523905687744,
+          0.19323061595150443,
+          0.20221622431270905,
+          0.19087548170036842,
+          0.13389844938572643,
+          0.3930588982280586,
+          0.4482187390629249,
+          0.3163828272796561,
+          0.36661883962336883,
+          0.39913700323186013,
+          0.3807420640032132,
+          0.14972674531894375
+        ],
+        "type": "standardized_class_balanced_logistic"
+      }
+    },
+    "protocol": "data/protocols/bib_ntab_adapt_abstain_certificate_v1.md",
+    "test_action_counts": {
+      "h56": 691
+    },
+    "test_predictions_input_sha256": "d434025b310168e071fb4852fe2cd396a5f91e49a28c986fd94dfd28f3b50cb2",
+    "test_predictions_sha256": "11506a15dac7f6d89c2671e2f55d385d48a48a0d9e30f5e993dff42ab2bd07ef",
+    "thresholds": {
+      "full_seed_mean": null,
+      "primary": null
+    },
+    "validation_ledger_sha256": "6035e0479941f93a073a5ab29c6afa2d3830704e46ad891e2bcf987349801a27"
+  },
+  "gates": {
+    "enhancement_coverage_at_least_20pct": false,
+    "hardest_macro_pearson_noninferior_minus_0.005": true,
+    "macro_pearson_h56_plus_0.005": false,
+    "material_harm_reduction_at_least_25pct": false,
+    "micro_mae_no_more_than_1pct_worse_than_h56": true
+  },
+  "h82_status": "FAIL",
+  "key_findings": [
+    "Opened-test enhancement coverage is 0.0%.",
+    "Conditional material-harm rate is nan% versus 42.8% for always-primary.",
+    "Routed macro assay Pearson is 0.24847 versus H56 0.24847.",
+    "Routed hardest-tier Pearson is 0.05711 versus H56 0.05711."
+  ],
+  "outcome_read_after_prediction_materialization": true,
+  "outputs": {
+    "certificate": "artifacts/certificates/h82_ntab_adapt_abstain.json",
+    "report": "data/reports/bib_ntab_adapt_abstain_v1.md",
+    "test_assay_table": "artifacts/tables/h82_ntab_test_assay_metrics.csv",
+    "test_predictions": "artifacts/predictions/h82_ntab_test_routed_predictions.parquet",
+    "validation_crossfit": "artifacts/tables/h82_validation_crossfit.parquet"
+  },
+  "plots_generated": 0,
+  "protocol": "data/protocols/bib_ntab_adapt_abstain_certificate_v1.md",
+  "suggested_next_experiments": [
+    "If every gate passes, lock ChEMBL37 routed predictions before any release-delta outcome evaluation.",
+    "If any gate fails, stop this exact certificate and audit feature-label transport rather than tuning thresholds on test."
+  ],
+  "test": {
+    "harm": {
+      "always_primary_material_harm_rate": 0.4283646888567294,
+      "assays": 691,
+      "conditional_material_harm_rate": NaN,
+      "enhanced_assays": 0,
+      "enhancement_coverage": 0.0,
+      "relative_harm_reduction_vs_always_primary": NaN
+    },
+    "metrics": {
+      "full_seed_mean": {
+        "by_novelty": {
+          "sim_0.00_0.35": {
+            "eligible_assays": 24,
+            "macro_assay_pearson": 0.10295768713967075,
+            "rows": 1108
+          },
+          "sim_0.35_0.50": {
+            "eligible_assays": 235,
+            "macro_assay_pearson": 0.21952705131265304,
+            "rows": 6106
+          },
+          "sim_0.50_0.70": {
+            "eligible_assays": 340,
+            "macro_assay_pearson": 0.24227361758486718,
+            "rows": 7383
+          },
+          "sim_0.70_1.00": {
+            "eligible_assays": 112,
+            "macro_assay_pearson": 0.34262119311683775,
+            "rows": 2114
+          },
+          "sim_1.00": {
+            "eligible_assays": 111,
+            "macro_assay_pearson": 0.5899253729993585,
+            "rows": 4396
+          }
+        },
+        "eligible_assays": 691,
+        "macro_assay_pearson": 0.3015925101161105,
+        "micro_mae": 0.8779337692798419,
+        "rows": 21107
+      },
+      "h56": {
+        "by_novelty": {
+          "sim_0.00_0.35": {
+            "eligible_assays": 24,
+            "macro_assay_pearson": 0.057111425523585,
+            "rows": 1108
+          },
+          "sim_0.35_0.50": {
+            "eligible_assays": 235,
+            "macro_assay_pearson": 0.19314355924062393,
+            "rows": 6106
+          },
+          "sim_0.50_0.70": {
+            "eligible_assays": 340,
+            "macro_assay_pearson": 0.21689166005073807,
+            "rows": 7383
+          },
+          "sim_0.70_1.00": {
+            "eligible_assays": 112,
+            "macro_assay_pearson": 0.2589799270940834,
+            "rows": 2114
+          },
+          "sim_1.00": {
+            "eligible_assays": 111,
+            "macro_assay_pearson": 0.4411638573086661,
+            "rows": 4396
+          }
+        },
+        "eligible_assays": 691,
+        "macro_assay_pearson": 0.24847220222215954,
+        "micro_mae": 1.048593158329285,
+        "rows": 21107
+      },
+      "primary": {
+        "by_novelty": {
+          "sim_0.00_0.35": {
+            "eligible_assays": 24,
+            "macro_assay_pearson": 0.1203496647382576,
+            "rows": 1108
+          },
+          "sim_0.35_0.50": {
+            "eligible_assays": 235,
+            "macro_assay_pearson": 0.2354512346263653,
+            "rows": 6106
+          },
+          "sim_0.50_0.70": {
+            "eligible_assays": 340,
+            "macro_assay_pearson": 0.25733900834194207,
+            "rows": 7383
+          },
+          "sim_0.70_1.00": {
+            "eligible_assays": 112,
+            "macro_assay_pearson": 0.3421170931001386,
+            "rows": 2114
+          },
+          "sim_1.00": {
+            "eligible_assays": 111,
+            "macro_assay_pearson": 0.5823613411927505,
+            "rows": 4396
+          }
+        },
+        "eligible_assays": 691,
+        "macro_assay_pearson": 0.31128818498588473,
+        "micro_mae": 0.9354236114040366,
+        "rows": 21107
+      },
+      "routed": {
+        "by_novelty": {
+          "sim_0.00_0.35": {
+            "eligible_assays": 24,
+            "macro_assay_pearson": 0.057111425523585,
+            "rows": 1108
+          },
+          "sim_0.35_0.50": {
+            "eligible_assays": 235,
+            "macro_assay_pearson": 0.19314355924062393,
+            "rows": 6106
+          },
+          "sim_0.50_0.70": {
+            "eligible_assays": 340,
+            "macro_assay_pearson": 0.21689166005073807,
+            "rows": 7383
+          },
+          "sim_0.70_1.00": {
+            "eligible_assays": 112,
+            "macro_assay_pearson": 0.2589799270940834,
+            "rows": 2114
+          },
+          "sim_1.00": {
+            "eligible_assays": 111,
+            "macro_assay_pearson": 0.4411638573086661,
+            "rows": 4396
+          }
+        },
+        "eligible_assays": 691,
+        "macro_assay_pearson": 0.24847220222215954,
+        "micro_mae": 1.048593158329285,
+        "rows": 21107
+      }
+    },
+    "routed_minus_h56_target_bootstrap_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "validation": {
+    "harm": {
+      "always_primary_material_harm_rate": 0.42065009560229444,
+      "assays": 523,
+      "conditional_material_harm_rate": 0.5294117647058824,
+      "enhanced_assays": 51,
+      "enhancement_coverage": 0.09751434034416825,
+      "relative_harm_reduction_vs_always_primary": -0.2585561497326203
+    },
+    "metrics": {
+      "full_seed_mean": {
+        "by_novelty": {
+          "sim_0.00_0.35": {
+            "eligible_assays": 21,
+            "macro_assay_pearson": 0.21561818617995018,
+            "rows": 1504
+          },
+          "sim_0.35_0.50": {
+            "eligible_assays": 163,
+            "macro_assay_pearson": 0.2265049121305762,
+            "rows": 5971
+          },
+          "sim_0.50_0.70": {
+            "eligible_assays": 275,
+            "macro_assay_pearson": 0.2748627749106356,
+            "rows": 7592
+          },
+          "sim_0.70_1.00": {
+            "eligible_assays": 99,
+            "macro_assay_pearson": 0.30647765664038146,
+            "rows": 2592
+          },
+          "sim_1.00": {
+            "eligible_assays": 100,
+            "macro_assay_pearson": 0.6796892057361765,
+            "rows": 4643
+          }
+        },
+        "eligible_assays": 523,
+        "macro_assay_pearson": 0.33860101554370536,
+        "micro_mae": 0.8021544250207421,
+        "rows": 22302
+      },
+      "h56": {
+        "by_novelty": {
+          "sim_0.00_0.35": {
+            "eligible_assays": 21,
+            "macro_assay_pearson": 0.19830747682182948,
+            "rows": 1504
+          },
+          "sim_0.35_0.50": {
+            "eligible_assays": 163,
+            "macro_assay_pearson": 0.18990742298153693,
+            "rows": 5971
+          },
+          "sim_0.50_0.70": {
+            "eligible_assays": 275,
+            "macro_assay_pearson": 0.21990421047897088,
+            "rows": 7592
+          },
+          "sim_0.70_1.00": {
+            "eligible_assays": 99,
+            "macro_assay_pearson": 0.30178208629541575,
+            "rows": 2592
+          },
+          "sim_1.00": {
+            "eligible_assays": 100,
+            "macro_assay_pearson": 0.513152095767407,
+            "rows": 4643
+          }
+        },
+        "eligible_assays": 523,
+        "macro_assay_pearson": 0.28435806032524147,
+        "micro_mae": 1.0060854900827236,
+        "rows": 22302
+      },
+      "primary": {
+        "by_novelty": {
+          "sim_0.00_0.35": {
+            "eligible_assays": 21,
+            "macro_assay_pearson": 0.23753301531085957,
+            "rows": 1504
+          },
+          "sim_0.35_0.50": {
+            "eligible_assays": 163,
+            "macro_assay_pearson": 0.2353081379290478,
+            "rows": 5971
+          },
+          "sim_0.50_0.70": {
+            "eligible_assays": 275,
+            "macro_assay_pearson": 0.27609399320087535,
+            "rows": 7592
+          },
+          "sim_0.70_1.00": {
+            "eligible_assays": 99,
+            "macro_assay_pearson": 0.3498555295061478,
+            "rows": 2592
+          },
+          "sim_1.00": {
+            "eligible_assays": 100,
+            "macro_assay_pearson": 0.6673781015606361,
+            "rows": 4643
+          }
+        },
+        "eligible_assays": 523,
+        "macro_assay_pearson": 0.3487976172858422,
+        "micro_mae": 0.8721794521809694,
+        "rows": 22302
+      },
+      "routed": {
+        "by_novelty": {
+          "sim_0.00_0.35": {
+            "eligible_assays": 21,
+            "macro_assay_pearson": 0.18658512096304364,
+            "rows": 1504
+          },
+          "sim_0.35_0.50": {
+            "eligible_assays": 163,
+            "macro_assay_pearson": 0.19334465357714709,
+            "rows": 5971
+          },
+          "sim_0.50_0.70": {
+            "eligible_assays": 275,
+            "macro_assay_pearson": 0.2229106646729041,
+            "rows": 7592
+          },
+          "sim_0.70_1.00": {
+            "eligible_assays": 99,
+            "macro_assay_pearson": 0.33300110038415437,
+            "rows": 2592
+          },
+          "sim_1.00": {
+            "eligible_assays": 100,
+            "macro_assay_pearson": 0.5687613067236056,
+            "rows": 4643
+          }
+        },
+        "eligible_assays": 523,
+        "macro_assay_pearson": 0.2985484098025042,
+        "micro_mae": 0.9667476718811248,
+        "rows": 22302
+      }
+    },
+    "outer_folds": [
+      {
+        "fold": 0,
+        "heldout_assays": 105,
+        "heldout_targets": 59,
+        "searches": {
+          "full_seed_mean": [
+            {
+              "conditional_harm_rate": 0.16666666666666666,
+              "coverage": 0.014354066985645933,
+              "qualifies": false,
+              "relative_harm_reduction": 0.6682539682539683,
+              "routed_macro_assay_pearson": 0.28555920076491537,
+              "routed_mean_assay_mae": 0.9715234201548587,
+              "threshold": 0.1
+            },
+            {
+              "conditional_harm_rate": 0.22727272727272727,
+              "coverage": 0.05263157894736842,
+              "qualifies": false,
+              "relative_harm_reduction": 0.5476190476190477,
+              "routed_macro_assay_pearson": 0.29365630131306525,
+              "routed_mean_assay_mae": 0.9552629233098869,
+              "threshold": 0.2
+            },
+            {
+              "conditional_harm_rate": 0.3090909090909091,
+              "coverage": 0.13157894736842105,
+              "qualifies": false,
+              "relative_harm_reduction": 0.38476190476190475,
+              "routed_macro_assay_pearson": 0.30495967716445316,
+              "routed_mean_assay_mae": 0.9462828765045881,
+              "threshold": 0.3
+            },
+            {
+              "conditional_harm_rate": 0.37272727272727274,
+              "coverage": 0.2631578947368421,
+              "qualifies": true,
+              "relative_harm_reduction": 0.25809523809523804,
+              "routed_macro_assay_pearson": 0.3120900195939654,
+              "routed_mean_assay_mae": 0.9319417671556391,
+              "threshold": 0.4
+            },
+            {
+              "conditional_harm_rate": 0.422680412371134,
+              "coverage": 0.46411483253588515,
+              "qualifies": false,
+              "relative_harm_reduction": 0.15866470299459978,
+              "routed_macro_assay_pearson": 0.3237748371343541,
+              "routed_mean_assay_mae": 0.8993633809596207,
+              "threshold": 0.5
+            }
+          ],
+          "primary": [
+            {
+              "conditional_harm_rate": 0.16666666666666666,
+              "coverage": 0.014354066985645933,
+              "qualifies": false,
+              "relative_harm_reduction": 0.5996168582375478,
+              "routed_macro_assay_pearson": 0.28373532117903505,
+              "routed_mean_assay_mae": 0.976468181094676,
+              "threshold": 0.1
+            },
+            {
+              "conditional_harm_rate": 0.23529411764705882,
+              "coverage": 0.04066985645933014,
+              "qualifies": false,
+              "relative_harm_reduction": 0.43475321162947944,
+              "routed_macro_assay_pearson": 0.2888315991323561,
+              "routed_mean_assay_mae": 0.9708370333593003,
+              "threshold": 0.2
+            },
+            {
+              "conditional_harm_rate": 0.3333333333333333,
+              "coverage": 0.1076555023923445,
+              "qualifies": false,
+              "relative_harm_reduction": 0.1992337164750958,
+              "routed_macro_assay_pearson": 0.2928066954250204,
+              "routed_mean_assay_mae": 0.9602018672872273,
+              "threshold": 0.3
+            },
+            {
+              "conditional_harm_rate": 0.3333333333333333,
+              "coverage": 0.24401913875598086,
+              "qualifies": false,
+              "relative_harm_reduction": 0.1992337164750958,
+              "routed_macro_assay_pearson": 0.30130246099827085,
+              "routed_mean_assay_mae": 0.9470292799303859,
+              "threshold": 0.4
+            },
+            {
+              "conditional_harm_rate": 0.37320574162679426,
+              "coverage": 0.5,
+              "qualifies": false,
+              "relative_harm_reduction": 0.10344827586206895,
+              "routed_macro_assay_pearson": 0.3211373530233119,
+              "routed_mean_assay_mae": 0.9242872693402979,
+              "threshold": 0.5
+            }
+          ]
+        },
+        "thresholds": {
+          "full_seed_mean": 0.4,
+          "primary": null
+        },
+        "training_assays": 418,
+        "training_targets": 237
+      },
+      {
+        "fold": 1,
+        "heldout_assays": 105,
+        "heldout_targets": 59,
+        "searches": {
+          "full_seed_mean": [
+            {
+              "conditional_harm_rate": 0.3333333333333333,
+              "coverage": 0.007177033492822967,
+              "qualifies": false,
+              "relative_harm_reduction": 0.3666666666666667,
+              "routed_macro_assay_pearson": 0.29318251728262334,
+              "routed_mean_assay_mae": 0.9932984619536398,
+              "threshold": 0.1
+            },
+            {
+              "conditional_harm_rate": 0.21428571428571427,
+              "coverage": 0.03349282296650718,
+              "qualifies": false,
+              "relative_harm_reduction": 0.5928571428571429,
+              "routed_macro_assay_pearson": 0.30135690445115937,
+              "routed_mean_assay_mae": 0.9769605724570968,
+              "threshold": 0.2
+            },
+            {
+              "conditional_harm_rate": 0.37142857142857144,
+              "coverage": 0.08373205741626795,
+              "qualifies": false,
+              "relative_harm_reduction": 0.29428571428571426,
+              "routed_macro_assay_pearson": 0.31833553544163445,
+              "routed_mean_assay_mae": 0.9662608203817437,
+              "threshold": 0.3
+            },
+            {
+              "conditional_harm_rate": 0.4482758620689655,
+              "coverage": 0.20813397129186603,
+              "qualifies": false,
+              "relative_harm_reduction": 0.14827586206896548,
+              "routed_macro_assay_pearson": 0.3306635375770762,
+              "routed_mean_assay_mae": 0.9441361736396453,
+              "threshold": 0.4
+            },
+            {
+              "conditional_harm_rate": 0.5252525252525253,
+              "coverage": 0.47368421052631576,
+              "qualifies": false,
+              "relative_harm_reduction": 0.002020202020201922,
+              "routed_macro_assay_pearson": 0.3353860788558778,
+              "routed_mean_assay_mae": 0.9079476849720665,
+              "threshold": 0.5
+            }
+          ],
+          "primary": [
+            {
+              "conditional_harm_rate": 0.3333333333333333,
+              "coverage": 0.007177033492822967,
+              "qualifies": false,
+              "relative_harm_reduction": 0.22160148975791438,
+              "routed_macro_assay_pearson": 0.29092887101384035,
+              "routed_mean_assay_mae": 0.9984660336790622,
+              "threshold": 0.1
+            },
+            {
+              "conditional_harm_rate": 0.15384615384615385,
+              "coverage": 0.03110047846889952,
+              "qualifies": false,
+              "relative_harm_reduction": 0.6407391491190374,
+              "routed_macro_assay_pearson": 0.2978347394697161,
+              "routed_mean_assay_mae": 0.9857906183778895,
+              "threshold": 0.2
+            },
+            {
+              "conditional_harm_rate": 0.39473684210526316,
+              "coverage": 0.09090909090909091,
+              "qualifies": false,
+              "relative_harm_reduction": 0.07821229050279332,
+              "routed_macro_assay_pearson": 0.30170735540179594,
+              "routed_mean_assay_mae": 0.979679116977851,
+              "threshold": 0.3
+            },
+            {
+              "conditional_harm_rate": 0.4090909090909091,
+              "coverage": 0.21052631578947367,
+              "qualifies": false,
+              "relative_harm_reduction": 0.04469273743016755,
+              "routed_macro_assay_pearson": 0.31193054676596493,
+              "routed_mean_assay_mae": 0.9642676212302698,
+              "threshold": 0.4
+            },
+            {
+              "conditional_harm_rate": 0.3787878787878788,
+              "coverage": 0.47368421052631576,
+              "qualifies": false,
+              "relative_harm_reduction": 0.11545623836126628,
+              "routed_macro_assay_pearson": 0.33609931878374794,
+              "routed_mean_assay_mae": 0.9328891001491206,
+              "threshold": 0.5
+            }
+          ]
+        },
+        "thresholds": {
+          "full_seed_mean": null,
+          "primary": null
+        },
+        "training_assays": 418,
+        "training_targets": 237
+      },
+      {
+        "fold": 2,
+        "heldout_assays": 105,
+        "heldout_targets": 60,
+        "searches": {
+          "full_seed_mean": [
+            {
+              "conditional_harm_rate": 0.3333333333333333,
+              "coverage": 0.007177033492822967,
+              "qualifies": false,
+              "relative_harm_reduction": 0.3549382716049383,
+              "routed_macro_assay_pearson": 0.28115105444888805,
+              "routed_mean_assay_mae": 0.9641246162458479,
+              "threshold": 0.1
+            },
+            {
+              "conditional_harm_rate": 0.16666666666666666,
+              "coverage": 0.028708133971291867,
+              "qualifies": false,
+              "relative_harm_reduction": 0.6774691358024691,
+              "routed_macro_assay_pearson": 0.2894994198620816,
+              "routed_mean_assay_mae": 0.9507436120492266,
+              "threshold": 0.2
+            },
+            {
+              "conditional_harm_rate": 0.25,
+              "coverage": 0.0861244019138756,
+              "qualifies": false,
+              "relative_harm_reduction": 0.5162037037037037,
+              "routed_macro_assay_pearson": 0.30540452968587917,
+              "routed_mean_assay_mae": 0.9284317763593837,
+              "threshold": 0.3
+            },
+            {
+              "conditional_harm_rate": 0.4375,
+              "coverage": 0.22966507177033493,
+              "qualifies": false,
+              "relative_harm_reduction": 0.1533564814814815,
+              "routed_macro_assay_pearson": 0.3188068291626778,
+              "routed_mean_assay_mae": 0.9133172611445207,
+              "threshold": 0.4
+            },
+            {
+              "conditional_harm_rate": 0.4973821989528796,
+              "coverage": 0.4569377990430622,
+              "qualifies": false,
+              "relative_harm_reduction": 0.0374733372115571,
+              "routed_macro_assay_pearson": 0.33584751759389064,
+              "routed_mean_assay_mae": 0.8790945492122861,
+              "threshold": 0.5
+            }
+          ],
+          "primary": [
+            {
+              "conditional_harm_rate": 0.0,
+              "coverage": 0.007177033492822967,
+              "qualifies": false,
+              "relative_harm_reduction": 1.0,
+              "routed_macro_assay_pearson": 0.27908777623751857,
+              "routed_mean_assay_mae": 0.9713858930593512,
+              "threshold": 0.1
+            },
+            {
+              "conditional_harm_rate": 0.23529411764705882,
+              "coverage": 0.04066985645933014,
+              "qualifies": false,
+              "relative_harm_reduction": 0.45054222806441013,
+              "routed_macro_assay_pearson": 0.2897267128650251,
+              "routed_mean_assay_mae": 0.9572920006207312,
+              "threshold": 0.2
+            },
+            {
+              "conditional_harm_rate": 0.2727272727272727,
+              "coverage": 0.10526315789473684,
+              "qualifies": false,
+              "relative_harm_reduction": 0.36312849162011185,
+              "routed_macro_assay_pearson": 0.29844009768436364,
+              "routed_mean_assay_mae": 0.9433452473765205,
+              "threshold": 0.3
+            },
+            {
+              "conditional_harm_rate": 0.3541666666666667,
+              "coverage": 0.22966507177033493,
+              "qualifies": false,
+              "relative_harm_reduction": 0.172951582867784,
+              "routed_macro_assay_pearson": 0.3076984973970513,
+              "routed_mean_assay_mae": 0.9332527503357075,
+              "threshold": 0.4
+            },
+            {
+              "conditional_harm_rate": 0.39790575916230364,
+              "coverage": 0.4569377990430622,
+              "qualifies": false,
+              "relative_harm_reduction": 0.07081224955395016,
+              "routed_macro_assay_pearson": 0.3212585553495169,
+              "routed_mean_assay_mae": 0.9132727349450906,
+              "threshold": 0.5
+            }
+          ]
+        },
+        "thresholds": {
+          "full_seed_mean": null,
+          "primary": null
+        },
+        "training_assays": 418,
+        "training_targets": 236
+      },
+      {
+        "fold": 3,
+        "heldout_assays": 104,
+        "heldout_targets": 59,
+        "searches": {
+          "full_seed_mean": [
+            {
+              "conditional_harm_rate": 0.0,
+              "coverage": 0.007159904534606206,
+              "qualifies": false,
+              "relative_harm_reduction": 1.0,
+              "routed_macro_assay_pearson": 0.2973978297400518,
+              "routed_mean_assay_mae": 0.951695644500494,
+              "threshold": 0.1
+            },
+            {
+              "conditional_harm_rate": 0.2857142857142857,
+              "coverage": 0.03341288782816229,
+              "qualifies": false,
+              "relative_harm_reduction": 0.4326337169939066,
+              "routed_macro_assay_pearson": 0.30373658336842735,
+              "routed_mean_assay_mae": 0.9309338741000205,
+              "threshold": 0.2
+            },
+            {
+              "conditional_harm_rate": 0.4,
+              "coverage": 0.08353221957040573,
+              "qualifies": false,
+              "relative_harm_reduction": 0.2056872037914692,
+              "routed_macro_assay_pearson": 0.3153444488392173,
+              "routed_mean_assay_mae": 0.9236811969335874,
+              "threshold": 0.3
+            },
+            {
+              "conditional_harm_rate": 0.3764705882352941,
+              "coverage": 0.20286396181384247,
+              "qualifies": true,
+              "relative_harm_reduction": 0.25241148592138285,
+              "routed_macro_assay_pearson": 0.3312197861441202,
+              "routed_mean_assay_mae": 0.8998078904577095,
+              "threshold": 0.4
+            },
+            {
+              "conditional_harm_rate": 0.45588235294117646,
+              "coverage": 0.48687350835322196,
+              "qualifies": false,
+              "relative_harm_reduction": 0.0947170337329245,
+              "routed_macro_assay_pearson": 0.3465524010998519,
+              "routed_mean_assay_mae": 0.856239985364623,
+              "threshold": 0.5
+            }
+          ],
+          "primary": [
+            {
+              "conditional_harm_rate": null,
+              "coverage": 0.0,
+              "qualifies": false,
+              "relative_harm_reduction": null,
+              "routed_macro_assay_pearson": 0.29156962863863,
+              "routed_mean_assay_mae": 0.967763254023877,
+              "threshold": 0.1
+            },
+            {
+              "conditional_harm_rate": 0.2857142857142857,
+              "coverage": 0.03341288782816229,
+              "qualifies": false,
+              "relative_harm_reduction": 0.31980519480519487,
+              "routed_macro_assay_pearson": 0.30258029202979564,
+              "routed_mean_assay_mae": 0.9489658609670408,
+              "threshold": 0.2
+            },
+            {
+              "conditional_harm_rate": 0.34146341463414637,
+              "coverage": 0.09785202863961814,
+              "qualifies": false,
+              "relative_harm_reduction": 0.18708425720620836,
+              "routed_macro_assay_pearson": 0.30756451134519,
+              "routed_mean_assay_mae": 0.9377348404228542,
+              "threshold": 0.3
+            },
+            {
+              "conditional_harm_rate": 0.3548387096774194,
+              "coverage": 0.22195704057279236,
+              "qualifies": false,
+              "relative_harm_reduction": 0.15524193548387089,
+              "routed_macro_assay_pearson": 0.31702963174223114,
+              "routed_mean_assay_mae": 0.9193595089169562,
+              "threshold": 0.4
+            },
+            {
+              "conditional_harm_rate": 0.3865979381443299,
+              "coverage": 0.4630071599045346,
+              "qualifies": false,
+              "relative_harm_reduction": 0.07963331771321458,
+              "routed_macro_assay_pearson": 0.32904812432539676,
+              "routed_mean_assay_mae": 0.8901790313383477,
+              "threshold": 0.5
+            }
+          ]
+        },
+        "thresholds": {
+          "full_seed_mean": 0.4,
+          "primary": null
+        },
+        "training_assays": 419,
+        "training_targets": 237
+      },
+      {
+        "fold": 4,
+        "heldout_assays": 104,
+        "heldout_targets": 59,
+        "searches": {
+          "full_seed_mean": [
+            {
+              "conditional_harm_rate": 0.5,
+              "coverage": 0.00477326968973747,
+              "qualifies": false,
+              "relative_harm_reduction": 0.007109004739336511,
+              "routed_macro_assay_pearson": 0.28809539221468433,
+              "routed_mean_assay_mae": 0.98174779852902,
+              "threshold": 0.1
+            },
+            {
+              "conditional_harm_rate": 0.25,
+              "coverage": 0.03818615751789976,
+              "qualifies": false,
+              "relative_harm_reduction": 0.5035545023696683,
+              "routed_macro_assay_pearson": 0.29937321144654133,
+              "routed_mean_assay_mae": 0.9622402482954255,
+              "threshold": 0.2
+            },
+            {
+              "conditional_harm_rate": 0.3125,
+              "coverage": 0.11455847255369929,
+              "qualifies": false,
+              "relative_harm_reduction": 0.37944312796208535,
+              "routed_macro_assay_pearson": 0.3135016459452318,
+              "routed_mean_assay_mae": 0.9376423795879688,
+              "threshold": 0.3
+            },
+            {
+              "conditional_harm_rate": 0.45454545454545453,
+              "coverage": 0.26252983293556087,
+              "qualifies": false,
+              "relative_harm_reduction": 0.09737182249030596,
+              "routed_macro_assay_pearson": 0.32126593596532454,
+              "routed_mean_assay_mae": 0.909570048384704,
+              "threshold": 0.4
+            },
+            {
+              "conditional_harm_rate": 0.48792270531400966,
+              "coverage": 0.49403341288782815,
+              "qualifies": false,
+              "relative_harm_reduction": 0.031091879020995083,
+              "routed_macro_assay_pearson": 0.32643573447776775,
+              "routed_mean_assay_mae": 0.8869452865398809,
+              "threshold": 0.5
+            }
+          ],
+          "primary": [
+            {
+              "conditional_harm_rate": 0.3333333333333333,
+              "coverage": 0.007159904534606206,
+              "qualifies": false,
+              "relative_harm_reduction": 0.187984496124031,
+              "routed_macro_assay_pearson": 0.28794126700327616,
+              "routed_mean_assay_mae": 0.9839141002983273,
+              "threshold": 0.1
+            },
+            {
+              "conditional_harm_rate": 0.16666666666666666,
+              "coverage": 0.04295942720763723,
+              "qualifies": false,
+              "relative_harm_reduction": 0.5939922480620154,
+              "routed_macro_assay_pearson": 0.29421152771689413,
+              "routed_mean_assay_mae": 0.9701406281155246,
+              "threshold": 0.2
+            },
+            {
+              "conditional_harm_rate": 0.3220338983050847,
+              "coverage": 0.14081145584725538,
+              "qualifies": false,
+              "relative_harm_reduction": 0.21551044540796216,
+              "routed_macro_assay_pearson": 0.3063756937430368,
+              "routed_mean_assay_mae": 0.9520225124935939,
+              "threshold": 0.3
+            },
+            {
+              "conditional_harm_rate": 0.34579439252336447,
+              "coverage": 0.2553699284009546,
+              "qualifies": false,
+              "relative_harm_reduction": 0.15762877635296668,
+              "routed_macro_assay_pearson": 0.31839468657453224,
+              "routed_mean_assay_mae": 0.9375419523919998,
+              "threshold": 0.4
+            },
+            {
+              "conditional_harm_rate": 0.37799043062200954,
+              "coverage": 0.4988066825775656,
+              "qualifies": false,
+              "relative_harm_reduction": 0.07919773005452324,
+              "routed_macro_assay_pearson": 0.3316348409315417,
+              "routed_mean_assay_mae": 0.9178536349556455,
+              "threshold": 0.5
+            }
+          ]
+        },
+        "thresholds": {
+          "full_seed_mean": null,
+          "primary": null
+        },
+        "training_assays": 419,
+        "training_targets": 237
+      }
+    ]
+  },
+  "wall_time_seconds": 3.109656506218016
+}

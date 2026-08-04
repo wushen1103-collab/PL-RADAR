@@ -1,0 +1,99 @@
+{
+  "chembl37_outcome_read_count": 0,
+  "classification": "opened_validation_p0_robustness_suite_no_new_tuning",
+  "decision_summary": {
+    "assays_n20": 275,
+    "harmful_decision_flip_rate": 0.2581818181818182,
+    "mean_selection_regret_delta": -0.12574545454545458,
+    "mean_top10pct_recall_delta": 0.026502853060047505
+  },
+  "gates": {
+    "bootstrap_all_eligible_assays": true,
+    "decision_metrics_available": true,
+    "leave_one_target_complete": true,
+    "no_plots_generated": true,
+    "null_permutation_complete": true,
+    "power_analysis_complete": true,
+    "quality_subset_high_conf_available": true,
+    "threshold_matrix_complete": true
+  },
+  "h145_status": "PASS",
+  "high_confidence_negative_transfer": {
+    "ci_fully_below_zero": 19,
+    "p_delta_lt_0_gt_0p9": 50,
+    "p_delta_lt_minus_0p02_gt_0p9": 33
+  },
+  "inputs_sha256": {
+    "artifacts/tables/h81_ntab_contrast_pairs.csv": "583871dc80a86ff7fb3b8cff017ef84bd48edd5c59d91d0125471043b9cace99",
+    "artifacts/tables/h81_ntab_row_ledger.parquet": "6035e0479941f93a073a5ab29c6afa2d3830704e46ad891e2bcf987349801a27"
+  },
+  "key_findings": [
+    "Default material-harm rate is 42.1% across 523 paired assays.",
+    "Assay bootstrap finds 50 assays with P(delta Pearson < 0)>0.9 and 19 assays with CI fully below zero.",
+    "Observed material-harm rate 42.1%; null 95% interval [0.4837476099426386, 0.5659655831739961].",
+    "At n>=30, material-harm rate is 34.7% across 170 assays.",
+    "High-confidence single-protein binding exact subset has 523 assays and harm 42.1%.",
+    "Decision n>=20 harmful flip rate is 25.8%."
+  ],
+  "null_permutation_ci95": {
+    "material_harm_rate": [
+      0.4837476099426386,
+      0.5659655831739961
+    ],
+    "mean_delta_pearson": [
+      -0.017386222606407056,
+      0.017438791341249614
+    ],
+    "negative_transfer_rate": [
+      0.6175908221797323,
+      0.6959847036328872
+    ]
+  },
+  "observed_primary_vs_h56": {
+    "distinct_targets": 296,
+    "material_harm_rate": 0.42065009560229444,
+    "mean_delta_pearson": 0.06443955696060069,
+    "mean_mae_fraction": -0.0788622608589807,
+    "median_delta_pearson": 0.0351518418912561,
+    "negative_transfer_rate": 0.47609942638623326,
+    "paired_assays": 523,
+    "subset": "observed_all"
+  },
+  "outputs": {
+    "assay_bootstrap": "artifacts/tables/h145_ntab_assay_bootstrap.csv",
+    "assay_size_sensitivity": "artifacts/tables/h145_ntab_assay_size_sensitivity.csv",
+    "decision_contrasts": "artifacts/tables/h145_ntab_decision_contrasts.csv",
+    "decision_methods": "artifacts/tables/h145_ntab_decision_methods.csv",
+    "leave_one_assay": "artifacts/tables/h145_ntab_leave_one_assay.csv",
+    "leave_one_target": "artifacts/tables/h145_ntab_leave_one_target.csv",
+    "meta_regression": "artifacts/tables/h145_ntab_meta_regression.csv",
+    "null_permutation": "artifacts/tables/h145_ntab_null_permutation.csv",
+    "power_analysis": "artifacts/tables/h145_ntab_power_analysis.csv",
+    "quality_subset_sensitivity": "artifacts/tables/h145_ntab_quality_subset_sensitivity.csv",
+    "report": "data/reports/bib_ntab_p0_robustness_suite_v1.md",
+    "threshold_sensitivity": "artifacts/tables/h145_ntab_harm_threshold_sensitivity.csv"
+  },
+  "plots_generated": 0,
+  "protocol": "data/protocols/bib_ntab_p0_robustness_suite_v1.md",
+  "quality_row_counts": {
+    "all_rows": 22302,
+    "assay_ligand_deduplicated_median": 22302,
+    "exact_relation_no_duplicate_no_validity_comment": 18810,
+    "exact_relation_only": 22302,
+    "high_conf_single_protein_binding_exact": 22302
+  },
+  "threshold_default": {
+    "definition": "or",
+    "dimension": "overall",
+    "harm_rate": 0.42065009560229444,
+    "mae_fraction_threshold": 0.02,
+    "mean_delta_pearson": 0.06443955696060069,
+    "mean_mae_fraction": -0.0788622608589807,
+    "median_delta_pearson": 0.0351518418912561,
+    "negative_transfer_rate": 0.47609942638623326,
+    "paired_assays": 523,
+    "pearson_threshold": -0.02,
+    "stratum": "ALL"
+  },
+  "wall_time_seconds": 314.3977724770084
+}
