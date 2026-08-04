@@ -1,0 +1,76 @@
+{
+  "classification": "post_prediction_locked_chembl37_joint_material_harm_bootstrap",
+  "eligible_assays": 525,
+  "gates": {
+    "525_eligible_assays": true,
+    "locked_row_join_complete": true,
+    "no_plots_generated": true,
+    "no_training_or_hyperparameter_selection": true
+  },
+  "harm_classes": {
+    "high-confidence harm": 129,
+    "low-evidence harm": 286,
+    "potential harm": 110
+  },
+  "harm_rule": "delta Pearson < -0.02 or relative MAE change > 0.02",
+  "outcome_sha256": "d1aceb4811fe344aea057da43a2cb3a107f5cc43c59ce0faaf1361f625314d98",
+  "prediction_sha256": "73c176393b6a401e3dc4d95cdbbdefaac98a75b23cd53c579241f76c31c56624",
+  "rows": 17392,
+  "summary": [
+    {
+      "assays": 525,
+      "delta_pearson_target_cluster_ci95_high": 0.06337074913182349,
+      "delta_pearson_target_cluster_ci95_low": 0.02979047244676803,
+      "high_confidence_harm_assays": 129,
+      "low_evidence_harm_assays": 286,
+      "mean_delta_pearson": 0.04670740066633717,
+      "mean_mae_fraction": -0.06268524237532039,
+      "minimum_rows": 10,
+      "observed_material_harm_rate": 0.44761904761904764,
+      "potential_harm_assays": 110,
+      "targets": 287
+    },
+    {
+      "assays": 365,
+      "delta_pearson_target_cluster_ci95_high": 0.06136891949691681,
+      "delta_pearson_target_cluster_ci95_low": 0.025483767268696837,
+      "high_confidence_harm_assays": 100,
+      "low_evidence_harm_assays": 196,
+      "mean_delta_pearson": 0.043268317809291065,
+      "mean_mae_fraction": -0.0557564309393794,
+      "minimum_rows": 15,
+      "observed_material_harm_rate": 0.4465753424657534,
+      "potential_harm_assays": 69,
+      "targets": 221
+    },
+    {
+      "assays": 266,
+      "delta_pearson_target_cluster_ci95_high": 0.055651927660847686,
+      "delta_pearson_target_cluster_ci95_low": 0.01992655113440958,
+      "high_confidence_harm_assays": 74,
+      "low_evidence_harm_assays": 142,
+      "mean_delta_pearson": 0.0379562493751748,
+      "mean_mae_fraction": -0.057691158163142534,
+      "minimum_rows": 20,
+      "observed_material_harm_rate": 0.4548872180451128,
+      "potential_harm_assays": 50,
+      "targets": 172
+    },
+    {
+      "assays": 138,
+      "delta_pearson_target_cluster_ci95_high": 0.07907394950157526,
+      "delta_pearson_target_cluster_ci95_low": 0.028772389807137606,
+      "high_confidence_harm_assays": 36,
+      "low_evidence_harm_assays": 74,
+      "mean_delta_pearson": 0.053813850892400115,
+      "mean_mae_fraction": -0.051642715467971834,
+      "minimum_rows": 30,
+      "observed_material_harm_rate": 0.4420289855072464,
+      "potential_harm_assays": 28,
+      "targets": 102
+    }
+  ],
+  "target_cluster_bootstrap_draws": 10000,
+  "targets": 287,
+  "within_assay_bootstrap_draws": 2000
+}

@@ -13,7 +13,7 @@ The repository deliberately excludes raw bioactivity records, sealed outcomes, t
 
 ## Versioned submission artifact and reproducibility boundary
 
-The manuscript-submission source is tagged `v1.0.0-submission`. It contains the executable workflow, frozen configurations, analysis protocols, compact aggregate manifests, and tests used to audit implementation and analysis scope. The code is released under the [MIT License](LICENSE).
+The manuscript-submission source is tagged `v1.0.1-submission`. It contains the executable workflow, frozen configurations, analysis protocols, compact aggregate manifests, and tests used to audit implementation and analysis scope. The code is released under the [MIT License](LICENSE).
 
 The repository is intentionally not an archival release of raw bioactivity data, trained weights, cached features, sealed outcomes, or row-level predictions. ChEMBL and NTAB retain their own data terms, while outcome-free prediction locking requires that the locked artifacts are not redistributed as an editable benchmark. The documented workflow permits procedural regeneration from the external inputs listed below; exact byte-level recreation of the locked prediction files additionally requires the original prediction bundles or retraining under the recorded environment and seeds.
 
@@ -65,6 +65,7 @@ python scripts/154_prepare_chemprop_descriptors.py
 python scripts/157_evaluate_ntab_chemprop.py
 python scripts/158_build_ntab_unified_multimodel_reliability.py
 python scripts/162_summarize_common_cohort_contrasts.py
+python scripts/163_export_manuscript_statistics.py --manifest results/manifests/h161_chembl37_joint_harm_bootstrap.json --output chembl37_primary_statistics.tex
 ```
 
 For the locked ChEMBL37 release-held-out ledger, run `scripts/161_build_chembl37_joint_harm_bootstrap.py` only after the prediction lock and its archived outcome join are available. Both scripts are post-prediction analyses: they train no models and retain no raw activity data in this repository.
