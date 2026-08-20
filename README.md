@@ -1,6 +1,6 @@
 # PL-RADAR
 
-This repository contains the reproducibility code for **PL-RADAR** (Protein--Ligand Reliability Attribution under Distribution and Assay Risk), an assay-level audit for protein--ligand affinity-prediction comparisons. The analysis reports aggregate accuracy together with paired assay-level effects, material-harm rates, uncertainty, and decision-level changes.
+This repository contains the reproducibility code for **PL-RADAR** (Protein--Ligand Reliability Attribution under Distribution and Assay Risk), an assay-level audit for protein--ligand affinity-prediction comparisons. The analysis reports aggregate accuracy together with paired assay-level effects, descriptive-harm rates, uncertainty, and decision-level changes.
 
 ## What is included
 
